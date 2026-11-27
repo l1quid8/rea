@@ -1,0 +1,141 @@
+REA CLI refresh - 2026-11-27 (macOS arm64 host, static only, nothing executed)
+
+Both install scripts were fetched with curl and read; neither was piped to a shell.
+All artifacts were downloaded from the endpoints their own scripts resolve to, and
+checked against the published digests before use.
+
+Supersedes evidence/rea-cli-2026-11-05 (Claude Code 2.1.318, Codex 0.167.0).
+
+====================================================================
+1. CLAUDE CODE 2.1.332
+====================================================================
+Installer        https://claude.ai/install.sh
+                 -> 302 to https://downloads.claude.ai/claude-code-releases/bootstrap.sh
+bootstrap.sh sha256 2c5506d110560bf618bbe88f678f2c2a0047c86a9c6585fc84976120b1de0b44  (261 lines, was 260)
+Version pointer  https://downloads.claude.ai/claude-code-releases/latest -> "2.1.332"
+Manifest         https://downloads.claude.ai/claude-code-releases/2.1.332/manifest.json
+Binary           https://downloads.claude.ai/claude-code-releases/2.1.332/darwin-arm64/claude
+
+file             claude-2.1.332-darwin-arm64
+bytes            383795280                (2.1.318: 319598464, +20%)
+sha256           5b8214f8f082f3187420b27b4063b9b4f4d9412cd66ea436d6d1966ad582700f
+manifest sha256  5b8214f8f082f3187420b27b4063b9b4f4d9412cd66ea436d6d1966ad582700f   (match)
+manifest size    383795280                                                        (match)
+manifest commit  f2426755e0f17a3e021ff027d3c7af1ed42aedc2
+manifest build   2026-11-24T21:00:12Z
+manifest note    "manifestSignatureEnforcement": "flag"  (unchanged)
+code signature   Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+                 hardened runtime (flags=0x10000), timestamp Nov 24, 2026 12:50:04
+                 identifier com.anthropic.claude-code, Info.plist entries=9
+toolchain        Bun single-file executable, thin arm64, JavaScriptCore embedded
+                 Mach-O total sections >1MB: __text 122570720, __const 9871220,
+                 __cstring 2562092, __bun_builtins 2824932, __BUN,__bun 240962733
+                 (2.1.318 __text 108839392 / __BUN,__bun 192173150)
+
+Recovered source (no disassembly needed):
+  __BUN,__bun holds 1925 separate minified JS modules, 67082269 bytes total,
+  each preceded by "\n\0// @bun @bytecode\n// (c) Anthropic PBC..." .
+  (2.1.318: 1565 modules, 51757178 bytes)
+  Extracted with tools/extract-bun-bundle.py -> claude-2.1.332-darwin-arm64.modules/
+  Largest module 6338041 bytes = main CLI bundle, header "// Version: 2.1.332".
+  Concatenation of all modules (search corpus):
+    claude-2.1.332-all-modules-concat.js
+    sha256 aeff1b4e91e8682a0dbb60e4649cb1c454bc68c76843b5ae55e9efca6ab2e0f7
+  3943 virtual /$bunfs/root/... paths listed (2.1.318: 3124).
+  Body->name mapping still NOT decoded.
+
+Derived inventories (this directory):
+  claude-urls.txt             460   (2.1.318: 457)
+  claude-env-vars.txt         1264  (2.1.318: 1115)
+  claude-feature-gates.txt    4210  (2.1.318: 3499)
+  claude-model-ids.txt        310   (2.1.318: 165)
+  claude-prompt-sections.txt  636   (2.1.318: 75 - now includes prose headings)
+  claude-builtin-tool-names.txt  22  (recovered from Ld.BUILTIN_TOOL_NAMES)
+  claude-hook-events.txt      32  (2.1.318: 33; PreSkillShellCommand and
+                                  MessageDisplay dropped, DirectoryAdded added)
+
+BUILTIN_TOOL_NAMES verbatim:
+  Bash Read Write Edit Glob Grep NotebookEdit WebFetch WebSearch Task TodoWrite
+  TaskCreate TaskUpdate TaskGet TaskList TaskStop Skill REPL JavaScript
+  AskUserQuestion ToolSearch SendUserMessage
+  New since 2.1.318: TaskCreate/TaskUpdate/TaskGet/TaskList/TaskStop, Skill, REPL,
+  JavaScript, ToolSearch, SendUserMessage. The 2.1.318 list of 58 names came from
+  inputSchema proximity and mixed in the computer-use/browser surface
+  (app_ax_find, left_click, tabs_create_mcp, ...); the builtin list is the
+  authoritative coding set and is narrower.
+
+Permission modes unchanged in shape: default/acceptEdits/bypassPermissions/plan/
+dontAsk/auto, "manual" still rewritten to "default".
+
+====================================================================
+2. CODEX CLI 0.172.0
+====================================================================
+Installer        https://chatgpt.com/codex/install.sh -> 302 to
+                 https://releases.openai.com/codex/install.sh
+codex install.sh sha256 b698d8eb50c0fbe0214ea57b5bf2af439054108404c6d2b872989db02f4bd574 (1481 lines)
+Channel          https://releases.openai.com/codex/channels/latest -> tag_name "rust-v0.172.0"
+                 (the 2026-11-05 note that chatgpt.com serves the same script still holds)
+Asset used       codex-package-aarch64-apple-darwin.tar.gz
+
+archive sha256   0970016d48209a09c4039139629ed79b4a31c5e3d864e792c043419d98fa6466
+channel digest   sha256:0970016d...a6466   (match)
+
+package layout (codex-package.json, layoutVersion 1, variant "codex", version 0.172.0):
+  bin/codex                        sha256 f30a99714dc984876864239ef60563949b1e21421a7c9180422f51fd39186bc6
+  bin/codex-code-mode-host         sha256 0694f0e5c606a0015786cb94fb527b9526b4d892574cf5ba0e6bc7618cbc0d9d
+  bin/codex-exec-server            sha256 5add3be98ac625b1a6a2b3062f058d17a13466abf12e5c8a74795764f337622e
+  codex-path/rg                    sha256 80a40205d7e4bf50a9ea1d533972e175f0b9a81d7a411d0401ea6a9271251551
+  codex-resources/voice/bin/codex-voice-host  sha256 3a57db8baebbf5df2927627b2378eebd5eab28cc66b24dca63ca5e3e8ed4f9d8
+  sizes now: bin/codex 304630320, code-mode-host 70103536, exec-server 66329712,
+  rg 4030432 (unchanged), voice-host 10118384. (0.167.0: 270815376 / 70259040 /
+  61038432 / 4030432 / 9572432.)
+
+voice manifest  buildCommit 3d86e43b075adeba2193ec5c22ac92f55afd82e6, appTarget aarch64-apple-darwin,
+                appVersion 0.172.0, per-file sha256 map (0.167.0 buildCommit 086ccc83...)
+                Same GStreamer stack: libgstapp/audio/base/net/pbutils/rtp/tag/video, plugins
+                gstapp/audioconvert/audioresample/coreelements/opus/rtp/rtpmanager, libopus,
+                libsrtp-era RTP/RTCP code, libglib/gobject/gio/gmodule, libpcre2, libffi, libz.
+                sources.json still pins meson 1.12.0, ninja 1.13.2.
+
+code signature   Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2), hardened runtime,
+                 timestamp Nov 23, 2026 15:38:40, Info.plist not bound
+voice-host sig   same team, identifier com.openai.codex.voice-host, timestamp Nov 23 15:41:41
+
+Embedded model manifest (parsed straight out of bin/codex):
+  offset 250096691, 667008 bytes of JSON, 14 entries (0.167.0: 12 entries)
+  -> codex-models-manifest.json
+  slug                       ctx    max   vis   prio
+  gpt-6.2-sol             500000 872000  list     1   NEW
+  gpt-6.2-astra           272000 872000  list     2   NEW
+  gpt-6-astra             272000 872000  list     5
+  gpt-6.1-sol             500000 872000  list     4
+  gpt-6.1-terra           500000 872000  list     3
+  gpt-6-sol               272000 872000  list     6
+  gpt-6-luna              272000 872000  list     7
+  gpt-5.6-sol             272000 872000  list     8
+  gpt-5.6-terra           272000 872000  list     9
+  gpt-5.6-luna            272000 872000  list    10
+  gpt-daybreak-blue-latest 272000 872000 hide    11
+  gpt-daybreak-red-latest 372000 372000  hide    12
+  gpt-5.5                 272000 272000  hide    13
+  codex-auto-review       272000 872000  hide    43
+  gpt-6.2-sol and gpt-6.2-astra are new; gpt-6.2-sol now has the top priority slot
+  and 500000 ctx. Per-model keys unchanged in shape (tool_mode code_mode_only,
+  apply_patch_tool_type freeform, multi_agent_version v2, use_responses_lite, etc.).
+
+String evidence (codex-strings.txt and siblings, this directory):
+  - seatbelt policy source still embedded verbatim (11 hits); landlock 23, bwrap 9
+  - approval + sandbox modes all still present: untrusted, on-request, on-failure, never,
+    read-only, workspace-write, danger-full-access
+  - endpoints unchanged: auth.openai.com/oauth/token, auth.openai.com/api/accounts/*,
+    chatgpt.com/backend-api/codex, api.openai.com/v1/responses, ab.chatgpt.com/otlp/v1/metrics
+  - new config surface visible in strings: GuardianV2/V3 (classifier review, housekeeper,
+    reviewer roles), TokenBudgetConfigToml, RolloutBudgetConfigToml,
+    ContextManagementConfigToml, NetworkMitmToml, BodySecretSubstitutionConfig,
+    AwsSigV4Config, MemoriesToml, BrowserUseConfigToml, ComputerUseConfigToml,
+    OtelConfigToml, McpEnterpriseManagedAuthConfig, GatewayOAuthSettings
+  - realtime/voice thread items now in the protocol enum: realtime_session_started,
+    realtime_session_closed, transcript_segment, turn_input_accepted, handoff_id,
+    session_input_saved; TUI keymap has toggle_voice / toggle_voice_mute
+
+NOT verified: any of this was executed. No --version, no doctor run, no voice call.
