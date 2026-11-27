@@ -1,0 +1,493 @@
+{
+  "packedEntries": 21330,
+  "packedBytes": 625144538,
+  "jsEntries": 15251,
+  "matchingEntries": 109,
+  "nonLocaleHits": [
+    {
+      "path": "/.vite/build/main-JI9qDiXp.js",
+      "matches": [
+        [
+          "memory_summary.md",
+          1
+        ],
+        [
+          "thread/startAeon",
+          1
+        ],
+        [
+          "readSummary",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/.vite/build/src-CSKkIr_z.js",
+      "matches": [
+        [
+          "thread/startAeon",
+          6
+        ]
+      ]
+    },
+    {
+      "path": "/.vite/build/src-CsH31EEu.js",
+      "matches": [
+        [
+          "memories.generate_memories",
+          1
+        ],
+        [
+          "memories.use_memories",
+          1
+        ],
+        [
+          "thread/startAeon",
+          2
+        ],
+        [
+          "readSummary",
+          58
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/PopcornElectronDocumentPanel-d74a1516a6f7.js",
+      "matches": [
+        [
+          "noteId",
+          5
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/_virtual_settings-search-documents-c229b8f25f3e.js",
+      "matches": [
+        [
+          "/memories",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/about-you-summary-4520551c2071.js",
+      "matches": [
+        [
+          "/memories",
+          8
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/app-initial-c95ddb62696e.js",
+      "matches": [
+        [
+          "noteId",
+          5
+        ],
+        [
+          "memory/status",
+          2
+        ],
+        [
+          "memoryMode/set",
+          1
+        ],
+        [
+          "memories.generate_memories",
+          1
+        ],
+        [
+          "memories.use_memories",
+          1
+        ],
+        [
+          "bio.update",
+          1
+        ],
+        [
+          "/memories",
+          1
+        ],
+        [
+          "thread/startAeon",
+          4
+        ],
+        [
+          "readSummary",
+          80
+        ],
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/app-primary-58a09006cc0c.js",
+      "matches": [
+        [
+          "memoryMode/set",
+          1
+        ],
+        [
+          "/memories",
+          1
+        ],
+        [
+          "readSummary",
+          2
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/automations-page-6727caba1c50.js",
+      "matches": [
+        [
+          "Lantern",
+          2
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/chatgpt-conversation-page-f3f8901e1139.js",
+      "matches": [
+        [
+          "readSummary",
+          3
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/chatgpt-saved-memory-state-d2dc2e694a63.js",
+      "matches": [
+        [
+          "/memories",
+          2
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/chronicle-permissions-dialog-f74fe7ff499e.js",
+      "matches": [
+        [
+          "memories.generate_memories",
+          1
+        ],
+        [
+          "memories.use_memories",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/chronicle-service-queries-2e6d1ec986c5.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/chunk-5VM5RSS4-218cac29a96e.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/chunk-5VM5RSS4-be47a4237e96.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/content-9c29d7b56ad0.js",
+      "matches": [
+        [
+          "readSummary",
+          6
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/document-d25f6ed65880.js",
+      "matches": [
+        [
+          "note_id",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/document-model-6c547144020a.js",
+      "matches": [
+        [
+          "noteId",
+          2
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/docx-preview-8513c2dacad2.js",
+      "matches": [
+        [
+          "noteId",
+          8
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/draw-document-to-ctx-7133099889f6.js",
+      "matches": [
+        [
+          "noteId",
+          3
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/generated-image-row-d65627991f45.js",
+      "matches": [
+        [
+          "readSummary",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/home-task-suggestions-b26676e3a263.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/library-marquee-selection-40875d59222c.js",
+      "matches": [
+        [
+          "noteId",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/local-conversation-page-8176a4b37392.js",
+      "matches": [
+        [
+          "readSummary",
+          3
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/local-conversation-thread-346380d3959a.js",
+      "matches": [
+        [
+          "readSummary",
+          2
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/memory-cb5b077b85cb.js",
+      "matches": [
+        [
+          "persistent-folder",
+          5
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/memory-settings-analytics-7388ba3ea59a.js",
+      "matches": [
+        [
+          "memories.generate_memories",
+          1
+        ],
+        [
+          "memories.use_memories",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/open-local-conversation-background-agent-992bf5a6f0e3.js",
+      "matches": [
+        [
+          "readSummary",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/orbit-character-a46c99f7e8749621/runtime/THIRD_PARTY_NOTICES.txt",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/pending-request-item-panel-bb58f84f2dbc.js",
+      "matches": [
+        [
+          "notes/read",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/personalization-settings-9af79d84575c.js",
+      "matches": [
+        [
+          "memories.generate_memories",
+          1
+        ],
+        [
+          "memories.use_memories",
+          1
+        ],
+        [
+          "/memories",
+          2
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/preview-5d4d51ddc724.js",
+      "matches": [
+        [
+          "noteId",
+          4
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/query-922e392bb8f9.js",
+      "matches": [
+        [
+          "persistent_folder",
+          3
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/runtime.worker-23e049d76387.js",
+      "matches": [
+        [
+          "noteId",
+          5
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/saved-memories-4aa8e9b94c99.js",
+      "matches": [
+        [
+          "/memories",
+          2
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/security-route-8c83728f412c.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/sidebar-e910ca3f0c21.js",
+      "matches": [
+        [
+          "noteId",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/slate-create-menu-ca49aec58941.js",
+      "matches": [
+        [
+          "noteId",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/src-525178dc2ac6.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/src-9b8e5e046f4e.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/src-c72e348ed557.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/src-d3b7ae73e4a8.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/src-f8d05f8c6536.js",
+      "matches": [
+        [
+          "consolidate",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/thread-app-shell-chrome-af7bd047c79f.js",
+      "matches": [
+        [
+          "readSummary",
+          1
+        ]
+      ]
+    },
+    {
+      "path": "/webview/assets/workspace-agent-landing-608d1c4804c0.js",
+      "matches": [
+        [
+          "persistent_folder",
+          1
+        ]
+      ]
+    }
+  ]
+}

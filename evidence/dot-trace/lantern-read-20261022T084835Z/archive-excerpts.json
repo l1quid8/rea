@@ -1,0 +1,30 @@
+[
+  {
+    "id": "metadata-only-helper",
+    "path": "/.vite/build/src-CsH31EEu.js",
+    "sourceSHA256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+    "byteOffset": 1210213,
+    "byteLength": 271,
+    "excerptSHA256": "3b4cc78e818888d68c2280e594b6b76c9085d210bd953324c1498d1fe2cdc29f",
+    "verifiedAgainstArchive": true,
+    "code": "function jz(e){return`method`in e&&`id`in e?{kind:rR(e)?`server-request`:`client-request`,id:e.id,method:e.method}:`method`in e?{kind:`notification`,method:e.method}:`result`in e||`error`in e?{kind:`response`,id:e.id,hasError:`error`in e&&e.error!=null}:{kind:`unknown`}}"
+  },
+  {
+    "id": "serialize-log-send",
+    "path": "/.vite/build/src-CsH31EEu.js",
+    "sourceSHA256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+    "byteOffset": 1210774,
+    "byteLength": 2105,
+    "excerptSHA256": "4d8f9031f5cf3d42c04d7a9f799143698c1e691acdcf49afa22be1236546ccb3",
+    "verifiedAgainstArchive": true,
+    "code": "sendMessage(e,t,r){let i=this.options.getConnection();if(i==null)throw new o.M(`Codex app-server is not available`);let a=t?.savedEnvironmentConfig,s=t?.environmentDraftReplacement;if(s!=null&&(this.options.hostId!==`durable`||!(`method`in e)||e.method!==`turn/start`||i.authenticatedPrincipal?.accountId!==s.accountId||i.authenticatedPrincipal.userId!==s.userId))throw new o.M(`The environment recovery account or connection changed`);if(a!=null&&(this.options.hostId!==`durable`||!(`method`in e)||e.method!==`thread/start`||i.authenticatedPrincipal?.accountId!==a.accountId||i.authenticatedPrincipal.userId!==a.userId))throw new o.M(`The saved environment account changed. Select an environment again.`);let c=jz(e),l=tz(this.options.transformOutgoingMessage==null||nz(e)?e:this.options.transformOutgoingMessage(e)),u=this.options.hostId===`durable`&&r!=null&&(this.options.sharedThreadIds.has(r)||this.options.getThreadAccess(r)===`shared`)?{...l,threadId:r,threadAccess:`shared`}:l,d=this.options.hostId===`durable`?n.la(u,t?.prewarmThread,a,t?.threadAccess,s,t?.persistentSideConversation):JSON.stringify(u),f=Buffer.byteLength(d,`utf8`);if(t!=null&&(t.requestBytes=f,this.options.hostKind!==`remote-control`&&xz(t.method,t.scheduling)!==`background`&&(this.options.transportKind===`stdio`||this.options.getIncomingQueueDepth()===0))){let e=i.getInboundMessageProgress?.()??null;t.transportObservation={startedAtMs:t.startedAtMs??Date.now(),largeMessageCounts:[...this.largeInboundMessages.counts],largeMessageBytes:this.largeInboundMessages.bytes,largeMessageReceiveDurationMs:this.largeInboundMessages.receiveDurationMs,activeMessage:e,activeMessageBytes:e?.bytesReceived??0}}for(let e of this.outgoingMessageSizeTracker.track(f))this.options.logger.debug(`outgoing_message_size_threshold`,{safe:{threshold:e.threshold,messageBytes:e.sizeBytes,messageBytesHighWaterMark:e.sizeBytesHighWaterMark,...c},sensitive:{}});this.options.logger.trace(`Sending message to transport`,{safe:{transportKind:this.options.transportKind,messageBytes:f},sensitive:{},...c}),this.rememberSharedThread(e,t),i.send(d)}"
+  },
+  {
+    "id": "orbit-request-trace-scope",
+    "path": "/.vite/build/main-JI9qDiXp.js",
+    "byteOffset": 664692,
+    "byteLength": 675,
+    "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+    "code": "function Sy({request:e,headers:t,resolvedUrl:n,rpcRequestId:r,allowedUrl:a}){let o=i.Xn(t,yy);if(o==null)return;let s=t[o]===`1`;if(delete t[o],!s||!a)return;let c=new URL(n).pathname,l=/^\\/(?:backend-api|api)\\/messaging\\/rooms\\/[^/]+(\\/messages)?$/.exec(c);if(l==null||e.method!==`GET`&&(e.method!==`POST`||l[1]!==`/messages`))return;let u=new Headers(t),d=u.get(`traceparent`),f;if(e.method===`POST`&&c.endsWith(`/messages`)&&typeof e.body==`string`)try{f=by.safeParse(JSON.parse(e.body)).data?.request_id}catch{}return new xy(d==null?void 0:{traceparent:d,tracestate:u.get(`tracestate`)??void 0},r,f)}function Cy(e,t=`ui`){let n=new Map,r=new Set;for(let a of e)for(let e "
+  }
+]

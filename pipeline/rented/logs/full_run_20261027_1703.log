@@ -1,0 +1,33 @@
+Fetching instances...
+Usage:
+  tnr create [flags]
+
+Flags:
+      --disk int          Disk storage in GB (defaults to 100GB per GPU; range depends on GPU config)
+      --gpu string        GPU type (for example: a6000, a100, l40, h100)
+  -h, --help              help for create
+      --num-gpus int      Number of GPUs
+      --snapshot string   Alias for --template; accepts a snapshot name or template key
+      --template string   OS template key or name (accepts snapshot names too; --snapshot is an alias)
+      --vcpus int         CPU cores: options vary by GPU type and count
+
+Global Flags:
+      --json   Output in JSON format (non-interactive)
+  -y, --yes    Skip confirmation prompts
+
+No instance ID received. If creation was interrupted, check tnr status --json immediately.
+Traceback (most recent call last):
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/rented/thunder_session.py", line 114, in <module>
+    main()
+    ~~~~^^
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/rented/thunder_session.py", line 110, in main
+    session(HERE, args.media_dir.resolve(), args.results_dir.resolve(), args.shots)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/rented/thunder_session.py", line 30, in session
+    raw = command(['tnr', 'create', '--gpu', 'a100', '--num-gpus', '1', '--disk', '150', '--json', '--yes'], capture=True, timeout=600)
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/rented/thunder_session.py", line 15, in command
+    result = subprocess.run(args, check=True, text=True, stdout=subprocess.PIPE if capture else None, timeout=timeout)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['tnr', 'create', '--gpu', 'a100', '--num-gpus', '1', '--disk', '150', '--json', '--yes']' returned non-zero exit status 1.

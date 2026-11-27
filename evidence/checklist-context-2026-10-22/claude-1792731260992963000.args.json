@@ -1,0 +1,1 @@
+["-p", "--output-format", "stream-json", "--verbose", "--include-partial-messages", "--model", "haiku", "--allowedTools", "Read,Glob,Grep", "--disallowedTools", "Edit,Write,NotebookEdit,Bash", "--input-format", "stream-json", "--permission-prompt-tool", "stdio", "--settings", "{\"permissions\":{\"allow\":[\"TaskCreate\",\"TaskUpdate\"],\"ask\":[\"mcp__*\"]}}"]

@@ -1,0 +1,24 @@
+{
+  "sourceCommit": "1c3fb015d926bf6f8e8c6c5e2f74187fc66db71e",
+  "dmg": "/Users/tylercaldwell/Downloads/apex-deck/release/Apex-Deck_0.8.2_arm64.dmg",
+  "dmgSha256": "ffab30091291bf0d42227ca7fe0aa084ec053b708d6bca0969d598a8e8475bc7",
+  "installedApp": "/Applications/Apex Deck.app",
+  "previousInstalledApp": "/Users/tylercaldwell/Downloads/apex-deck/release/installed-backup-20261022-172924/Apex Deck.app",
+  "packagedDaemonSha256": "8f1030bd56b7c3c2d10a174b0a5f981cfaef0f94319c3b60d11c0b5391e7e44e",
+  "checks": {
+    "dmgMatchesFreshApp": true,
+    "strictDeepSignature": true,
+    "typescript": true,
+    "productionStorageRegressionTests": "2 passed",
+    "stalePinPackagedStartup": "ready/socket connect succeeded; /tmp/apx-smoke-4d9stj66/startup.log",
+    "nativeInstalledRelaunch": "pending",
+    "brokerRepin": "pending administrator password",
+    "runningDaemon": "old build PID 93464; intentionally kept alive for this chat"
+  },
+  "limitations": [
+    "No positive protected assistant flow verified",
+    "Legacy JSON not migrated",
+    "Phase 4 delegation remains incomplete",
+    "No notarization performed"
+  ]
+}

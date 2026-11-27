@@ -1,0 +1,346 @@
+{
+  "archive": "/Applications/ChatGPT.app/Contents/Resources/app.asar",
+  "packedJsFilesScanned": 15271,
+  "hits": [
+    {
+      "path": "/.vite/build/main-JI9qDiXp.js",
+      "size": 4080713,
+      "sha256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "matches": [
+        {
+          "needle": "handleHostRequest(",
+          "positions": [
+            754659
+          ]
+        },
+        {
+          "needle": "dynamic-tools-for-thread-start-requested",
+          "positions": [
+            2183858
+          ]
+        },
+        {
+          "needle": "thread/startAeon",
+          "positions": [
+            752990
+          ]
+        },
+        {
+          "needle": "app_server_request",
+          "positions": [
+            1292224,
+            1292337
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/.vite/build/src-CSKkIr_z.js",
+      "size": 207355,
+      "sha256": "4a939ae29c4f4010a62a7890797813363d4d2300afb43df4101872246cc7f0d6",
+      "matches": [
+        {
+          "needle": "features.mcp_app_ui",
+          "positions": [
+            36622
+          ]
+        },
+        {
+          "needle": "thread/startAeon",
+          "positions": [
+            33323,
+            35579,
+            36230,
+            36543,
+            37012,
+            37364
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/.vite/build/src-CsH31EEu.js",
+      "size": 1664092,
+      "sha256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+      "matches": [
+        {
+          "needle": "handleHostRequest(",
+          "positions": [
+            1140932,
+            1267811
+          ]
+        },
+        {
+          "needle": "thread/startAeon",
+          "positions": [
+            126680,
+            925694
+          ]
+        },
+        {
+          "needle": "orchestrator_skills",
+          "positions": [
+            676927,
+            918985
+          ]
+        },
+        {
+          "needle": "aeonExecutionTarget",
+          "positions": [
+            916842,
+            920213,
+            922006
+          ]
+        },
+        {
+          "needle": "threadStartKind===`aeon`",
+          "positions": [
+            441121,
+            658274,
+            868604
+          ]
+        },
+        {
+          "needle": "threadStartKind!==`aeon`",
+          "positions": [
+            926198
+          ]
+        },
+        {
+          "needle": "/onboarding/aeon-initialization",
+          "positions": [
+            877157
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/analytics-4834b40540e0.js",
+      "size": 1673157,
+      "sha256": "95566a5e2e2585848406aea8f4d964492b1e61de88f6f637687cb41376cdaac0",
+      "matches": [
+        {
+          "needle": " as Bpe",
+          "positions": [
+            145220
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/app-initial-c95ddb62696e.js",
+      "size": 14606938,
+      "sha256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "matches": [
+        {
+          "needle": "function plu(",
+          "positions": [
+            12449327
+          ]
+        },
+        {
+          "needle": "dynamic-tools-for-thread-start-requested",
+          "positions": [
+            3097094,
+            12502903
+          ]
+        },
+        {
+          "needle": "thread/startAeon",
+          "positions": [
+            2165073,
+            2170348,
+            2800648,
+            3198721
+          ]
+        },
+        {
+          "needle": " as Bpe",
+          "positions": [
+            110492
+          ]
+        },
+        {
+          "needle": "orchestrator_skills",
+          "positions": [
+            2605436,
+            2794079
+          ]
+        },
+        {
+          "needle": "aeonExecutionTarget",
+          "positions": [
+            2791685,
+            2795168,
+            2796952,
+            7658186
+          ]
+        },
+        {
+          "needle": "threadStartKind===`aeon`",
+          "positions": [
+            2367565,
+            2585294,
+            2741814,
+            7661791
+          ]
+        },
+        {
+          "needle": "threadStartKind!==`aeon`",
+          "positions": [
+            2801322,
+            3166714
+          ]
+        },
+        {
+          "needle": "app-server-request",
+          "positions": [
+            2187721
+          ]
+        },
+        {
+          "needle": "app_server_request",
+          "positions": [
+            2174655,
+            2179451,
+            2187412,
+            3773132,
+            12053451
+          ]
+        },
+        {
+          "needle": "/onboarding/aeon-initialization",
+          "positions": [
+            2750504,
+            3198340,
+            3198469,
+            3750932
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/app-primary-58a09006cc0c.js",
+      "size": 2483376,
+      "sha256": "ff4e0c0ba63a7332618339e31b27b84f88722aaee6444ea8e6ed2802d0696e8d",
+      "matches": [
+        {
+          "needle": " as Bpe",
+          "positions": [
+            50439
+          ]
+        },
+        {
+          "needle": "threadStartKind===`aeon`",
+          "positions": [
+            917913
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/app-shared-2eda13eb7044.js",
+      "size": 5899321,
+      "sha256": "c80d66db1f49116cef334122f981c6620826f3352c038765b2b5cb92b135fd08",
+      "matches": [
+        {
+          "needle": "function Bpe(",
+          "positions": [
+            620990
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/content-1f1f0ca97f9a.js",
+      "size": 1168875,
+      "sha256": "5238cb830d0928e6824b7e3fdb619a41ac158adcaf911b385b4b737143009cba",
+      "matches": [
+        {
+          "needle": "orchestrator_skills",
+          "positions": [
+            703880
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/panel-2f4bbdb1fd9a.js",
+      "size": 256212,
+      "sha256": "b68d4a8d4e139c3e344235d67b5429409b9b5fca493ea9af52a47eb059e2636b",
+      "matches": [
+        {
+          "needle": "app-server-request",
+          "positions": [
+            65162
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/presentation-56c8dc7d3e86.js",
+      "size": 3489991,
+      "sha256": "76e440de4c8306e8fb05eee5a06d52cf2fdb6be584bb6db502127ca7d450e2cf",
+      "matches": [
+        {
+          "needle": "function Bpe(",
+          "positions": [
+            270948
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/register-DNfAakVi-d38eeaea0018.js",
+      "size": 4608973,
+      "sha256": "a9fc8bc4cb5f77d249d31b2f1de851037e84812053cc74594fcbbf19d5bbf33a",
+      "matches": [
+        {
+          "needle": "function Bpe(",
+          "positions": [
+            484607
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/render-X3XFXER2-5b7cb557da4f.js",
+      "size": 1443637,
+      "sha256": "b3e4d2747c1a5b60ffc6dd1d53e737eddfcd967fde2dac98d4c15084b890f7cc",
+      "matches": [
+        {
+          "needle": "function Bpe(",
+          "positions": [
+            19351
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/runtime.worker-57006b1ba70d.js",
+      "size": 4571673,
+      "sha256": "78cee66f364229964758309383ad0b94e7433c8fa6fa48c9ece48a12e7648efa",
+      "matches": [
+        {
+          "needle": "function Bpe(",
+          "positions": [
+            839944
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/runtime.worker-aa68b08042af.js",
+      "size": 4228564,
+      "sha256": "6c0e0dd5c05d690b866ddc4e51ca6357c5443f42e427fd23650fb73b9a71524a",
+      "matches": [
+        {
+          "needle": "function Bpe(",
+          "positions": [
+            665978
+          ]
+        }
+      ]
+    }
+  ]
+}

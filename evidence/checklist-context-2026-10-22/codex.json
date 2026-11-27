@@ -1,0 +1,75 @@
+[
+  {
+    "error": null,
+    "events": [
+      {
+        "text": "Checking MCP tool approval policies",
+        "type": "activity"
+      },
+      {
+        "items": [
+          {
+            "status": "in_progress",
+            "text": "Inventory SQLite schema quirks and map Postgres equivalents"
+          },
+          {
+            "status": "pending",
+            "text": "Provision Postgres and translate migration definitions"
+          },
+          {
+            "status": "pending",
+            "text": "Transfer records and reconcile counts, keys, and sequences"
+          },
+          {
+            "status": "pending",
+            "text": "Switch application connections and verify rollback readiness"
+          }
+        ],
+        "type": "todo"
+      }
+    ],
+    "reply": "Ready",
+    "request": {
+      "system": "You are codex (@codex), one of several AI models in a group chat with a human.\nYou are the only model in the room right now.\nMessages from the human and from other models arrive with the speaker's name in square brackets, like \"[Human]: ...\". Do not put your own name in front of your replies.\nTo ask another model something, write its @handle. Only do that when you need its input.\nIf you have nothing useful to add, reply with exactly [pass] and nothing else.\nYou may read the workspace but must not change any files.\n",
+      "turns": [
+        {
+          "content": "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
+          "role": "User"
+        }
+      ]
+    },
+    "turn": 1
+  },
+  {
+    "error": null,
+    "events": [
+      {
+        "text": "Checking MCP tool approval policies",
+        "type": "activity"
+      },
+      {
+        "text": "Thinking",
+        "type": "activity"
+      }
+    ],
+    "reply": "The original checklist is unavailable in my current context, so I can’t update it while preserving the four step texts exactly.",
+    "request": {
+      "system": "You are codex (@codex), one of several AI models in a group chat with a human.\nYou are the only model in the room right now.\nMessages from the human and from other models arrive with the speaker's name in square brackets, like \"[Human]: ...\". Do not put your own name in front of your replies.\nTo ask another model something, write its @handle. Only do that when you need its input.\nIf you have nothing useful to add, reply with exactly [pass] and nothing else.\nYou may read the workspace but must not change any files.\n",
+      "turns": [
+        {
+          "content": "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
+          "role": "User"
+        },
+        {
+          "content": "Ready",
+          "role": "Assistant"
+        },
+        {
+          "content": "[Human]: Mark step 2 in progress in the checklist you just created. Preserve all four original step texts exactly, mark step 1 completed, and leave steps 3 and 4 pending. Use your checklist tool. Do not read or write files or run commands. If the original list is unavailable, say so rather than inventing replacement steps.",
+          "role": "User"
+        }
+      ]
+    },
+    "turn": 2
+  }
+]

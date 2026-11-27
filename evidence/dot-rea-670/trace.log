@@ -1,0 +1,62 @@
+[
+  {
+    label: 'file-reader',
+    name: 'Fe',
+    evidence_id: 'ev_eb7a7de6a82e824e6af56f2eb701aa32a50c9e6b30f6c945604834da8f9ed6b1',
+    status: 'found',
+    summary: {
+      total_seed_matches: 1,
+      traversed_nodes: 2,
+      traversed_relations: 1,
+      traversed_functions: 2,
+      traversed_modules: 1,
+      relevant_unknowns: 18
+    },
+    error: undefined
+  },
+  {
+    label: 'correction',
+    name: 'Jn',
+    evidence_id: 'ev_cd4028645e50ad1db500210975e6dc402f9a87e677d07dd27485e4c02e58c1e1',
+    status: 'found',
+    summary: {
+      total_seed_matches: 1,
+      traversed_nodes: 2,
+      traversed_relations: 1,
+      traversed_functions: 2,
+      traversed_modules: 1,
+      relevant_unknowns: 1
+    },
+    error: undefined
+  },
+  {
+    label: 'summary',
+    name: 'Zn',
+    evidence_id: 'ev_1e359cfa99130b03c290205e73f980d03cb7827951d590d1720204c8bbf463c7',
+    status: 'found',
+    summary: {
+      total_seed_matches: 1,
+      traversed_nodes: 2,
+      traversed_relations: 1,
+      traversed_functions: 2,
+      traversed_modules: 1,
+      relevant_unknowns: 2
+    },
+    error: undefined
+  },
+  {
+    label: 'workspace-ui',
+    name: 'Ue',
+    evidence_id: 'ev_1e38167223d0067247e088ee2645347914b8e9ddbfd2ab30ca2f619c3ce6c833',
+    status: 'found',
+    summary: {
+      total_seed_matches: 1,
+      traversed_nodes: 1,
+      traversed_relations: 0,
+      traversed_functions: 1,
+      traversed_modules: 1,
+      relevant_unknowns: 41
+    },
+    error: undefined
+  }
+]

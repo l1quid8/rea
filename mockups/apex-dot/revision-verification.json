@@ -1,0 +1,20 @@
+{
+  "scope": "mockup only",
+  "source": "mockups/apex-dot/index.html",
+  "checks": {
+    "javascript_syntax": "passed",
+    "unique_ids": "passed",
+    "assistant_right_rail_removed": "passed",
+    "stale_sidebar_references_removed": "passed",
+    "browser_connections_selection_and_count": "passed",
+    "browser_skills_menu": "passed",
+    "browser_approval_two_checks_and_completion": "passed",
+    "browser_pause_and_mini_state": "passed",
+    "browser_full_and_alongside_layouts": "visually verified"
+  },
+  "console": "Observed MetaMask extension errors; no mockup-origin errors in inspected log entries.",
+  "screenshots": [
+    "revised-full-view.png",
+    "revised-alongside-work.png"
+  ]
+}

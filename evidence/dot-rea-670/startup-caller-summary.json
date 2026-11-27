@@ -1,0 +1,260 @@
+[
+  {
+    "label": "startup",
+    "name": "HM",
+    "evidence_id": "ev_f8c10780a52659e6921d40fd59f3de2edecb0c409df7114ca1c2ff5f9cdb393b",
+    "status": "found",
+    "summary": {
+      "total_seed_matches": 1,
+      "traversed_nodes": 2,
+      "traversed_relations": 1,
+      "traversed_functions": 2,
+      "traversed_modules": 1,
+      "relevant_unknowns": 5828
+    },
+    "nodes": [
+      {
+        "kind": "call-site",
+        "label": "call",
+        "properties": {},
+        "identity": {
+          "artifact_sha256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+          "module_path": ".vite/build/src-CsH31EEu.js",
+          "source_range": {
+            "start": {
+              "line": 691,
+              "column": 24074
+            },
+            "end": {
+              "line": 691,
+              "column": 24850
+            }
+          },
+          "role_key": "call:call:call:922603:923379"
+        }
+      },
+      {
+        "kind": "function",
+        "label": "HM",
+        "properties": {
+          "name": "HM"
+        },
+        "identity": {
+          "artifact_sha256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+          "module_path": ".vite/build/src-CsH31EEu.js",
+          "source_range": {
+            "start": {
+              "line": 691,
+              "column": 24853
+            },
+            "end": {
+              "line": 691,
+              "column": 27471
+            }
+          },
+          "role_key": "callable:callable:function:923382:926000"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "source_node_id": "jsrg_node_32e89b42a1b3705235b5afdebe49a2833982e687a135ab89f3a5393124a27900",
+        "target_node_id": "jsrg_node_6bc88d0b4542c7eca2afad87a4259412d1d23d0e41d18e3c09ea3aafd6189199",
+        "relation": "calls",
+        "resolution": "resolved",
+        "properties": {},
+        "evidence": {
+          "context_id": "jsrg_evidence_6e77860e532ca863aac181828227be46cf4a065c08253b8cd02e04e4c39579ea",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": ".vite/build/src-CsH31EEu.js",
+              "start": {
+                "line": 691,
+                "column": 24074
+              },
+              "end": {
+                "line": 691,
+                "column": 24850
+              }
+            }
+          }
+        },
+        "relation_id": "jsrg_relation_28be602caa85657c58fcfef411bcb2a3b83070fc1611d98cc9a407b23e2207fe"
+      }
+    ]
+  },
+  {
+    "label": "attribution",
+    "name": "nT",
+    "evidence_id": "ev_b843a4b5c713dc852a9deb43f4caf375837af02a2511860ee762feb1ac7605ed",
+    "status": "found",
+    "summary": {
+      "total_seed_matches": 1,
+      "traversed_nodes": 2,
+      "traversed_relations": 1,
+      "traversed_functions": 2,
+      "traversed_modules": 1,
+      "relevant_unknowns": 5828
+    },
+    "nodes": [
+      {
+        "kind": "call-site",
+        "label": "call",
+        "properties": {},
+        "identity": {
+          "artifact_sha256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+          "module_path": ".vite/build/src-CsH31EEu.js",
+          "source_range": {
+            "start": {
+              "line": 691,
+              "column": 26265
+            },
+            "end": {
+              "line": 691,
+              "column": 26330
+            }
+          },
+          "role_key": "call:call:call:924794:924859"
+        }
+      },
+      {
+        "kind": "function",
+        "label": "nT",
+        "properties": {
+          "name": "nT"
+        },
+        "identity": {
+          "artifact_sha256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+          "module_path": ".vite/build/src-CsH31EEu.js",
+          "source_range": {
+            "start": {
+              "line": 596,
+              "column": 40638
+            },
+            "end": {
+              "line": 596,
+              "column": 40821
+            }
+          },
+          "role_key": "callable:callable:function:676996:677179"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "source_node_id": "jsrg_node_3c09b1ea353d7ea377cfeb612182810661cf93a4358adda95960b9ee0f2d3306",
+        "target_node_id": "jsrg_node_aa133ada80155e867a1b8309c05a58fe693a651a71cbb117500164a3f9585e1f",
+        "relation": "calls",
+        "resolution": "resolved",
+        "properties": {},
+        "evidence": {
+          "context_id": "jsrg_evidence_6e77860e532ca863aac181828227be46cf4a065c08253b8cd02e04e4c39579ea",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": ".vite/build/src-CsH31EEu.js",
+              "start": {
+                "line": 691,
+                "column": 26265
+              },
+              "end": {
+                "line": 691,
+                "column": 26330
+              }
+            }
+          }
+        },
+        "relation_id": "jsrg_relation_98ba8dcbea3ac2a6e15969e32c6586a3bcf1ca24f5fc3fcdd277a30048f82b49"
+      }
+    ]
+  },
+  {
+    "label": "aeon-config",
+    "name": "tT",
+    "evidence_id": "ev_95a64b920a51d3cea8d9cf44dbd3093a5f1fc26191e211dd6312c56dbdb51cd4",
+    "status": "found",
+    "summary": {
+      "total_seed_matches": 1,
+      "traversed_nodes": 2,
+      "traversed_relations": 1,
+      "traversed_functions": 2,
+      "traversed_modules": 1,
+      "relevant_unknowns": 5828
+    },
+    "nodes": [
+      {
+        "kind": "function",
+        "label": "tT",
+        "properties": {
+          "name": "tT"
+        },
+        "identity": {
+          "artifact_sha256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+          "module_path": ".vite/build/src-CsH31EEu.js",
+          "source_range": {
+            "start": {
+              "line": 596,
+              "column": 40305
+            },
+            "end": {
+              "line": 596,
+              "column": 40638
+            }
+          },
+          "role_key": "callable:callable:function:676663:676996"
+        }
+      },
+      {
+        "kind": "call-site",
+        "label": "call",
+        "properties": {},
+        "identity": {
+          "artifact_sha256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+          "module_path": ".vite/build/src-CsH31EEu.js",
+          "source_range": {
+            "start": {
+              "line": 691,
+              "column": 29199
+            },
+            "end": {
+              "line": 691,
+              "column": 29291
+            }
+          },
+          "role_key": "call:call:call:927728:927820"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "source_node_id": "jsrg_node_aec65d10cd5abd8d41409c6a9f74844f03550fd442200698166ff6bea3ac6117",
+        "target_node_id": "jsrg_node_2c812c746ff196614f34eae8ceb2b1a40652ee286a8108fd96c06429d63c6b58",
+        "relation": "calls",
+        "resolution": "resolved",
+        "properties": {},
+        "evidence": {
+          "context_id": "jsrg_evidence_6e77860e532ca863aac181828227be46cf4a065c08253b8cd02e04e4c39579ea",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": ".vite/build/src-CsH31EEu.js",
+              "start": {
+                "line": 691,
+                "column": 29199
+              },
+              "end": {
+                "line": 691,
+                "column": 29291
+              }
+            }
+          }
+        },
+        "relation_id": "jsrg_relation_22466972ba8e2d24cea239b67776b3d9117fa28596491d13443e990bcaf210d0"
+      }
+    ]
+  }
+]

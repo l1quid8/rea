@@ -1,0 +1,10 @@
+   Compiling apex-core v0.8.2 (/Users/tylercaldwell/Downloads/apex-deck/crates/apex-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.86s
+     Running tests/checklist_context.rs (target/debug/deps/checklist_context-af74ace419f72b0e)
+
+running 2 tests
+test concurrent_turns_restore_checklist_context ... ok
+test checklist_context_survives_turns_and_restart_but_clear_removes_it ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,205 @@
+{
+  "at": "2026-10-22T07:53:37.915Z",
+  "archive": "/Applications/ChatGPT.app/Contents/Resources/app.asar",
+  "archiveSHA256": "9d0260dd37f9c45546d5a89d9d782b8362c9957b70b992e2c3f91df60a046b07",
+  "archiveUnchangedSinceScan": true,
+  "checks": [
+    {
+      "id": "D1-orbit-attribution",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "D2-aeon-create-config",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "D3-thread-start-dispatch",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "D4-durable-allowlist",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "D5-local-pipeline-gate",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "D6-memory-status",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "D7-prompt-overrides",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "D8-builder-gates",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "W1-workspace-wrapper",
+      "path": "/webview/assets/memory-f83447bfde9f.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "W2-workspace-memory-caller",
+      "path": "/webview/assets/workspace-agent-landing-ac5864b5b632.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "W3-workspace-lazy-import",
+      "path": "/webview/assets/workspace-agent-landing-ac5864b5b632.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "W4-tree-query",
+      "path": "/webview/assets/memory-b678f2c23aa6.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "W5-file-query",
+      "path": "/webview/assets/memory-b678f2c23aa6.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "W6-file-reader",
+      "path": "/webview/assets/memory-b678f2c23aa6.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "W7-workspace-set-memory",
+      "path": "/webview/assets/assistant-55eb9b2a8a49.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "W8-workspace-config-writer",
+      "path": "/webview/assets/query-ba450daf35dc.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C1-saved-memory-query",
+      "path": "/webview/assets/chatgpt-saved-memory-state-fa3731d858dd.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C2-saved-memory-ui",
+      "path": "/webview/assets/saved-memories-385516c3c951.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C3-bio-renderer",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C4-bio-renderer-caller",
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C5-about-you-read",
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C6-about-you-write",
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C7-about-you-write-caller",
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C8-local-summary-reader",
+      "path": "/.vite/build/main-JI9qDiXp.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C9-local-summary-registration",
+      "path": "/.vite/build/main-JI9qDiXp.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "C10-chatgpt-import-prompt",
+      "path": "/webview/assets/app-primary-9bb8fd8d770a.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "A1-dot-activity-schema",
+      "path": "/webview/assets/side-panel-3b170287d24e.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    },
+    {
+      "id": "A2-dot-activity-stream",
+      "path": "/webview/assets/side-panel-3b170287d24e.js",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "exactBytes": true
+    }
+  ],
+  "passed": true
+}

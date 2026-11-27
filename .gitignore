@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# --- Rebuildable ballast: fetched tools, downloaded targets, big generated dumps ---
+# Ghidra install + zip (re-download from the release page)
+/tools/ghidra.zip
+/tools/ghidra_*/
+
+# Downloaded binaries, symbol bundles, extracted packages, Ghidra project stores
+/targets/*/
+
+# Python venv / model weights for the video pipeline
+/pipeline/rented/.facevenv/
+/pipeline/rented/.facemodels/
+/pipeline/rented/__pycache__/
+
+# Ghidra project stores
+/ghidra-proj-cli/*.rep/
+/ghidra-proj-cli/*.lock
+/ghidra-proj-cli/*.lock~
+
+# Compiled smoke binary + dSYM
+/verification/ghidra-smoke
+/verification/ghidra-smoke.dSYM/
+
+# Extracted webview payloads under openai-codex-extract are kept; results kept.
+
+# Oversized generated analysis dumps (multi-hundred-MB JSON; regenerate from source + scan.mjs)
+/evidence/dot-rea-670/analysis.json
+/evidence/dot-rea-670/tree-trace-input.json
+/evidence/dot-rea-670/startup-analysis.json

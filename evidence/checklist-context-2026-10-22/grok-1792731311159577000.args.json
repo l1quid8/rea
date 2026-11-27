@@ -1,0 +1,1 @@
+["--prompt-file", "/dev/stdin", "--output-format", "streaming-messages-json", "--include-partial-messages", "--model", "grok-4.7-build-fast", "--deny", "Edit", "--deny", "Write", "--deny", "Bash"]

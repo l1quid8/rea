@@ -1,0 +1,812 @@
+{
+  "evidence_id": "ev_eb7a7de6a82e824e6af56f2eb701aa32a50c9e6b30f6c945604834da8f9ed6b1",
+  "subject": null,
+  "provider": {
+    "id": "rea-javascript-application-workflows",
+    "name": "REA JavaScript application workflows",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.javascript-semantic-trace",
+  "operation": "trace_javascript_semantics",
+  "parameters": {
+    "application_evidence_id": "ev_af9e6968bb15c7186844cc4e2b4303e5cef8327309a212b26b356ef8012ce5f7",
+    "query": {
+      "seed": {
+        "kind": "semantic-node",
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b"
+      },
+      "direction": "callers"
+    }
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "query_id": "jsrq_91f829894a63a853c5d9eeecd3074d80e84d09ca4be2e7879955596ad5da27c7",
+    "source_graph_id": "jsrg_48605a34e46b12c3fbfb278b76820343f184cff4390d233bc13357dfcb5db6ea",
+    "seed": {
+      "kind": "semantic-node",
+      "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b"
+    },
+    "direction": "callers",
+    "status": "found",
+    "seed_node_ids": [
+      "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b"
+    ],
+    "evidence_contexts": [
+      {
+        "authority": "ast-static-analysis",
+        "state": "observed",
+        "confidence": "exact",
+        "artifact": {
+          "available": true,
+          "artifact_id": "art_537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb",
+          "sha256": "537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb"
+        },
+        "extractor": {
+          "name": "rea-javascript-semantic-analysis",
+          "version": "1",
+          "operation": "analyze_javascript_application",
+          "executable_sha256": null
+        },
+        "coverage": {
+          "status": "complete",
+          "truncated": false,
+          "omitted_count": 0,
+          "limits": []
+        },
+        "limitations": [],
+        "evidence_ids": [],
+        "context_id": "jsrg_evidence_0d86ebeb16646c92cb269c26ac63d7eb060083b52c752d14e111935bdf155359"
+      },
+      {
+        "authority": "unknown",
+        "state": "unknown",
+        "confidence": "unknown",
+        "artifact": {
+          "available": true,
+          "artifact_id": "art_537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb",
+          "sha256": "537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb"
+        },
+        "extractor": {
+          "name": "rea-javascript-semantic-analysis",
+          "version": "1",
+          "operation": "analyze_javascript_application",
+          "executable_sha256": null
+        },
+        "coverage": {
+          "status": "complete",
+          "truncated": false,
+          "omitted_count": 0,
+          "limits": []
+        },
+        "limitations": [
+          "Dynamic syntax prevents an exact static relationship."
+        ],
+        "evidence_ids": [],
+        "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6"
+      },
+      {
+        "authority": "static-relationship-inference",
+        "state": "inferred",
+        "confidence": "high",
+        "artifact": {
+          "available": true,
+          "artifact_id": "art_537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb",
+          "sha256": "537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb"
+        },
+        "extractor": {
+          "name": "rea-javascript-semantic-analysis",
+          "version": "1",
+          "operation": "analyze_javascript_application",
+          "executable_sha256": null
+        },
+        "coverage": {
+          "status": "complete",
+          "truncated": false,
+          "omitted_count": 0,
+          "limits": []
+        },
+        "limitations": [
+          "This relationship is a conservative static candidate; it does not prove runtime execution or causal flow."
+        ],
+        "evidence_ids": [],
+        "context_id": "jsrg_evidence_ac807f5011ce339aa86aba4b9b69be58f09fba490d59350f33dcb8bdd6499f83"
+      }
+    ],
+    "nodes": [
+      {
+        "kind": "call-site",
+        "identity": {
+          "artifact_sha256": "537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb",
+          "module_path": "webview/assets/memory-cb5b077b85cb.js",
+          "source_range": {
+            "start": {
+              "line": 2,
+              "column": 7097
+            },
+            "end": {
+              "line": 2,
+              "column": 7125
+            }
+          },
+          "role_key": "call:call:call:9437:9465"
+        },
+        "function_node_id": "jsrg_node_1fab076d83c006de640de928d5ee28019c687347e23c66818d39419049c6fa55",
+        "application_node_ids": [],
+        "label": "call",
+        "properties": {},
+        "evidence": {
+          "context_id": "jsrg_evidence_0d86ebeb16646c92cb269c26ac63d7eb060083b52c752d14e111935bdf155359",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 7097
+              },
+              "end": {
+                "line": 2,
+                "column": 7125
+              }
+            }
+          }
+        },
+        "node_id": "jsrg_node_3965e8f5e553f2e8c7fa23f177b9e0dd59dbaec346a5964b04c29b310f7677b4"
+      },
+      {
+        "kind": "function",
+        "identity": {
+          "artifact_sha256": "537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb",
+          "module_path": "webview/assets/memory-cb5b077b85cb.js",
+          "source_range": {
+            "start": {
+              "line": 2,
+              "column": 2118
+            },
+            "end": {
+              "line": 2,
+              "column": 3611
+            }
+          },
+          "role_key": "callable:callable:function:4458:5951"
+        },
+        "function_node_id": null,
+        "application_node_ids": [],
+        "label": "Fe",
+        "properties": {
+          "name": "Fe"
+        },
+        "evidence": {
+          "context_id": "jsrg_evidence_0d86ebeb16646c92cb269c26ac63d7eb060083b52c752d14e111935bdf155359",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2118
+              },
+              "end": {
+                "line": 2,
+                "column": 3611
+              }
+            }
+          }
+        },
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b"
+      }
+    ],
+    "relations": [
+      {
+        "source_node_id": "jsrg_node_3965e8f5e553f2e8c7fa23f177b9e0dd59dbaec346a5964b04c29b310f7677b4",
+        "target_node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "relation": "calls",
+        "resolution": "resolved",
+        "properties": {},
+        "evidence": {
+          "context_id": "jsrg_evidence_ac807f5011ce339aa86aba4b9b69be58f09fba490d59350f33dcb8bdd6499f83",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 7097
+              },
+              "end": {
+                "line": 2,
+                "column": 7125
+              }
+            }
+          }
+        },
+        "relation_id": "jsrg_relation_f76ce1e32bd150c7777db70423c22e85ed0928f7e3b04028a0b64769e1748856"
+      }
+    ],
+    "unknowns": [
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2971
+              },
+              "end": {
+                "line": 2,
+                "column": 2984
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_0dbc4d3d56411503a9af66246e4b7d9c60aa324ca99757fd36050325d5cee508"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported OptionalMemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3099
+              },
+              "end": {
+                "line": 2,
+                "column": 3121
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_3515392a7f358de302c504f07578a2987760485b0979bbe8d48ce5eb11c20b2d"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Call target le is imported from outside this source.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3531
+              },
+              "end": {
+                "line": 2,
+                "column": 3533
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_35ee5b167c02dd7a6165e33b511a03fd96505ecea4293cb0eaf3b6cb24bce9ee"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Call target P is imported from outside this source.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2993
+              },
+              "end": {
+                "line": 2,
+                "column": 2994
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_482bed0cbf734414cc8fa117ca43dab549dad581739c3905c6b0dfd9d33ccb37"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unresolved call target Number.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3213
+              },
+              "end": {
+                "line": 2,
+                "column": 3219
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_5251e0c4cf0641535486a22b358a35eb1aacda5fc2f0ef18f356e563216c2bf1"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported OptionalMemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3153
+              },
+              "end": {
+                "line": 2,
+                "column": 3167
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_53f22b858c762231198f1a928ad4777b22f33686486ada1abd34cd7aecfb277e"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported OptionalMemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3099
+              },
+              "end": {
+                "line": 2,
+                "column": 3113
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_54cbcbe3030a7e1a893d1793302dff2fd916a87b8c28b9913157049a1942b526"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2239
+              },
+              "end": {
+                "line": 2,
+                "column": 2248
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_675bf596e683921bc54caa48d37657d0119ac3a5aa658d3559ebdb6db7066896"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3059
+              },
+              "end": {
+                "line": 2,
+                "column": 3075
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_79a129f8ffcac4f71d7276a09b0575c85c3ad0ab77028c2eda5a811c89ff0d1b"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported OptionalMemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3293
+              },
+              "end": {
+                "line": 2,
+                "column": 3307
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_8a9d24c59166ea3fed69b966cd00de254f66caf08540704d3b6ba9e30bfabe2e"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Call target H is imported from outside this source.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2868
+              },
+              "end": {
+                "line": 2,
+                "column": 2869
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_adcb9bbf28a4147285eabefc68a31a79608e47a4bddb5b5ca7b13659b3c2a5ff"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3220
+              },
+              "end": {
+                "line": 2,
+                "column": 3233
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_af412c4f11ec34cf3af474b7ec0d1aae7a7b395ba89fc37396a430b2713175ae"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2725
+              },
+              "end": {
+                "line": 2,
+                "column": 2738
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_b6b9604553a5437426385865c3cb16b1a5703a773682cb6e40203b16e4070730"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2971
+              },
+              "end": {
+                "line": 2,
+                "column": 2992
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_ca22ccfb7854b2a8496bbb3337edda692822de4d8d13f0a149d208c8186c23d3"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3256
+              },
+              "end": {
+                "line": 2,
+                "column": 3271
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_d63b61baaee4bc3e2a579fac48fa85e866f920799ee9e0bee6675c0e2c732ffa"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2409
+              },
+              "end": {
+                "line": 2,
+                "column": 2425
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_dff235b4542bcfda1b89a50c48c5e59beb6efc724c3f028eb74963697e9ac972"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unresolved call target Error.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 2903
+              },
+              "end": {
+                "line": 2,
+                "column": 2908
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_e5cbb0a0ac84f60a81c6d86f0e3f3cd7ab599e63446899fae881cb5e5457b579"
+      },
+      {
+        "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unresolved call target Error.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_54675ff518e397ac97a658841942adaa65a05403f12bac8392be53da8ea4cdd6",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/memory-cb5b077b85cb.js",
+              "start": {
+                "line": 2,
+                "column": 3170
+              },
+              "end": {
+                "line": 2,
+                "column": 3175
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_f718e6edd2c866a6a4da363d2354155e421b587ad8926b121e4853a0f1e8abd1"
+      }
+    ],
+    "expected_match_node_ids": [],
+    "summary": {
+      "total_seed_matches": 1,
+      "traversed_nodes": 2,
+      "traversed_relations": 1,
+      "traversed_functions": 2,
+      "traversed_modules": 1,
+      "relevant_unknowns": 18
+    },
+    "coverage": {
+      "status": "partial"
+    },
+    "limitations": [
+      "Boundary extraction covers unshadowed JSON/global coercions plus parse and validation method candidates.",
+      "Child-process extraction covers asynchronous node:child_process creation, literal argv/env/stdio options, exit/error listeners, and kill signals.",
+      "Configuration extraction covers process.env, process.argv, node:fs reads, and direct logical defaults.",
+      "Event extraction covers EventEmitter-style literal registrations, removals, and dispatch candidates; dynamic names remain unknown.",
+      "Function fingerprints are static candidates; equal digests can remain ambiguous and do not prove behavioral equivalence.",
+      "Local data flow does not claim control-flow-sensitive reaching definitions or arbitrary dynamic property resolution.",
+      "Promise ownership covers explicit unshadowed Promise construction, static factories, aggregation, chaining, and await syntax only.",
+      "Relevant dynamic, unsupported, incomplete, or ambiguous semantics remain unknown.",
+      "Request extraction covers fetch, WebSocket, node:http/node:https construction, direct option fields, and exact local response consumers.",
+      "Resource extraction covers built-in filesystem/network acquisition and exact local close/destroy/end handles.",
+      "Semantic graph reachability is a static inference and does not prove runtime execution.",
+      "Semantic unknown retention reached an effective capacity. Omission coverage counts examined emission occurrences by family and reason, including repeats; it does not count unexamined source frontiers or distinct discarded identities.",
+      "The semantic graph contains static syntax observations and conservative relationship candidates; it does not claim runtime execution.",
+      "Timer extraction covers global or node:timers scheduling and exact local-handle cancellation."
+    ],
+    "source_evidence_id": "ev_af9e6968bb15c7186844cc4e2b4303e5cef8327309a212b26b356ef8012ce5f7",
+    "evidence_links": [
+      "ev_af9e6968bb15c7186844cc4e2b4303e5cef8327309a212b26b356ef8012ce5f7"
+    ]
+  },
+  "confidence": "inferred",
+  "authority": "analyst-inference",
+  "environment": null,
+  "limitations": [
+    "Artifact identity is unavailable for this observation.",
+    "Boundary extraction covers unshadowed JSON/global coercions plus parse and validation method candidates.",
+    "Child-process extraction covers asynchronous node:child_process creation, literal argv/env/stdio options, exit/error listeners, and kill signals.",
+    "Configuration extraction covers process.env, process.argv, node:fs reads, and direct logical defaults.",
+    "Event extraction covers EventEmitter-style literal registrations, removals, and dispatch candidates; dynamic names remain unknown.",
+    "Function fingerprints are static candidates; equal digests can remain ambiguous and do not prove behavioral equivalence.",
+    "Local data flow does not claim control-flow-sensitive reaching definitions or arbitrary dynamic property resolution.",
+    "Promise ownership covers explicit unshadowed Promise construction, static factories, aggregation, chaining, and await syntax only.",
+    "Relevant dynamic, unsupported, incomplete, or ambiguous semantics remain unknown.",
+    "Request extraction covers fetch, WebSocket, node:http/node:https construction, direct option fields, and exact local response consumers.",
+    "Resource extraction covers built-in filesystem/network acquisition and exact local close/destroy/end handles.",
+    "Semantic graph reachability is a static inference and does not prove runtime execution.",
+    "Semantic unknown retention reached an effective capacity. Omission coverage counts examined emission occurrences by family and reason, including repeats; it does not count unexamined source frontiers or distinct discarded identities.",
+    "The semantic graph contains static syntax observations and conservative relationship candidates; it does not claim runtime execution.",
+    "Timer extraction covers global or node:timers scheduling and exact local-handle cancellation."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_af9e6968bb15c7186844cc4e2b4303e5cef8327309a212b26b356ef8012ce5f7"
+  ]
+}

@@ -1,0 +1,2 @@
+file '/Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-204822/face/cmp4_s05_him.mp4'
+file '/Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-204822/face/cmp4_s06_her.mp4'

@@ -1,0 +1,416 @@
+Fetching instances...
+Fetching templates and snapshots...
+
+Estimated cost: $1.10/hr
+Creating instance...
+Created instance 0; cleanup will delete only this instance.
+Fetching instances...
+Usage:
+  tnr connect [instance_id] [flags]
+
+Flags:
+  -h, --help             help for connect
+  -t, --tunnel strings   Port forwarding (can specify multiple times: -t 8080 -t 3000)
+
+Global Flags:
+      --json   Output in JSON format (non-interactive)
+  -y, --yes    Skip confirmation prompts
+
+{
+  "error": "usage error: instance '0' is not running (status: STARTING)"
+}
+
+Fetching instances...
+Usage:
+  tnr connect [instance_id] [flags]
+
+Flags:
+  -h, --help             help for connect
+  -t, --tunnel strings   Port forwarding (can specify multiple times: -t 8080 -t 3000)
+
+Global Flags:
+      --json   Output in JSON format (non-interactive)
+  -y, --yes    Skip confirmation prompts
+
+{
+  "error": "usage error: instance '0' is not running (status: STARTING)"
+}
+
+Fetching instances...
+Checking SSH keys...
+Warning: Permanently added '[198.145.126.228]:31129' (ED25519) to the list of known hosts.
+Update available: v2.1.0 → v2.2.0. Automatic update skipped (last attempt Wed, 28 Oct 2026 03:19:26 UTC). Run 'tnr update' to retry now.
+Uploading /Users/tylercaldwell/Downloads/REA/pipeline/rented/run_test.sh to svnjbr9x:/home/ubuntu/job/
+sending incremental file list
+run_test.sh
+         13,546 100%    0.00kB/s    0:00:00           13,546 100%    0.00kB/s    0:00:00 (xfr#1, to-chk=0/1)
+Uploading /Users/tylercaldwell/Downloads/REA/pipeline/rented/shots_pair.csv to svnjbr9x:/home/ubuntu/job/
+sending incremental file list
+shots_pair.csv
+            502 100%    0.00kB/s    0:00:00              502 100%    0.00kB/s    0:00:00 (xfr#1, to-chk=0/1)
+Uploading /Users/tylercaldwell/Downloads/REA/pipeline/rented/preflight.py to svnjbr9x:/home/ubuntu/job/
+sending incremental file list
+preflight.py
+          3,433 100%    0.00kB/s    0:00:00            3,433 100%    0.00kB/s    0:00:00 (xfr#1, to-chk=0/1)
+Uploading /Users/tylercaldwell/Downloads/REA/pipeline/work/source_720p24.mp4 to svnjbr9x:/home/ubuntu/job/
+sending incremental file list
+source_720p24.mp4
+         32,768   0%    0.00kB/s    0:00:00        3,370,046 100%    5.90MB/s    0:00:00 (xfr#1, to-chk=0/1)
+Uploading /Users/tylercaldwell/Downloads/her_reference.jpg to svnjbr9x:/home/ubuntu/job/
+sending incremental file list
+her_reference.jpg
+         32,768  23%    0.00kB/s    0:00:00          142,208 100%  104.37MB/s    0:00:00 (xfr#1, to-chk=0/1)
+Uploading /Users/tylercaldwell/Downloads/him_reference.jpg to svnjbr9x:/home/ubuntu/job/
+sending incremental file list
+him_reference.jpg
+         32,768  26%    0.00kB/s    0:00:00          121,824 100%   84.93MB/s    0:00:00 (xfr#1, to-chk=0/1)
+Uploading /Users/tylercaldwell/Downloads/kling_20261026_VIDEO_Recreate_t_3250_0.mp4 to svnjbr9x:/home/ubuntu/job/
+sending incremental file list
+kling_20261026_VIDEO_Recreate_t_3250_0.mp4
+         32,768   0%    0.00kB/s    0:00:00        5,242,880  68%    4.85MB/s    0:00:00        7,208,960  94%    3.37MB/s    0:00:00        7,655,420 100%    3.25MB/s    0:00:02 (xfr#1, to-chk=0/1)
+Transfer complete
+[   0m] installing pinned PyTorch 2.8 CUDA 12.8 wheels
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Collecting torch==2.8.0
+  Downloading https://download-r2.pytorch.org/whl/cu128/torch-2.8.0%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (30 kB)
+Collecting torchvision==0.23.0
+  Downloading https://download-r2.pytorch.org/whl/cu128/torchvision-0.23.0%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+Collecting torchaudio==2.8.0
+  Downloading https://download-r2.pytorch.org/whl/cu128/torchaudio-2.8.0%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (7.2 kB)
+Collecting filelock (from torch==2.8.0)
+  Downloading filelock-3.32.3-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.10.0 (from torch==2.8.0)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting setuptools (from torch==2.8.0)
+  Downloading https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch==2.8.0)
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx (from torch==2.8.0)
+  Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting jinja2 (from torch==2.8.0)
+  Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch==2.8.0)
+  Downloading fsspec-2026.7.0-py3-none-any.whl.metadata (10 kB)
+Collecting nvidia-cuda-nvrtc-cu12==12.8.93 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cuda-nvrtc-cu12/nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (88.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 88.0/88.0 MB 37.2 MB/s eta 0:00:00
+Collecting nvidia-cuda-runtime-cu12==12.8.90 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cuda-runtime-cu12/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (954 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 954.8/954.8 kB 142.8 MB/s eta 0:00:00
+Collecting nvidia-cuda-cupti-cu12==12.8.90 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cuda-cupti-cu12/nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (10.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 46.4 MB/s eta 0:00:00
+Collecting nvidia-cudnn-cu12==9.10.2.21 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cudnn-cu12/nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_x86_64.whl (706.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 706.8/706.8 MB 42.8 MB/s eta 0:00:00
+Collecting nvidia-cublas-cu12==12.8.4.1 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cublas-cu12/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl (594.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 594.3/594.3 MB 39.0 MB/s eta 0:00:00
+Collecting nvidia-cufft-cu12==11.3.3.83 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cufft-cu12/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (193.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 193.1/193.1 MB 37.6 MB/s eta 0:00:00
+Collecting nvidia-curand-cu12==10.3.9.90 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-curand-cu12/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl (63.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.6/63.6 MB 39.0 MB/s eta 0:00:00
+Collecting nvidia-cusolver-cu12==11.7.3.90 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cusolver-cu12/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl (267.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 267.5/267.5 MB 37.6 MB/s eta 0:00:00
+Collecting nvidia-cusparse-cu12==12.5.8.93 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cusparse-cu12/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (288.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 288.2/288.2 MB 36.7 MB/s eta 0:00:00
+Collecting nvidia-cusparselt-cu12==0.7.1 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cusparselt-cu12/nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl (287.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 287.2/287.2 MB 35.1 MB/s eta 0:00:00
+Collecting nvidia-nccl-cu12==2.27.3 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-nccl-cu12/nvidia_nccl_cu12-2.27.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (322.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 322.4/322.4 MB 33.7 MB/s eta 0:00:00
+Collecting nvidia-nvtx-cu12==12.8.90 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-nvtx-cu12/nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (89 kB)
+Collecting nvidia-nvjitlink-cu12==12.8.93 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-nvjitlink-cu12/nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (39.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.3/39.3 MB 38.0 MB/s eta 0:00:00
+Collecting nvidia-cufile-cu12==1.13.1.3 (from torch==2.8.0)
+  Downloading https://pypi.nvidia.com/nvidia-cufile-cu12/nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 45.0 MB/s eta 0:00:00
+Collecting triton==3.4.0 (from torch==2.8.0)
+  Downloading https://download-r2.pytorch.org/whl/triton-3.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (1.7 kB)
+Collecting numpy (from torchvision==0.23.0)
+  Downloading numpy-2.5.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pillow!=8.3.*,>=5.3.0 (from torchvision==0.23.0)
+  Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.8.0)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.8.0)
+  Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading https://download-r2.pytorch.org/whl/cu128/torch-2.8.0%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl (889.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 889.0/889.0 MB 96.9 MB/s eta 0:00:00
+Downloading https://download-r2.pytorch.org/whl/cu128/torchvision-0.23.0%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl (8.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.6/8.6 MB 205.1 MB/s eta 0:00:00
+Downloading https://download-r2.pytorch.org/whl/cu128/torchaudio-2.8.0%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl (3.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 229.5 MB/s eta 0:00:00
+Downloading https://download-r2.pytorch.org/whl/triton-3.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (155.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 155.6/155.6 MB 127.1 MB/s eta 0:00:00
+Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 39.9 MB/s eta 0:00:00
+Downloading https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 27.9 MB/s eta 0:00:00
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 89.2 MB/s eta 0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-3.32.3-py3-none-any.whl (98 kB)
+Downloading fsspec-2026.7.0-py3-none-any.whl (206 kB)
+Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 110.6 MB/s eta 0:00:00
+Downloading numpy-2.5.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.7/16.7 MB 83.3 MB/s eta 0:00:00
+Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 66.6 MB/s eta 0:00:00
+Installing collected packages: nvidia-cusparselt-cu12, mpmath, typing-extensions, sympy, setuptools, pillow, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufile-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, numpy, networkx, MarkupSafe, fsspec, filelock, triton, nvidia-cusparse-cu12, nvidia-cufft-cu12, nvidia-cudnn-cu12, jinja2, nvidia-cusolver-cu12, torch, torchvision, torchaudio
+Successfully installed MarkupSafe-3.0.3 filelock-3.32.3 fsspec-2026.7.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 numpy-2.5.2 nvidia-cublas-cu12-12.8.4.1 nvidia-cuda-cupti-cu12-12.8.90 nvidia-cuda-nvrtc-cu12-12.8.93 nvidia-cuda-runtime-cu12-12.8.90 nvidia-cudnn-cu12-9.10.2.21 nvidia-cufft-cu12-11.3.3.83 nvidia-cufile-cu12-1.13.1.3 nvidia-curand-cu12-10.3.9.90 nvidia-cusolver-cu12-11.7.3.90 nvidia-cusparse-cu12-12.5.8.93 nvidia-cusparselt-cu12-0.7.1 nvidia-nccl-cu12-2.27.3 nvidia-nvjitlink-cu12-12.8.93 nvidia-nvtx-cu12-12.8.90 pillow-12.3.0 setuptools-78.1.0 sympy-1.14.0 torch-2.8.0+cu128 torchaudio-2.8.0+cu128 torchvision-0.23.0+cu128 triton-3.4.0 typing-extensions-4.16.0
+Python: 3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]
+PyTorch: 2.8.0+cu128; torch CUDA runtime: 12.8
+Wed Oct 28 03:51:43 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:5F:00.0 Off |                    0 |
+| N/A   32C    P0             65W /  500W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+GPU: NVIDIA A100-SXM4-80GB; 79.3 GiB
+Official wheel: flash_attn-2.8.3.post2+cu12torch2.8cxx11abiTRUE-cp312-cp312-linux_x86_64.whl
+Collecting flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE
+  Downloading https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3.post2/flash_attn-2.8.3.post2%2Bcu12torch2.8cxx11abiTRUE-cp312-cp312-linux_x86_64.whl (256.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 256.2/256.2 MB 170.4 MB/s eta 0:00:00
+Installing collected packages: flash-attn
+Successfully installed flash-attn-2.8.3.post2
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: pip install --upgrade pip
+Collecting einops
+  Downloading einops-0.8.2-py3-none-any.whl.metadata (13 kB)
+Downloading einops-0.8.2-py3-none-any.whl (65 kB)
+Installing collected packages: einops
+Successfully installed einops-0.8.2
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: pip install --upgrade pip
+Hardware and FlashAttention CUDA preflight passed.
+[   0m] installing pinned PyTorch 2.8 CUDA 12.8 wheels
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Requirement already satisfied: torch==2.8.0 in ./venv/lib/python3.12/site-packages (2.8.0+cu128)
+Requirement already satisfied: torchvision==0.23.0 in ./venv/lib/python3.12/site-packages (0.23.0+cu128)
+Requirement already satisfied: torchaudio==2.8.0 in ./venv/lib/python3.12/site-packages (2.8.0+cu128)
+Requirement already satisfied: filelock in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (3.32.3)
+Requirement already satisfied: typing-extensions>=4.10.0 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (4.16.0)
+Requirement already satisfied: setuptools in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (78.1.0)
+Requirement already satisfied: sympy>=1.13.3 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (1.14.0)
+Requirement already satisfied: networkx in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (3.6.1)
+Requirement already satisfied: jinja2 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (3.1.6)
+Requirement already satisfied: fsspec in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (2026.7.0)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (12.8.93)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (12.8.90)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (12.8.90)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (9.10.2.21)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (12.8.4.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (11.3.3.83)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (10.3.9.90)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (11.7.3.90)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (12.5.8.93)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (0.7.1)
+Requirement already satisfied: nvidia-nccl-cu12==2.27.3 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (2.27.3)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (12.8.90)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (12.8.93)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (1.13.1.3)
+Requirement already satisfied: triton==3.4.0 in ./venv/lib/python3.12/site-packages (from torch==2.8.0) (3.4.0)
+Requirement already satisfied: numpy in ./venv/lib/python3.12/site-packages (from torchvision==0.23.0) (2.5.2)
+Requirement already satisfied: pillow!=8.3.*,>=5.3.0 in ./venv/lib/python3.12/site-packages (from torchvision==0.23.0) (12.3.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./venv/lib/python3.12/site-packages (from sympy>=1.13.3->torch==2.8.0) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./venv/lib/python3.12/site-packages (from jinja2->torch==2.8.0) (3.0.3)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: pip install --upgrade pip
+Python: 3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]
+PyTorch: 2.8.0+cu128; torch CUDA runtime: 12.8
+Wed Oct 28 03:52:02 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.43.02              KMD Version: 610.43.02     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:9D:00.0 Off |                    0 |
+| N/A   40C    P0             66W /  500W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+GPU: NVIDIA A100-SXM4-80GB; 79.3 GiB
+Official wheel: flash_attn-2.8.3.post2+cu12torch2.8cxx11abiTRUE-cp312-cp312-linux_x86_64.whl
+Collecting flash-attn==2.8.3.post2+cu12torch2.8cxx11abiTRUE
+  Downloading https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3.post2/flash_attn-2.8.3.post2%2Bcu12torch2.8cxx11abiTRUE-cp312-cp312-linux_x86_64.whl (256.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 256.2/256.2 MB 182.6 MB/s eta 0:00:00
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: pip install --upgrade pip
+Requirement already satisfied: einops in ./venv/lib/python3.12/site-packages (0.8.2)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: pip install --upgrade pip
+Hardware and FlashAttention CUDA preflight passed.
+[   0m] installing ffmpeg + Wan2.2 @ 1ea34ff
+debconf: delaying package configuration, since apt-utils is not installed
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: pip install --upgrade pip
+[   2m] import check (before the model download)
+cv2 4.11.0 | ort providers ['TensorrtExecutionProvider', 'CUDAExecutionProvider', 'CPUExecutionProvider']
+[   2m] downloading Wan2.2-Animate-14B (large; container disk, not a volume)
+Fetching 444 files:   0%|          | 0/444 [00:00<?, ?it/s]Fetching 444 files:   2%|▏         | 8/444 [00:00<00:42, 10.25it/s]Fetching 444 files:   4%|▎         | 16/444 [00:04<01:49,  3.89it/s]Fetching 444 files:   5%|▌         | 23/444 [00:20<06:06,  1.15it/s]Fetching 444 files:   5%|▌         | 24/444 [00:21<06:11,  1.13it/s]Fetching 444 files:   6%|▌         | 25/444 [00:21<06:04,  1.15it/s]Fetching 444 files:   6%|▌         | 26/444 [00:23<06:10,  1.13it/s]Fetching 444 files:   6%|▌         | 27/444 [00:23<05:59,  1.16it/s]Fetching 444 files:   6%|▋         | 28/444 [00:23<05:55,  1.17it/s]Fetching 444 files:   7%|▋         | 29/444 [00:24<05:44,  1.20it/s]Fetching 444 files:   7%|▋         | 30/444 [00:24<05:35,  1.23it/s]Fetching 444 files:   7%|▋         | 31/444 [00:24<05:25,  1.27it/s]Fetching 444 files:   7%|▋         | 32/444 [00:24<05:18,  1.29it/s]Fetching 444 files:   7%|▋         | 33/444 [00:25<05:12,  1.32it/s]Fetching 444 files:   8%|▊         | 34/444 [00:25<05:06,  1.34it/s]Fetching 444 files:   8%|▊         | 36/444 [00:25<04:49,  1.41it/s]Fetching 444 files:   9%|▊         | 38/444 [00:25<04:37,  1.46it/s]Fetching 444 files:   9%|▉         | 40/444 [00:26<04:23,  1.53it/s]Fetching 444 files:   9%|▉         | 42/444 [00:26<04:11,  1.60it/s]Fetching 444 files:  10%|▉         | 44/444 [00:26<04:02,  1.65it/s]Fetching 444 files:  10%|█         | 46/444 [00:26<03:52,  1.71it/s]Fetching 444 files:  11%|█         | 48/444 [00:27<03:43,  1.77it/s]Fetching 444 files:  11%|█▏        | 50/444 [00:27<03:35,  1.83it/s]Fetching 444 files:  12%|█▏        | 52/444 [00:27<03:27,  1.89it/s]Fetching 444 files:  12%|█▏        | 54/444 [00:27<03:19,  1.95it/s]Fetching 444 files:  13%|█▎        | 56/444 [00:27<03:12,  2.02it/s]Fetching 444 files:  13%|█▎        | 58/444 [00:28<03:06,  2.07it/s]Fetching 444 files:  14%|█▎        | 61/444 [00:28<02:56,  2.17it/s]Fetching 444 files:  14%|█▍        | 64/444 [00:28<02:48,  2.25it/s]Fetching 444 files:  15%|█▌        | 67/444 [00:28<02:41,  2.33it/s]Fetching 444 files:  16%|█▌        | 70/444 [00:29<02:35,  2.41it/s]Fetching 444 files:  16%|█▋        | 73/444 [00:29<02:28,  2.50it/s]Fetching 444 files:  17%|█▋        | 76/444 [00:29<02:22,  2.58it/s]Fetching 444 files:  18%|█▊        | 79/444 [00:29<02:17,  2.65it/s]Fetching 444 files:  18%|█▊        | 82/444 [00:30<02:13,  2.71it/s]Fetching 444 files:  19%|█▉        | 85/444 [00:30<02:08,  2.80it/s]Fetching 444 files:  20%|█▉        | 88/444 [00:30<02:04,  2.87it/s]Fetching 444 files:  20%|██        | 91/444 [00:30<01:59,  2.95it/s]Fetching 444 files:  21%|██        | 94/444 [00:31<01:55,  3.02it/s]Fetching 444 files:  22%|██▏       | 97/444 [00:31<01:52,  3.09it/s]Fetching 444 files:  23%|██▎       | 100/444 [00:31<01:48,  3.16it/s]Fetching 444 files:  23%|██▎       | 103/444 [00:31<01:45,  3.23it/s]Fetching 444 files:  24%|██▍       | 106/444 [00:31<01:42,  3.31it/s]Fetching 444 files:  25%|██▍       | 109/444 [00:32<01:39,  3.38it/s]Fetching 444 files:  25%|██▌       | 112/444 [00:32<01:36,  3.44it/s]Fetching 444 files:  26%|██▌       | 115/444 [00:32<01:33,  3.50it/s]Fetching 444 files:  27%|██▋       | 118/444 [00:32<01:31,  3.58it/s]Fetching 444 files:  27%|██▋       | 121/444 [00:33<01:28,  3.63it/s]Fetching 444 files:  28%|██▊       | 124/444 [00:33<01:26,  3.69it/s]Fetching 444 files:  29%|██▉       | 128/444 [00:33<01:23,  3.78it/s]Fetching 444 files:  30%|██▉       | 132/444 [00:34<01:20,  3.86it/s]Fetching 444 files:  31%|███       | 136/444 [00:34<01:17,  3.95it/s]Fetching 444 files:  32%|███▏      | 140/444 [00:34<01:15,  4.03it/s]Fetching 444 files:  32%|███▏      | 144/444 [00:34<01:12,  4.12it/s]Fetching 444 files:  33%|███▎      | 148/444 [00:35<01:10,  4.20it/s]Fetching 444 files:  34%|███▍      | 152/444 [00:35<01:08,  4.28it/s]Fetching 444 files:  35%|███▌      | 156/444 [00:35<01:06,  4.36it/s]Fetching 444 files:  36%|███▌      | 160/444 [00:36<01:03,  4.44it/s]Fetching 444 files:  37%|███▋      | 164/444 [00:36<01:02,  4.51it/s]Fetching 444 files:  38%|███▊      | 168/444 [00:36<01:00,  4.59it/s]Fetching 444 files:  39%|███▊      | 172/444 [00:36<00:58,  4.67it/s]Fetching 444 files:  40%|███▉      | 176/444 [00:37<00:56,  4.73it/s]Fetching 444 files:  41%|████      | 180/444 [00:37<00:54,  4.81it/s]Fetching 444 files:  41%|████▏     | 184/444 [00:37<00:53,  4.88it/s]Fetching 444 files:  42%|████▏     | 188/444 [00:37<00:51,  4.96it/s]Fetching 444 files:  43%|████▎     | 192/444 [00:38<00:50,  5.03it/s]Fetching 444 files:  44%|████▍     | 196/444 [00:38<00:48,  5.11it/s]Fetching 444 files:  45%|████▌     | 200/444 [00:38<00:47,  5.18it/s]Fetching 444 files:  46%|████▌     | 204/444 [00:38<00:45,  5.25it/s]Fetching 444 files:  47%|████▋     | 208/444 [00:39<00:44,  5.33it/s]Fetching 444 files:  48%|████▊     | 212/444 [00:39<00:43,  5.39it/s]Fetching 444 files:  49%|████▊     | 216/444 [00:39<00:41,  5.46it/s]Fetching 444 files:  50%|████▉     | 220/444 [00:39<00:40,  5.54it/s]Fetching 444 files:  50%|█████     | 224/444 [00:39<00:39,  5.60it/s]Fetching 444 files:  51%|█████▏    | 228/444 [00:40<00:38,  5.66it/s]Fetching 444 files:  52%|█████▏    | 232/444 [00:40<00:36,  5.74it/s]Fetching 444 files:  53%|█████▎    | 236/444 [00:40<00:35,  5.80it/s]Fetching 444 files:  54%|█████▍    | 240/444 [00:40<00:34,  5.86it/s]Fetching 444 files:  55%|█████▍    | 244/444 [00:41<00:33,  5.93it/s]Fetching 444 files:  56%|█████▌    | 248/444 [00:41<00:32,  6.00it/s]Fetching 444 files:  57%|█████▋    | 252/444 [00:41<00:31,  6.06it/s]Fetching 444 files:  58%|█████▊    | 256/444 [00:41<00:30,  6.12it/s]Fetching 444 files:  59%|█████▊    | 260/444 [00:42<00:29,  6.19it/s]Fetching 444 files:  59%|█████▉    | 264/444 [00:42<00:28,  6.24it/s]Fetching 444 files:  60%|██████    | 268/444 [00:42<00:27,  6.32it/s]Fetching 444 files:  61%|██████▏   | 272/444 [00:42<00:27,  6.37it/s]Fetching 444 files:  62%|██████▏   | 276/444 [00:42<00:26,  6.43it/s]Fetching 444 files:  63%|██████▎   | 280/444 [00:43<00:25,  6.49it/s]Fetching 444 files:  64%|██████▍   | 284/444 [00:43<00:24,  6.54it/s]Fetching 444 files:  65%|██████▍   | 288/444 [00:43<00:23,  6.59it/s]Fetching 444 files:  66%|██████▌   | 292/444 [00:44<00:23,  6.59it/s]Fetching 444 files:  67%|██████▋   | 296/444 [00:44<00:22,  6.59it/s]Fetching 444 files:  68%|██████▊   | 300/444 [00:45<00:21,  6.61it/s]Fetching 444 files:  68%|██████▊   | 304/444 [00:46<00:21,  6.61it/s]Fetching 444 files:  69%|██████▉   | 308/444 [00:46<00:20,  6.62it/s]Fetching 444 files:  70%|███████   | 312/444 [00:47<00:19,  6.64it/s]Fetching 444 files:  71%|███████   | 316/444 [00:47<00:19,  6.65it/s]Fetching 444 files:  72%|███████▏  | 320/444 [00:47<00:18,  6.70it/s]Fetching 444 files:  73%|███████▎  | 324/444 [00:48<00:17,  6.71it/s]Fetching 444 files:  74%|███████▍  | 328/444 [00:48<00:17,  6.72it/s]Fetching 444 files:  75%|███████▍  | 332/444 [00:49<00:16,  6.76it/s]Fetching 444 files:  76%|███████▌  | 336/444 [00:49<00:15,  6.76it/s]Fetching 444 files:  77%|███████▋  | 340/444 [00:50<00:15,  6.77it/s]Fetching 444 files:  77%|███████▋  | 344/444 [00:50<00:14,  6.80it/s]Fetching 444 files:  78%|███████▊  | 348/444 [00:51<00:14,  6.80it/s]Fetching 444 files:  79%|███████▉  | 352/444 [00:51<00:13,  6.82it/s]Fetching 444 files:  80%|████████  | 356/444 [00:52<00:12,  6.83it/s]Fetching 444 files:  81%|████████  | 360/444 [00:52<00:12,  6.86it/s]Fetching 444 files:  82%|████████▏ | 364/444 [00:52<00:11,  6.87it/s]Fetching 444 files:  83%|████████▎ | 368/444 [00:53<00:11,  6.89it/s]Fetching 444 files:  84%|████████▍ | 372/444 [00:53<00:10,  6.92it/s]Fetching 444 files:  85%|████████▍ | 376/444 [00:54<00:09,  6.94it/s]Fetching 444 files:  86%|████████▌ | 380/444 [00:54<00:09,  6.95it/s]Fetching 444 files:  86%|████████▋ | 384/444 [00:55<00:08,  6.97it/s]Fetching 444 files:  87%|████████▋ | 388/444 [00:55<00:08,  6.97it/s]Fetching 444 files:  88%|████████▊ | 392/444 [00:56<00:07,  7.00it/s]Fetching 444 files:  89%|████████▉ | 396/444 [00:56<00:06,  7.00it/s]Fetching 444 files:  90%|█████████ | 400/444 [00:57<00:06,  7.01it/s]Fetching 444 files:  91%|█████████ | 404/444 [00:57<00:05,  7.03it/s]Fetching 444 files:  92%|█████████▏| 408/444 [00:57<00:05,  7.04it/s]Fetching 444 files:  93%|█████████▎| 412/444 [00:58<00:04,  7.04it/s]Fetching 444 files:  94%|█████████▎| 416/444 [00:58<00:03,  7.06it/s]Fetching 444 files:  95%|█████████▍| 420/444 [01:00<00:03,  6.98it/s]Fetching 444 files:  95%|█████████▌| 424/444 [01:00<00:02,  7.00it/s]Fetching 444 files:  96%|█████████▋| 428/444 [01:01<00:02,  6.93it/s]Fetching 444 files:  97%|█████████▋| 432/444 [01:02<00:01,  6.91it/s]Fetching 444 files:  98%|█████████▊| 436/444 [01:03<00:01,  6.82it/s]Fetching 444 files:  99%|█████████▉| 440/444 [01:05<00:00,  6.69it/s]Fetching 444 files: 100%|██████████| 444/444 [01:09<00:00,  6.42it/s]Fetching 444 files: 100%|██████████| 444/444 [01:09<00:00,  6.42it/s]
+onnxruntime 1.26.0 session providers ['CUDAExecutionProvider', 'CPUExecutionProvider']
+[mp4 @ 0x5f42bce42500] Application provided duration: -9223372036854775808 / timestamp: -9223372036854775808 is out of range for mov/mp4 format
+[   3m] s05_him: preprocess (him, 58 frames, animate)
+2026-10-28 03:55:52.099 | INFO     | process_pipepline:__call__:127 - Processing reference image: /home/ubuntu/job/him_reference.jpg
+2026-10-28 03:55:57.276 | INFO     | process_pipepline:__call__:138 - Processing template video: /home/ubuntu/job/out/s05_him/drive.mp4
+2026-10-28 03:55:58.348 | INFO     | process_pipepline:__call__:163 - Processing pose meta
+{'ckpt_path': '/home/ubuntu/Wan2.2-Animate-14B/process_checkpoint', 'video_path': '/home/ubuntu/job/out/s05_him/drive.mp4', 'refer_path': '/home/ubuntu/job/him_reference.jpg', 'save_path': '/home/ubuntu/job/out/s05_him/process', 'resolution_area': [1280, 720], 'fps': -1, 'replace_flag': False, 'retarget_flag': False, 'use_flux': False, 'iterations': 3, 'k': 7, 'w_len': 1, 'h_len': 1}
+frame_num: 58
+video_fps: 24.0
+fps: -1
+target_num: 58
+MoviePy - Building video /home/ubuntu/job/out/s05_him/process/src_face.mp4.
+MoviePy - Writing video /home/ubuntu/job/out/s05_him/process/src_face.mp4
+
+frame_index:   0%|          | 0/58 [00:00<?, ?it/s, now=None]                                                             MoviePy - Done !
+MoviePy - video ready /home/ubuntu/job/out/s05_him/process/src_face.mp4
+MoviePy - Building video /home/ubuntu/job/out/s05_him/process/src_pose.mp4.
+MoviePy - Writing video /home/ubuntu/job/out/s05_him/process/src_pose.mp4
+
+frame_index:   0%|          | 0/58 [00:00<?, ?it/s, now=None]frame_index:  45%|████▍     | 26/58 [00:00<00:00, 248.80it/s, now=None]frame_index:  98%|█████████▊| 57/58 [00:00<00:00, 284.04it/s, now=None]                                                                       MoviePy - Done !
+MoviePy - video ready /home/ubuntu/job/out/s05_him/process/src_pose.mp4
+[mp4 @ 0x58264d545500] Application provided duration: -9223372036854775808 / timestamp: -9223372036854775808 is out of range for mov/mp4 format
+[   4m] s06_her: preprocess (her, 34 frames, animate)
+2026-10-28 03:56:15.702 | INFO     | process_pipepline:__call__:127 - Processing reference image: /home/ubuntu/job/her_reference.jpg
+2026-10-28 03:56:20.825 | INFO     | process_pipepline:__call__:138 - Processing template video: /home/ubuntu/job/out/s06_her/drive.mp4
+2026-10-28 03:56:20.982 | INFO     | process_pipepline:__call__:163 - Processing pose meta
+{'ckpt_path': '/home/ubuntu/Wan2.2-Animate-14B/process_checkpoint', 'video_path': '/home/ubuntu/job/out/s06_her/drive.mp4', 'refer_path': '/home/ubuntu/job/her_reference.jpg', 'save_path': '/home/ubuntu/job/out/s06_her/process', 'resolution_area': [1280, 720], 'fps': -1, 'replace_flag': False, 'retarget_flag': False, 'use_flux': False, 'iterations': 3, 'k': 7, 'w_len': 1, 'h_len': 1}
+frame_num: 34
+video_fps: 24.0
+fps: -1
+target_num: 34
+MoviePy - Building video /home/ubuntu/job/out/s06_her/process/src_face.mp4.
+MoviePy - Writing video /home/ubuntu/job/out/s06_her/process/src_face.mp4
+
+frame_index:   0%|          | 0/34 [00:00<?, ?it/s, now=None]                                                             MoviePy - Done !
+MoviePy - video ready /home/ubuntu/job/out/s06_her/process/src_face.mp4
+MoviePy - Building video /home/ubuntu/job/out/s06_her/process/src_pose.mp4.
+MoviePy - Writing video /home/ubuntu/job/out/s06_her/process/src_pose.mp4
+
+frame_index:   0%|          | 0/34 [00:00<?, ?it/s, now=None]frame_index:  65%|██████▍   | 22/34 [00:00<00:00, 214.41it/s, now=None]                                                                       MoviePy - Done !
+MoviePy - video ready /home/ubuntu/job/out/s06_her/process/src_pose.mp4
+[   4m] generate: 2 shots, one model load
+/home/ubuntu/Wan2.2/wan/modules/s2v/motioner.py:30: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/ubuntu/Wan2.2/wan/modules/s2v/motioner.py:41: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/ubuntu/Wan2.2/wan/modules/s2v/model_s2v.py:61: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/ubuntu/Wan2.2/wan/modules/s2v/model_s2v.py:79: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+[2026-10-28 03:56:32,168] mode: animate (replace_flag=False, relighting_lora=False)
+[2026-10-28 03:57:20,522] loading /home/ubuntu/Wan2.2-Animate-14B/models_t5_umt5-xxl-enc-bf16.pth
+[2026-10-28 03:57:29,701] loading /home/ubuntu/Wan2.2-Animate-14B/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
+[2026-10-28 03:57:34,637] loading /home/ubuntu/Wan2.2-Animate-14B/Wan2.1_VAE.pth
+[2026-10-28 03:57:35,067] Creating WanAnimate from /home/ubuntu/Wan2.2-Animate-14B
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:14<00:43, 14.49s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:29<00:29, 14.69s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:44<00:14, 14.88s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:51<00:00, 11.99s/it][2026-10-28 03:58:27,755] model loaded once in 116s
+[2026-10-28 03:58:27,755] /home/ubuntu/job/out/s05_him: generate
+Loading checkpoint shards: 100%|██████████| 4/4 [00:51<00:00, 13.00s/it]
+There are modules in WanAnimateModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+[2026-10-28 03:58:32,088] real frames: 58 target frames: 77
+/home/ubuntu/Wan2.2/wan/modules/vae2_1.py:651: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+/home/ubuntu/Wan2.2/wan/modules/animate/clip.py:540: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(dtype=self.dtype):
+  0%|          | 0/20 [00:00<?, ?it/s]/home/ubuntu/venv/lib/python3.12/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+/home/ubuntu/Wan2.2/wan/modules/animate/motion_encoder.py:305: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(dtype=torch.float32):
+/home/ubuntu/Wan2.2/wan/modules/animate/model_animate.py:406: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+/home/ubuntu/Wan2.2/wan/modules/animate/model_animate.py:207: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+/home/ubuntu/Wan2.2/wan/modules/animate/model_animate.py:215: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+/home/ubuntu/Wan2.2/wan/modules/animate/model_animate.py:222: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+/home/ubuntu/Wan2.2/wan/modules/animate/model_animate.py:48: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=torch.float32):
+  5%|▌         | 1/20 [00:33<10:31, 33.23s/it] 10%|█         | 2/20 [01:04<09:41, 32.28s/it] 15%|█▌        | 3/20 [01:36<09:03, 32.00s/it] 20%|██        | 4/20 [02:08<08:29, 31.85s/it] 25%|██▌       | 5/20 [02:39<07:56, 31.77s/it] 30%|███       | 6/20 [03:11<07:24, 31.73s/it] 35%|███▌      | 7/20 [03:43<06:52, 31.69s/it] 40%|████      | 8/20 [04:14<06:20, 31.68s/it] 45%|████▌     | 9/20 [04:46<05:48, 31.67s/it] 50%|█████     | 10/20 [05:17<05:16, 31.66s/it] 55%|█████▌    | 11/20 [05:49<04:44, 31.65s/it] 60%|██████    | 12/20 [06:21<04:13, 31.64s/it] 65%|██████▌   | 13/20 [06:52<03:41, 31.64s/it] 70%|███████   | 14/20 [07:24<03:09, 31.64s/it] 75%|███████▌  | 15/20 [07:56<02:38, 31.64s/it] 80%|████████  | 16/20 [08:27<02:06, 31.64s/it] 85%|████████▌ | 17/20 [08:59<01:34, 31.64s/it] 90%|█████████ | 18/20 [09:31<01:03, 31.64s/it] 95%|█████████▌| 19/20 [10:02<00:31, 31.64s/it]100%|██████████| 20/20 [10:34<00:00, 31.63s/it]100%|██████████| 20/20 [10:34<00:00, 31.71s/it]
+/home/ubuntu/Wan2.2/wan/modules/vae2_1.py:658: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+[2026-10-28 04:09:45,085] /home/ubuntu/job/out/s05_him: rendered in 677s
+[2026-10-28 04:09:45,086] /home/ubuntu/job/out/s06_her: generate
+[2026-10-28 04:09:45,281] real frames: 34 target frames: 77
+  0%|          | 0/20 [00:00<?, ?it/s]Update available: v2.1.0 → v2.2.0. Automatic update skipped (last attempt Wed, 28 Oct 2026 03:19:26 UTC). Run 'tnr update' to retry now.
+Downloading svnjbr9x:/home/ubuntu/job/out/s05_him/raw.mp4 to /Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-204822/shots/s05_him_raw.mp4
+receiving incremental file list
+raw.mp4
+              0   0%    0.00kB/s    0:00:00        3,112,570 100%    9.64MB/s    0:00:00 (xfr#1, to-chk=0/1)
+Transfer complete
+Copied s05_him to /Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-204822/shots/s05_him.mp4
+  5%|▌         | 1/20 [00:35<11:20, 35.83s/it] 10%|█         | 2/20 [01:07<10:00, 33.36s/it] 15%|█▌        | 3/20 [01:39<09:13, 32.57s/it] 20%|██        | 4/20 [02:10<08:35, 32.21s/it] 25%|██▌       | 5/20 [02:42<07:59, 32.00s/it] 30%|███       | 6/20 [03:14<07:26, 31.88s/it] 35%|███▌      | 7/20 [03:45<06:53, 31.80s/it] 40%|████      | 8/20 [04:17<06:20, 31.74s/it] 45%|████▌     | 9/20 [04:48<05:48, 31.71s/it] 50%|█████     | 10/20 [05:20<05:16, 31.69s/it] 55%|█████▌    | 11/20 [05:52<04:45, 31.67s/it] 60%|██████    | 12/20 [06:23<04:13, 31.66s/it] 65%|██████▌   | 13/20 [06:55<03:41, 31.65s/it] 70%|███████   | 14/20 [07:27<03:09, 31.64s/it] 75%|███████▌  | 15/20 [07:58<02:38, 31.64s/it] 80%|████████  | 16/20 [08:30<02:06, 31.64s/it] 85%|████████▌ | 17/20 [09:01<01:34, 31.63s/it] 90%|█████████ | 18/20 [09:33<01:03, 31.63s/it] 95%|█████████▌| 19/20 [10:05<00:31, 31.63s/it]100%|██████████| 20/20 [10:36<00:00, 31.63s/it]100%|██████████| 20/20 [10:36<00:00, 31.84s/it]
+[2026-10-28 04:20:47,618] /home/ubuntu/job/out/s06_her: rendered in 663s
+[  28m] s05_him: ok (58 frames)
+[  28m] s06_her: ok (34 frames)
+[  28m] done: /home/ubuntu/job/out/compare.mp4
+pod time 0.48 h  ~= $0.53 at $1.09/h
+Automatically updating to v2.2.0. Please wait...
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required
+Warning: optional update failed: sudo install failed: exit status 1
+Run 'tnr update' to retry now. Continuing with your command.
+Downloading svnjbr9x:/home/ubuntu/job/out/compare.mp4 to /Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-204822/compare.mp4
+receiving incremental file list
+compare.mp4
+              0   0%    0.00kB/s    0:00:00          894,827 100%    3.99MB/s    0:00:00 (xfr#1, to-chk=0/1)
+Transfer complete
+Update available: v2.1.0 → v2.2.0. Automatic update skipped (last attempt Wed, 28 Oct 2026 04:20:57 UTC). Run 'tnr update' to retry now.
+Downloading svnjbr9x:/home/ubuntu/job/out/s06_her/raw.mp4 to /Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-204822/shots/s06_her_raw.mp4
+receiving incremental file list
+raw.mp4
+              0   0%    0.00kB/s    0:00:00        2,320,126 100%    7.87MB/s    0:00:00 (xfr#1, to-chk=0/1)
+Transfer complete
+Copied s06_her to /Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-204822/shots/s06_her.mp4
+2 rendered shot(s) saved under /Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-204822/shots
+Fetching instances...
+Deleting instance...
+{
+  "message": "Instance deleted successfully",
+  "success": true
+}
+Fetching instances...
+Instance 0 deleted; Thunder status is empty.

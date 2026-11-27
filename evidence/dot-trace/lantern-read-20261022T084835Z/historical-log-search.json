@@ -1,0 +1,14 @@
+{
+  "observed_utc": "2026-10-22T08:49:03.886563+00:00",
+  "files_scanned": 264,
+  "bytes_scanned": 144881732,
+  "literal_match_counts": {
+    "Project Lantern": 0,
+    "cobalt-731": 0,
+    "07:18:52.870981": 0,
+    "thread/startAeon": 0
+  },
+  "latest_log": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/22/codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+  "latest_log_modified_utc": "2026-10-22T07:55:25.463956+00:00",
+  "meaning": "Literal counts only; neither establishes nor rules out a remote memory operation."
+}

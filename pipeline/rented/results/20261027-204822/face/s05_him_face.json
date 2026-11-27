@@ -1,0 +1,12 @@
+reference: landmark order A fits (0.9 px vs 22.6 px)
+reference face: score 0.95, residual 0.9 px
+detection: 42/58 frames direct, 16 interpolated
+{
+  "shot": "results/20261027-204822/shots/s05_him.mp4",
+  "out": "results/20261027-204822/face/s05_him_face.mp4",
+  "frames": 58,
+  "frames_detected_directly": 42,
+  "frames_interpolated": 16,
+  "identity_cosine_before": 0.046,
+  "identity_cosine_after": 0.536
+}

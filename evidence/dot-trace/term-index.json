@@ -1,0 +1,2345 @@
+[
+  {
+    "path": "/.vite/build/application-network-startup-BG13czUt.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/.vite/build/browser-background-switches-oSaaOz4s.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/.vite/build/conversation-turn-mutations-DZp-AgIY.js",
+    "hits": {
+      "instructions": 6
+    }
+  },
+  {
+    "path": "/.vite/build/main-JI9qDiXp.js",
+    "hits": {
+      "developer_instructions": 1,
+      "base_instructions": 1,
+      "memory_summary": 1,
+      "instructions": 53
+    }
+  },
+  {
+    "path": "/.vite/build/mcp-app-attachment-DQQzodzc.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/.vite/build/src-CSKkIr_z.js",
+    "hits": {
+      "developer_instructions": 1,
+      "memory/": 1,
+      "instructions": 12
+    }
+  },
+  {
+    "path": "/.vite/build/src-CsH31EEu.js",
+    "hits": {
+      "orchestrator_skills": 2,
+      "aeon_kind": 1,
+      "developer_instructions": 12,
+      "instructions": 42
+    }
+  },
+  {
+    "path": "/.vite/build/startup-requirements-noLGSvyx.js",
+    "hits": {
+      "instructions": 11
+    }
+  },
+  {
+    "path": "/.vite/build/worker.js",
+    "hits": {
+      "instructions": 23
+    }
+  },
+  {
+    "path": "/node_modules/better-sqlite3/lib/database.js",
+    "hits": {
+      "memory/": 1
+    }
+  },
+  {
+    "path": "/webview/assets/CompilerIntrinsics-911dadf0345c.js",
+    "hits": {
+      "memory_summary": 2,
+      "instructions": 47
+    }
+  },
+  {
+    "path": "/webview/assets/_virtual_settings-search-documents-c229b8f25f3e.js",
+    "hits": {
+      "instructions": 51
+    }
+  },
+  {
+    "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+    "hits": {
+      "memory_summary": 14
+    }
+  },
+  {
+    "path": "/webview/assets/aeon-summary-panel-identity-5bc384d5a4e8.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/am-53c8fa8dec68.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/am-87795a194191.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/api-channel-deployment-1fe5823962be.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/app-connect-modal-content-42dcab389327.js",
+    "hits": {
+      "instructions": 9
+    }
+  },
+  {
+    "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+    "hits": {
+      "orchestrator_skills": 2,
+      "aeon_kind": 16,
+      "developer_instructions": 28,
+      "base_instructions": 1,
+      "memory_summary": 6,
+      "memory/": 3,
+      "system_prompt": 2,
+      "instructions": 227
+    }
+  },
+  {
+    "path": "/webview/assets/app-prefetch-impl-70f12206bf46.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/app-primary-9bb8fd8d770a.js",
+    "hits": {
+      "developer_instructions": 1,
+      "instructions": 43
+    }
+  },
+  {
+    "path": "/webview/assets/app-shared-60f4bb85435f.js",
+    "hits": {
+      "instructions": 27
+    }
+  },
+  {
+    "path": "/webview/assets/ar-f7d28f20ceb7.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ar-fe7ef44bcf0f.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/artifact-annotation-batch-controls-9c3b19782181.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/assistant-55eb9b2a8a49.js",
+    "hits": {
+      "instructions": 20
+    }
+  },
+  {
+    "path": "/webview/assets/automation-submit-tooltip-f07fb7e9d37f.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/automations-page-7caedda66613.js",
+    "hits": {
+      "instructions": 6
+    }
+  },
+  {
+    "path": "/webview/assets/avatar-overlay-native-page-48cbc35fadc8.js",
+    "hits": {
+      "developer_instructions": 2,
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/bg-747f9460b11a.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/bg-BG-df3aceac2d9f.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/billing-settings-64e1fb0d662c.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/bn-75bcc5d14617.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/bn-BD-b89aa8450e00.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/bs-BA-ea3799baa604.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/bs-af6b3a3d20b5.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ca-ES-76c7ce54c90f.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/ca-fe8df8818824.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/chatgpt-conversation-page-77ef4c0a5ab1.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/chatgpt-conversation-share-dialog-9f068269bdcd.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/chatgpt-conversation-turn-content-7fc3bc697708.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/chatgpt-memory-citation-analytics-4f4ad9260b3d.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/chatgpt-project-settings-dialog-ffab6a5c6076.js",
+    "hits": {
+      "instructions": 18
+    }
+  },
+  {
+    "path": "/webview/assets/chatgpt-sources-message-85d3a9e56440.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/chatgpt-sources-side-panel-tab-33d94d63c623.js",
+    "hits": {
+      "instructions": 7
+    }
+  },
+  {
+    "path": "/webview/assets/cloud-automation-actions-305074d69ea0.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/cloud-automation-detail-panel-eed6774ed72b.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/cloud-environment-editor-a4c2cd70cdec.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/cloud-preferences-fb1eb07498e8.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/code-review-a937b461a913.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/codex-mobile-setup-dialog-51e28fad9687.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/companion-tab-428823ba329e.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/computer-use-settings-f8f580b57013.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/configuration-fields-b0ec7336e512.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/configuration-schedule-75af4406dd99.js",
+    "hits": {
+      "instructions": 8
+    }
+  },
+  {
+    "path": "/webview/assets/contact-ready-686f12b87595.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/contact-setup-341a3bd4c9d3.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/content-e8408b370149.js",
+    "hits": {
+      "orchestrator_skills": 1,
+      "developer_instructions": 1,
+      "instructions": 82
+    }
+  },
+  {
+    "path": "/webview/assets/conversation-actions-d7f42220b449.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/conversation-view-6695a4453594.js",
+    "hits": {
+      "aeon_kind": 4
+    }
+  },
+  {
+    "path": "/webview/assets/create-artifact-agent-tool-e436d8d9bb06.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/cs-2ba3382c25b3.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/cs-CZ-8229134e5ba2.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/da-DK-c0d2490249f1.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/da-f1d24b05ca3e.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/de-DE-4d026643adb8.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/de-a857a6bad716.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/dialog-2cd77e7d5bc2.js",
+    "hits": {
+      "instructions": 13
+    }
+  },
+  {
+    "path": "/webview/assets/dialog-5b1cb81155f3.js",
+    "hits": {
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/dialog-9a2dd00f9646.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/dialog-b234c7cba204.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/dialog-bb9bcbad2b35.js",
+    "hits": {
+      "instructions": 13
+    }
+  },
+  {
+    "path": "/webview/assets/dialog-e1d5f1f1d830.js",
+    "hits": {
+      "instructions": 11
+    }
+  },
+  {
+    "path": "/webview/assets/dialog-ee036a6b36be.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/dialog-f61c89ba6f4e.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/editor-dialog-daa61602dce3.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/education-dialog-26e95198100d.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/el-7c3f3d1e1689.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/el-GR-7b9348755048.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/entry-5203cd5deee5.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/error-acceafd9dd45.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/errors-ff729f502743.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/es-419-aa620a27dd7f.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/es-42ec461e1420.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/es-58648dff3bda.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/es-ES-3b41134a612b.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/es-ES-8eb0ddf5d6f6.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/et-EE-49430609c520.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/et-e1fd7432010f.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/execution-2b7d3fc59406.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/fa-2539ae3ba40a.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/fallback-cards-f5427aa1f897.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/fi-353c07f4ce47.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/fi-FI-8605a6eecd27.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/flow-50c49e605082.js",
+    "hits": {
+      "instructions": 6
+    }
+  },
+  {
+    "path": "/webview/assets/formatIncompletePhoneNumber-64e801fcc109.js",
+    "hits": {
+      "instructions": 12
+    }
+  },
+  {
+    "path": "/webview/assets/fr-7deb250f3ee4.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 27
+    }
+  },
+  {
+    "path": "/webview/assets/fr-CA-8d2cba4afcfd.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 197
+    }
+  },
+  {
+    "path": "/webview/assets/fr-CA-bdd75cfab42f.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 27
+    }
+  },
+  {
+    "path": "/webview/assets/fr-FR-7916989b44a3.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 193
+    }
+  },
+  {
+    "path": "/webview/assets/git-action-new-branch-field-2f4f595b780d.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/git-settings-38612516554d.js",
+    "hits": {
+      "instructions": 18
+    }
+  },
+  {
+    "path": "/webview/assets/gpt-discovery-page-88cb20ddbb00.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/gu-IN-9903f3eef63b.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 89
+    }
+  },
+  {
+    "path": "/webview/assets/gu-b56b01b4af67.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/handoff-f31b254c8c0a.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/hi-IN-7c264b3984a8.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/hi-f6e0e0c7e25d.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/home-ambient-suggestions-content-9283c47526f6.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/home-b058da747294.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/hosted-template-result-4c79ed0645c8.js",
+    "hits": {
+      "instructions": 8
+    }
+  },
+  {
+    "path": "/webview/assets/hr-864a1e442f5f.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/hr-HR-b4d6566468c5.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/hu-9c346f6b0b32.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/hu-HU-752fdfa3d12a.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/hy-AM-2509892aa721.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/hy-a889f7150b95.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/id-ID-564fbe562a64.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/id-ID-8c0c59f2df94.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/image-gen-loading-games-6113aae78345.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/image-side-panel-bc8c2e0f95cb.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/import-settings-82a89c405175.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/inline-edit-79a827b7fcd9.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/instructions-diff-c331cefe163f.js",
+    "hits": {
+      "instructions": 9
+    }
+  },
+  {
+    "path": "/webview/assets/intelligent-ui-dfe893049772.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/is-IS-f3b504501ec6.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/is-eb8e0e86102f.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/it-IT-83d894af2cf3.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/it-a193782dee59.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ja-74bdb514a625.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ja-JP-c6ed19e0cb74.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/ka-GE-119724032624.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/ka-f8b0228f14f3.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/kk-137cc3bc722f.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/kk-60db6cea3c7b.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/kn-IN-4441ae301458.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/kn-d53483ac36e6.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ko-968eacb21091.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ko-KR-8a007bddadf3.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/landing-b8841955f355.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/lazy-room-view-621c5bbb6037.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/library-cloud-file-preview-c7794deba20c.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/library-marquee-selection-77f9ee87ed4b.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/library-trash-banner-9e0c06a9258b.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/links-cea78765474b.js",
+    "hits": {
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/local-conversation-thread-8fc19d13d0c3.js",
+    "hits": {
+      "developer_instructions": 1,
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/local-folders-section-ec9531c49de5.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/login-route-3eec1e4e882c.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/lt-82aa12ae27a1.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/lt-d15700cb7f25.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/lv-366bd94d70cf.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/lv-LV-b1fedc796c65.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/mcp-request-card-11250f4a3960.js",
+    "hits": {
+      "aeon_kind": 1
+    }
+  },
+  {
+    "path": "/webview/assets/member-settings-cc22c0202816.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/menu-items-cd68d1032ce5.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/message-rating-5a964d1b2ce1.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/message-widget-cce5f0075f7a.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/messages-489be598bd20.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/migration-onboarding-f24afc0a14e5.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/mk-94b6ff6ed50a.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/mk-MK-5e0fb24d042d.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/ml-8d28ef8362ba.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/ml-c2ff7cf3fb30.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/mn-5c7d25caca1b.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 90
+    }
+  },
+  {
+    "path": "/webview/assets/mn-b5d57d7853a6.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/mobile-handoff-88437101defe.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/mr-696831d64fde.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/mr-IN-77ec13623e2f.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 89
+    }
+  },
+  {
+    "path": "/webview/assets/ms-79c883474da6.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ms-MY-c439f3d1141e.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/my-927c04719fcd.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/my-MM-9dc49906acd1.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/nb-2e7c8617315e.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/nb-NO-c102985cca96.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/nl-2abc9b2c1bcc.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/nl-NL-47d571d01262.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/notifications-runtime-eb8940ee241f.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/onboarding-e4554a849036.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/onboarding-modal-6b3d360e7bf2.js",
+    "hits": {
+      "instructions": 10
+    }
+  },
+  {
+    "path": "/webview/assets/open-8809dbf0af4b.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/open-cloud-file-c7493ea2670c.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/open-fc131a50a14f.js",
+    "hits": {
+      "instructions": 20
+    }
+  },
+  {
+    "path": "/webview/assets/pa-a6b284370f11.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/pa-c18521736f74.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/page-17b1fdab7ba2.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/page-2298cc3493b1.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/page-2a42bcf1dea0.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/page-51ad5de8bca6.js",
+    "hits": {
+      "instructions": 28
+    }
+  },
+  {
+    "path": "/webview/assets/page-68788051df5f.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/page-76f72e655f7c.js",
+    "hits": {
+      "instructions": 24
+    }
+  },
+  {
+    "path": "/webview/assets/page-945238e649e5.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/page-bootstrap-display.worker-ec8f64006ef0.js",
+    "hits": {
+      "instructions": 12
+    }
+  },
+  {
+    "path": "/webview/assets/page-c6d4d2e383e7.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/page-f778af9d5484.js",
+    "hits": {
+      "instructions": 53
+    }
+  },
+  {
+    "path": "/webview/assets/page-f82d49d5b922.js",
+    "hits": {
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/panel-497fb7405feb.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/panel-6618aefecbd9.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/panel-6d9f656c32fb.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/pdfkit-runtime.browser-77d1e359dbf4.js",
+    "hits": {
+      "instructions": 6
+    }
+  },
+  {
+    "path": "/webview/assets/pdfkit-runtime.browser-c4b309ab1712.js",
+    "hits": {
+      "instructions": 6
+    }
+  },
+  {
+    "path": "/webview/assets/pending-onboarding-actions-be9e43942bb2.js",
+    "hits": {
+      "developer_instructions": 1,
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/persona-client-b4b476fd540a.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/personalization-settings-9b2d388873a3.js",
+    "hits": {
+      "memory/": 1,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/personalized-pages-be029a30c5c3.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/picker-dialog-377bd6d3c568.js",
+    "hits": {
+      "aeon_kind": 2
+    }
+  },
+  {
+    "path": "/webview/assets/pierre-file-editor-26a6f46dab25.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/pinned-pages-fa87b2e58b2f.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/pl-PL-f4daa604b749.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/pl-bb5a8644f4f2.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/plan-summary-item-content-121b8300612e.js",
+    "hits": {
+      "instructions": 10
+    }
+  },
+  {
+    "path": "/webview/assets/platform-dialog-4919f59d9967.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/plugin-detail-actions-e30b3440033a.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/plugin-view-frame-f510ef596b2d.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/plugins-connections-modal-d9027010964d.js",
+    "hits": {
+      "instructions": 9
+    }
+  },
+  {
+    "path": "/webview/assets/presentation-56c8dc7d3e86.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/presentation-panel-6e2c3d65235b.js",
+    "hits": {
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/preview-380cee08f97b.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/preview-3c86c4fe563d.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/prewarm-runtime-c61e4e34e9f8.js",
+    "hits": {
+      "aeon_kind": 1
+    }
+  },
+  {
+    "path": "/webview/assets/profile-dff36ef77cc6.js",
+    "hits": {
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/profile-dropdown-items-fb11dc7083e1.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/profile-entrypoint-f2cee79a8385.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/projects-index-page-1585e6b140f6.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/pt-BR-38d40a76cf08.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/pt-PT-9f39b945c1cb.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/pt-PT-f7bda607ba12.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/pt-a127cd759710.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/query-ba450daf35dc.js",
+    "hits": {
+      "instructions": 7
+    }
+  },
+  {
+    "path": "/webview/assets/r-24747feccd98.js",
+    "hits": {
+      "memory_summary": 1
+    }
+  },
+  {
+    "path": "/webview/assets/reauth-21454532ff76.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/remote-connections-settings-16819fd27996.js",
+    "hits": {
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/render-5cc1f7f7e474.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/report-7f36149ab917.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/result-card-56ef1f5dfa23.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/review-32ee23abc2b2.js",
+    "hits": {
+      "instructions": 9
+    }
+  },
+  {
+    "path": "/webview/assets/review-chat-4076d93057d2.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/review-dialog-2db2eb3307b8.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/ro-RO-f4d024d0d472.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/ro-a3f4bb143beb.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/route-77b656323772.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/ru-2537a0b380d0.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ru-RU-5f049104b203.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/runtime.worker-23e049d76387.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/runtime.worker-57006b1ba70d.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/runtime.worker-aa68b08042af.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/section-3d0831231d85.js",
+    "hits": {
+      "aeon_kind": 1,
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/security-route-864c62cbfdd3.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/selection-dialog-50cb91248ef5.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/server.browser-338f35353281.js",
+    "hits": {
+      "instructions": 47
+    }
+  },
+  {
+    "path": "/webview/assets/settings-939d162f35a9.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/settings-ed138ff5e947.js",
+    "hits": {
+      "instructions": 7
+    }
+  },
+  {
+    "path": "/webview/assets/setup-dialog-36050b240c41.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/setup-dialog-39bfdf1265b5.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/setup-dialog-542b3af7a1aa.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/setup-dialog-96f9c925516b.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/setup-page-2c164d8e63d8.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/sftp-flow-f07250cfaf71.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/share-dialog-18a97b2f111a.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/shared-task-dialog-7d40ac5a40e0.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/shell-4ae481dfe0e6.js",
+    "hits": {
+      "instructions": 14
+    }
+  },
+  {
+    "path": "/webview/assets/side-panel-3b170287d24e.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/sidebar-onboarding-checklist-task-config-88c4edd237ce.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/sidebar-onboarding-checklist.electron-8a121bb7bd6c.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/sites-end-resource-b09415607262.js",
+    "hits": {
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/sk-SK-ba892fe3614a.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/sk-e148f65d4924.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/sketch-2e6228ec66f4.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/skill-instructions-25a3fb16ab3a.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/skills-e80b8dcc8486.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/sl-SI-c44640802255.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/sl-b512487c0bf3.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/slack-channel-settings-dialog-825a65c96107.js",
+    "hits": {
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/so-SO-ada587963657.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/so-d30d8686d858.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/space-root-setup-3aedc1ad3674.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/sq-1f320c28fa8f.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/sq-AL-ea32fc6074ef.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/sr-2a9bdf9a0b75.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/sr-RS-6d80d4a197fb.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/src-49ceb3b8dc52.js",
+    "hits": {
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/src-dc5e79e00707.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/state-62d6111a4de2.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/suggestion-bindings-8df952e5b2b4.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/sv-201192a85b9c.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/sv-SE-423f88fe9357.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/sw-TZ-e622c0249022.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/sw-cd288cc9f135.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 23
+    }
+  },
+  {
+    "path": "/webview/assets/ta-IN-53f2aeb007b8.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/ta-b3b85cf93d9d.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/tab-a6b0c46d5b26.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/table-5e2200259ce0.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/te-9d15e6bb8d6a.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/te-IN-531cf77292aa.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/template-page-creation-c2123800951b.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/terminal-tab-a948fca0dc09.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/text-message-instructions-fc3caa7a120e.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/text-unavailable-7b5f364ba002.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/th-TH-294a3e8669b7.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/th-ac5e28f08a3d.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/tl-9be665cce976.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/tl-fa38ab0796a4.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/tr-937360b8162c.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/tr-TR-b8f946e55f8a.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/tweaks-toolbar-view-d3683f87c9a5.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/uk-UA-3fd3d68f91b1.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/uk-eece3c4daa3a.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/ur-4e130fc7c834.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/ur-73a5a477c825.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/url-38e8a2c36708.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/usb-passkey-dialog-8867e415a74d.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/use-imported-setup-opportunity-652dc070a3e0.js",
+    "hits": {
+      "instructions": 7
+    }
+  },
+  {
+    "path": "/webview/assets/use-resume-conversation-if-needed-eae2fe5efec1.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/vi-511e4992ec66.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/vi-VN-fe48b261614f.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/view-page-9fcc865213bd.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-10a83ff32832.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-14db7e5d1222.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-29ea3116f5c2.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-2f13bb380d29.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-30f413788667.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-383446bca713.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-4082ad48ee6a.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-494fa04129e3.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-4e7c501ac3e1.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-518fe4c7b37c.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-57ec40cf536a.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-62cbe3e8258c.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-65bf5ed80788.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-6b2ac6bd0a29.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-9953b4fd374f.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-9a3be3d081af.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-9e152c4c0014.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-a311a8a9887d.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-ac3c16626ab6.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-adfb158d8a3f.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-b258edf7aec3.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-b4c473f7f9c1.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-b613536eab1c.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-ba8bd8d6f157.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-c14a39d4aae9.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-c74aa9340d30.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-d0dfeae73c5c.js",
+    "hits": {
+      "instructions": 3
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-d2c7abd121b2.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-e4c2968b8886.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-e839c4f35229.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-f13fb100b9f4.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-f995df085e4c.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/visualization-sites-handoff-279488696026.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/voice-session-1d73af02aac2.js",
+    "hits": {
+      "system_prompt": 1,
+      "instructions": 5
+    }
+  },
+  {
+    "path": "/webview/assets/voice-session-parameters-ed535dd64914.js",
+    "hits": {
+      "system_prompt": 8
+    }
+  },
+  {
+    "path": "/webview/assets/wasm-1fb480ce33a1.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/workbook-4f9563364a80.js",
+    "hits": {
+      "instructions": 4
+    }
+  },
+  {
+    "path": "/webview/assets/workbook-panel-5f4160f9ecdd.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/worker-3fe306248590.js",
+    "hits": {
+      "instructions": 10
+    }
+  },
+  {
+    "path": "/webview/assets/worker-e959de21eee1.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/worker-runner-a8c221efa998.js",
+    "hits": {
+      "developer_instructions": 1,
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/workflow-dd90981ef159.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/workspace-15724030d266.js",
+    "hits": {
+      "instructions": 2
+    }
+  },
+  {
+    "path": "/webview/assets/workspace-agent-landing-ac5864b5b632.js",
+    "hits": {
+      "instructions": 1
+    }
+  },
+  {
+    "path": "/webview/assets/zh-CN-8bcb976a6283.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/zh-HK-1fbfb0fcb37a.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  },
+  {
+    "path": "/webview/assets/zh-HK-f7be066807fa.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/zh-Hans-d350acb4b118.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/zh-Hant-9edd15f6f297.js",
+    "hits": {
+      "memory_summary": 1,
+      "instructions": 25
+    }
+  },
+  {
+    "path": "/webview/assets/zh-TW-4b7c8e745bc9.js",
+    "hits": {
+      "memory_summary": 13,
+      "instructions": 88
+    }
+  }
+]

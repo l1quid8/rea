@@ -1,0 +1,2 @@
+[2m2026-10-23T05:03:05.334890Z[0m [31mERROR[0m [2mcodex_app_server[0m[2m:[0m Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.
+  user (/Users/tylercaldwell/.codex/config.toml): `features.remote_connections` is ignored.

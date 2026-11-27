@@ -1,0 +1,153 @@
+REA CLI pass — 2026-11-05 (macOS arm64 host, static only, nothing executed)
+
+Both install scripts were fetched with curl and read; neither was piped to a shell.
+All artifacts were downloaded from the endpoints their own scripts resolve to, and
+checked against the published digests before use.
+
+====================================================================
+1. CLAUDE CODE 2.1.318
+====================================================================
+Installer        https://claude.ai/install.sh
+                 -> 302 to https://downloads.claude.ai/claude-code-releases/bootstrap.sh
+Version pointer  https://downloads.claude.ai/claude-code-releases/latest  ->  "2.1.318"
+Manifest         https://downloads.claude.ai/claude-code-releases/2.1.318/manifest.json
+Binary           https://downloads.claude.ai/claude-code-releases/2.1.318/darwin-arm64/claude
+
+file             claude-2.1.318-darwin-arm64
+bytes            319598464
+sha256           677a2ea7bf576cedd20e191d973914ed8a41796f53a63b1923381ddc4d5b5e7d
+manifest sha256  677a2ea7bf576cedd20e191d973914ed8a41796f53a63b1923381ddc4d5b5e7d   (match)
+manifest size    319598464                                                        (match)
+manifest commit  ca1fa9dea62c1027756786c841c548788644560d
+manifest build   2026-11-03T19:21:35Z
+manifest note    "manifestSignatureEnforcement": "flag"
+code signature   Developer ID Application: Anthropic PBC (Q6L2SF6YDW)
+                 hardened runtime (flags=0x10000), timestamp Nov 3, 2026 11:09:48
+                 identifier com.anthropic.claude-code, Info.plist entries=9
+toolchain        Bun single-file executable, thin arm64, JavaScriptCore embedded
+                 __TEXT,__jsc_bytecode 237300 / __jsc_wasm 180480 / __BUN,__bun 192173150
+                 Mach-O total sections >1MB: __text 108839392, __const 9001780,
+                 __bun_builtins 2758852, __cstring 2234892, __bun_trim 176128
+
+Recovered source (no disassembly needed):
+  __BUN,__bun holds 1565 separate minified JS modules, 51757178 bytes total,
+  each preceded by "\n\0// @bun @bytecode\n// (c) Anthropic PBC..." .
+  Extracted with tools/extract-bun-bundle.py -> evidence/...mod.modules/
+  Largest module 5230955 bytes = main CLI bundle, header "// Version: 2.1.318".
+  Concatenation of all modules (search corpus):
+    targets/claude-code/claude-2.1.318-all-modules-concat.js
+    sha256 0dad551f3597d9b41b23ab19d6935bf4f00afdb7b73dfa90d097d66abc349317
+  3124 virtual /$bunfs/root/... paths listed (js modules, .md skills/docs as
+  zstd-framed blobs, .node addons, 2 woff2 fonts). Body->name mapping is NOT
+  decoded: bun stores the graph as a tagged-pointer table that is not parsed here.
+
+Derived inventories (evidence/rea-cli-2026-11-05/):
+  claude-urls.txt             457 absolute URLs
+  claude-env-vars.txt         1115 ANTHROPIC_*/CLAUDE_* names
+  claude-feature-gates.txt    3499 tengu_* gate names
+  claude-model-ids.txt        165 claude-* strings
+  claude-prompt-sections.txt  75 "# Section" prompt headers
+  claude-tool-names.txt       58 tool names found by inputSchema proximity
+
+====================================================================
+2. CODEX CLI 0.167.0
+====================================================================
+Installer        https://chatgpt.com/codex/install.sh
+                 -> serves the same script as https://releases.openai.com/codex/install.sh
+Channel          https://releases.openai.com/codex/channels/latest -> tag_name "rust-v0.167.0"
+Assets used      codex-package-aarch64-apple-darwin.tar.zst  (installer layout)
+                 codex-symbols-aarch64-apple-darwin.tar.gz   (dSYM bundle)
+                 codex-npm-darwin-arm64-0.167.0.tgz          (legacy npm layout)
+
+archive sha256   bc2994e4ae323d1a7f1e7c894ee88282cf89e0556b1e1b8c83874501c9e269a8
+channel digest   sha256:bc2994e4...e269a8   (match)
+symbols sha256   1e749159ef25e532b09db4535da22a3d5ecf8fd67cb7967459674e4822bdc927
+channel digest   sha256:1e749159...c927     (match)
+npm tgz sha256   6989512a93d5fc74cb221dd348c972bf3cd83592e471bfd9557bccb45eb6fffc
+channel digest   sha256:6989512a...6fffc    (match)
+
+package layout (codex-package.json, layoutVersion 1, variant "codex"):
+  bin/codex                      270815376  sha256 030316ecfbb41f4e7946e584b0063ef333b7a36cd312ba349f2f6869e39b62cc
+  bin/codex-code-mode-host        70259040  sha256 5cc29d144fc05e3563f5f90c36adc95bdc287e2297b48ecf0bf4abdf1892d3ab
+  bin/codex-exec-server           61038432  sha256 385736a6d82e125d4946a672074eb3a9f13e45a4aaecee4b72d592c0e1bb566a
+  codex-path/rg                   4030432  ripgrep 15.2.0 (rev e89fff89ac), +pcre2
+  codex-resources/voice/bin/codex-voice-host 9572432
+  codex-resources/voice/lib/*.dylib + plugins/*.dylib   GStreamer 1.x stack
+  entrypoint bin/codex, execServer bin/codex-exec-server
+
+voice manifest  buildCommit 086ccc833bc9cf01024ad2dd6af7dbd421b6bf9a, appTarget aarch64-apple-darwin
+                libraries: libgstreamer, libgstapp/audio/base/net/pbutils/rtp/tag/video,
+                plugins gstapp/audioconvert/audioresample/coreelements/opus/rtp/rtpmanager,
+                libopus, libsrtp-era RTP/RTCP code, libglib/gobject/gio/gmodule, libpcre2, libffi, libz
+                sources.json pins meson 1.12.0, ninja 1.13.2 and upstream tarball digests
+
+code signature   Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2), hardened runtime,
+                 timestamp Nov 5, 2026 16:29:57, Info.plist not bound
+entitlements     com.apple.security.cs.allow-jit = true
+                 com.apple.security.cs.allow-unsigned-executable-memory = true
+
+Embedded model manifest (parsed straight out of bin/codex):
+  offset 208334492, 539695 bytes of JSON, 12 entries, one top-level key "models"
+  -> evidence/rea-cli-2026-11-05/codex-models-manifest.json
+  slug                       ctx    max   vis   prio  instruction chars
+  gpt-6-astra             272000 872000  list     2   21420
+  gpt-6.1-sol             272000 872000  list     1   21769
+  gpt-6.1-terra           500000 872000  list     7   21420
+  gpt-6-sol               272000 872000  list     3   18992
+  gpt-6-luna              272000 872000  list     4   18037
+  gpt-5.6-sol             272000 872000  list     5   17730
+  gpt-5.6-terra           272000 872000  list     8   17730
+  gpt-5.6-luna            272000 872000  list     9   17730
+  gpt-daybreak-blue-latest 272000 872000 hide   11   17298
+  gpt-daybreak-red-latest  372000 372000 hide   12   17297
+  gpt-5.5                 272000 272000  list    13   21459
+  codex-auto-review       272000 872000  hide    43   17730
+  per-model keys include tool_mode "code_mode_only", apply_patch_tool_type "freeform",
+  web_search_tool_type "text_and_image", multi_agent_version v2, use_responses_lite,
+  truncation_policy tokens/10000, supported_reasoning_levels low..ultra,
+  shell_type "shell_command", min client version, upgrade/availability_nux blocks.
+
+String evidence (evidence/rea-cli-2026-11-05/codex-strings.txt and siblings):
+  - seatbelt policy source embedded verbatim: "(version 1) (deny default) (allow process-exec)
+    (allow process-fork) ... ; inspired by Chrome's sandbox policy" + sysctl allowlist
+  - landlock / bwrap / sandbox_workspace_write / read_only references (Linux + config)
+  - approval + sandbox modes: untrusted, on-request, on-failure, never, read-only,
+    workspace-write, danger-full-access
+  - endpoints: auth.openai.com/oauth/token, auth.openai.com/api/accounts/*,
+    chatgpt.com/backend-api/codex, api.openai.com/v1/responses, ab.chatgpt.com/otlp/v1/metrics
+  - env: CODEX_HOME, CODEX_API_KEY, CODEX_ACCESS_TOKEN, CODEX_REFRESH_TOKEN_URL_OVERRIDE,
+    CODEX_CA_CERTIFICATE, CODEX_CONNECTORS_TOKEN, CODEX_GUARDIAN_DECISIONS_API_KEY,
+    CODEX_EXEC_SERVER_* (noise auth token, registry url, proxy private ips),
+    CODEX_INSTALL_IF_LATEST / _IF_CURRENT / _DEFER_SELECTION, CODEX_CLOUD_TASKS_BASE_URL
+  - config layering: config.toml + requirements.toml, [permissions.<name>.network],
+    [features.network_proxy], project_root_markers, allow_symlinked_codex_home,
+    managed preferences loader (config/src/loader/macos.rs)
+
+codex-code-mode-host (70MB, gRPC):
+  "codex-code-mode-host listening on http://", OTEL trace websocket ws://,
+  Session/Cell model: HostRequest{OpenSession,Execute,Wait,Terminate,ShutdownSession},
+  ClientToHost{Request,CancelRequest,YieldRequest,DelegateResponse}, tool/invoke +
+  notification/send delegation back to the CLI, per-cell output token limits,
+  IPC frame limits, lease/queue bounds. Protobuf generated from
+  codex.code_mode.v1.rs; dSYM present in the symbols tarball.
+
+codex-exec-server (61MB):
+  "codex-exec-server listening on ws://", upstream HTTP/CONNECT proxy support,
+  "request blocked; proxy disabled", SOCKS handling, network proxy constraints,
+  noise auth token + registry url, exit-on-stdin-close mode.
+
+codex-voice-host (9.5MB): GStreamer base-sink subclass, Opus/VP8/VP9/H264 RTP payloaders,
+  libsrtp contexts, ICE/DTLS/STUN/TURN (webrtc-rs class of crates) -> realtime voice path.
+
+====================================================================
+3. LIMITS OF THIS PASS
+====================================================================
+- Nothing was executed. No binary was run, no installer was piped to a shell,
+  no network calls were made by either CLI.
+- Signatures were read with codesign, not notarization-verified.
+- Claude: the 1565 module bodies are recovered but individual module filenames are
+  not yet mapped to bodies (bun graph table undecoded). Bunfs assets (.md skills/docs,
+  .node addons, fonts) are listed, not extracted.
+- Codex: no Ghidra/IDA pass. Function-level review would need the dSYM matched to
+  bin/codex (symbols tarball downloaded, not yet loaded).
+- No claim about runtime behavior, telemetry being enabled, or feature flags being on.

@@ -1,0 +1,127 @@
+{
+  "observed_at_utc": "2026-10-28T05:34:20.313498+00:00",
+  "univideo_tests": {
+    "command": "python3.11 -m unittest discover -s pipeline/univideo/tests -v",
+    "passed": 42,
+    "failed": 0,
+    "skipped": 0,
+    "log": "univideo-tests.log"
+  },
+  "wan_tests": {
+    "command": "python3 -m unittest discover -s pipeline/rented/tests -v",
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "log": "wan-tests.log"
+  },
+  "syntax_compile_default_checks": [
+    {
+      "command": [
+        "bash",
+        "-n",
+        "pipeline/univideo/bootstrap.sh",
+        "pipeline/univideo/thunder_run.sh"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/usr/local/bin/python3.11",
+        "-m",
+        "py_compile",
+        "pipeline/univideo/prepare.py",
+        "pipeline/univideo/render.py",
+        "pipeline/univideo/thunder_session.py",
+        "pipeline/univideo/download_models.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/usr/local/bin/python3.11",
+        "pipeline/univideo/prepare.py",
+        "--help"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "bash",
+        "pipeline/univideo/thunder_run.sh"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "job": "jobs/pair-originals-crops",
+  "job_manifest_sha256": "8eb0bf03abac43ebe1eea79fa9fdb6fd34697996f9fdc2a136db519fdc8d96e3",
+  "render_order": [
+    "s02_her",
+    "s01_him"
+  ],
+  "archived_original_job": {
+    "path": "jobs/pair-originals",
+    "manifest_sha256": "56af68b7e96df21cacb8b7ca7dfa50686118d042102db6dbaa60dd77ef8a28c3",
+    "schema_version": 1,
+    "accepted_by_current_runner": false,
+    "original_reference_and_clip_hashes_unchanged": true
+  },
+  "corrections": {
+    "live_remote_log": "/home/ubuntu/rea-univideo-session.log",
+    "log_regression": "Actual local bash/tee pipeline creates live sibling log before real job validation; exact recovered log bytes checked; inside-job log still rejected.",
+    "references": "Untouched original full-body photo first, same-photo head-and-shoulders crop second. Each crop has source/crop hashes, xyxy box and dimensions in manifest.",
+    "crop_encoding": "Lossless RGB PNG, no resize, restoration or synthesis; decoded pixel equality tested with FFmpeg.",
+    "optional_download_and_rehash_optimizations": "Deferred; model loading and integrity checks unchanged."
+  },
+  "dependency_resolution": {
+    "target": "Linux x86_64 Python 3.11.14 CUDA12.1",
+    "packages": 49,
+    "resolved_snapshot": "requirements-linux-resolved.txt",
+    "gpu_packages_installed": false,
+    "note": "Metadata-only resolution; local interpreter3.11.6 was available for build resolution, no source builds used.",
+    "reused_from_initial_verification": true,
+    "direct_dependencies_changed": false
+  },
+  "independent_review": "No important findings in local correction review. Upstream multi-reference API, crops, mappings, render order and log behavior checked. No GPU execution.",
+  "provider_status_readback": [],
+  "provider_status_command": "tnr status --json",
+  "gpu_instance_launched": false,
+  "model_weights_downloaded": false,
+  "unvalidated": [
+    "Linux installation on provider",
+    "checkpoint loading",
+    "GPU/host peak memory fit",
+    "inference runtime",
+    "likeness and whole-person editing quality",
+    "real cloud cleanup and billing",
+    "two references of the same person during GPU video editing"
+  ],
+  "files_sha256": {
+    "PLAN.md": "e3dd7a38d8ab66f7ed96bf06bc3ee6a55ef7692609e3363c36855a29e3fa4fe8",
+    "README.md": "d13bc8171f4bac8630d71c6cf3d42f81a3b2db50917921cd07d10462d7de474e",
+    "bootstrap.sh": "88f3a15a4f8e135acac1fc406c2fe89a7345cf65821f9c97f59dec48ca3df9eb",
+    "download_models.py": "33d59a5811d8b3d05d244a769f223c4471abb409c21943d0dc17e029cfbf170b",
+    "pins.json": "e323b558648fa239b28f90b115544eddd21530a38a33c10c1bd136ff92846b7b",
+    "prepare.py": "a4f7369e83d7c47b93ef4b4f8b1849a6d8872b131356673bdb0b0db994f64614",
+    "reference_crops.json": "da08cccdd9bd43719bbd3287dc3a32b98245ea8adb4ae05045ddb8b026ab5012",
+    "render.py": "8b02a408fcbb1236da141ec868c1b47f6f3f29af0f462840bae43164cc3b64fb",
+    "requirements.txt": "e4bead6162580b245f7b100dcc564599e0326a47cdc5f63946c157d70753335a",
+    "thunder_run.sh": "2a976c92afd76d5ec577b7607b8b1b0d3a5d5c65e2661fb2009df9cbe9a6ccb7",
+    "thunder_session.py": "ff9c0c59cb1dd20ae1417625e96cdc39227260bfa40c76788842a514f6046cc9"
+  },
+  "tests_sha256": {
+    "tests/test_prepare.py": "efb556cdad9f895dca60034a5d0b874b35a66b37d594b9fdfcbfdd9aba998a7f",
+    "tests/test_session.py": "6240842f2bcbc2c0feffc19dfde2da59399ece6d57a7bcf8dd3599b61c43f436"
+  },
+  "job_files_sha256": {
+    "inputs/recovered_prompt.txt": "350be23f19f45bd5870d473146460a0c22e413200f73178622ddc0d6f9de1d34",
+    "inputs/reference_crops.json": "da08cccdd9bd43719bbd3287dc3a32b98245ea8adb4ae05045ddb8b026ab5012",
+    "inputs/shots_full.csv": "8f6a0f9520a7f62b4b2f4288b523fc22ea73836603ed7ac7adf493cf930fe404",
+    "manifest.json": "8eb0bf03abac43ebe1eea79fa9fdb6fd34697996f9fdc2a136db519fdc8d96e3",
+    "s01_him/him_head_shoulders.png": "a3962c0f8cf7961e794a0da98f63cef0e3946c45487fd4848b243d51ac63ea4d",
+    "s01_him/him_reference.jpg": "178e27ea7813b102291f7b82772358a98e60392801d1720b529a81b7924f7a01",
+    "s01_him/input.mp4": "b93ddfa921a134afc63016e992588e94c64438a37055dd29cb8ec0cfe06f3e5f",
+    "s02_her/her_head_shoulders.png": "f3462cca6f7fd3e4d051acf38495732435caaa00de7de51162cb3513e0175381",
+    "s02_her/her_reference.jpg": "c20d2b1a63edce7be8a89087858e00f9781161f3b131bf2cd6d2176d0df7d901",
+    "s02_her/input.mp4": "4258068dba0af4ad2a88d1e14d5f7dfd377cbeedf35a2c0ec1ec822912d9988f"
+  }
+}

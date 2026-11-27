@@ -1,0 +1,239 @@
+{
+  "description": "Synthetic branch exercise of captured JavaScript, mocked I/O. Not a Null runtime capture. Bpe, feature compatibility helpers and external dependencies are stubbed; named builder, instruction assembly, aeon defaults, durable filtering, dynamic filtering, finalization and serializer are captured code.",
+  "excerptChecks": [
+    {
+      "id": "01-request-builder",
+      "sourceSHA256": "c80d66db1f49116cef334122f981c6620826f3352c038765b2b5cb92b135fd08",
+      "exactMatch": true
+    },
+    {
+      "id": "02-instruction-tool-preparation",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "03-builder-aeon-gates",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "04-aeon-defaults",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "05-aeon-skills-model-policy",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "06-durable-filter",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "07-start-request-finalization",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "08-send-start-request",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "09-memory-pipeline-gate",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "10-memory-pipeline-selection",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "11-network-config",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "12-host-mcp-selection",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "13-dynamic-tool-builder",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "14-dynamic-namespaces",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "15-dynamic-tool-filter",
+      "sourceSHA256": "c80d66db1f49116cef334122f981c6620826f3352c038765b2b5cb92b135fd08",
+      "exactMatch": true
+    },
+    {
+      "id": "16-dynamic-enabled-tools-key",
+      "sourceSHA256": "c80d66db1f49116cef334122f981c6620826f3352c038765b2b5cb92b135fd08",
+      "exactMatch": true
+    },
+    {
+      "id": "17-dynamic-request-bridge",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "18-dynamic-request-handler",
+      "sourceSHA256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "exactMatch": true
+    },
+    {
+      "id": "19-thread-configuration-bridge",
+      "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "exactMatch": true
+    },
+    {
+      "id": "20-mcp-config-builder",
+      "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "exactMatch": true
+    },
+    {
+      "id": "21-host-request-transport",
+      "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "exactMatch": true
+    },
+    {
+      "id": "22-bridge-cloud-adapter",
+      "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "exactMatch": true
+    },
+    {
+      "id": "23-cloud-request-adapter",
+      "sourceSHA256": "4a939ae29c4f4010a62a7890797813363d4d2300afb43df4101872246cc7f0d6",
+      "exactMatch": true
+    },
+    {
+      "id": "24-wire-serializer",
+      "sourceSHA256": "4a939ae29c4f4010a62a7890797813363d4d2300afb43df4101872246cc7f0d6",
+      "exactMatch": true
+    },
+    {
+      "id": "25-message-delivery",
+      "sourceSHA256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+      "exactMatch": true
+    },
+    {
+      "id": "26-durable-endpoint",
+      "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "exactMatch": true
+    },
+    {
+      "id": "27-transport-selection-auth",
+      "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "exactMatch": true
+    },
+    {
+      "id": "28-http-read-wrapper",
+      "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "exactMatch": true
+    },
+    {
+      "id": "29-wrapper-read-schema",
+      "sourceSHA256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "exactMatch": true
+    },
+    {
+      "id": "30-websocket-connect",
+      "sourceSHA256": "90db83017c05bf247b53a09bb04a3312e0003259c56144535b09805085b16a6c",
+      "exactMatch": true
+    },
+    {
+      "id": "31-native-start-dispatch",
+      "sourceSHA256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+      "exactMatch": true
+    }
+  ],
+  "checksPassed": [
+    "31 exact archive excerpts",
+    "aeon skips desktop developer-instruction reader",
+    "top-level base/additional instructions survive",
+    "dynamic schemas survive after thread-control tool filtering",
+    "durable config allowlist applied",
+    "apps/network re-added",
+    "memory preferences re-added when supplied",
+    "caller override can override injected skills default",
+    "local cwd and roots cleared",
+    "serializer adds MCP App UI",
+    "startAeon does not inject ordinary thread/start pluginsMcp"
+  ],
+  "syntheticWire": {
+    "id": "synthetic-request",
+    "method": "thread/startAeon",
+    "params": {
+      "model": "synthetic-model",
+      "config": {
+        "responsesapi_client_metadata": {
+          "aeon_kind": "orbit"
+        },
+        "features.current_time_reminder.enabled": true,
+        "features.code_mode.direct_only_tool_namespaces": [
+          "mcp__codex_apps__hotline"
+        ],
+        "features.orchestrator_skills": true,
+        "features.send_message_to_user_async": false,
+        "apps": {
+          "synthetic_app": {
+            "enabled": true
+          }
+        },
+        "network_requirements": {
+          "enabled": true,
+          "synthetic_requirement": true
+        },
+        "features.mcp_app_ui": true
+      },
+      "baseInstructions": "SYNTHETIC BASE",
+      "dynamicTools": [
+        {
+          "type": "namespace",
+          "name": "codex_app",
+          "tools": [
+            {
+              "name": "synthetic_surviving_tool"
+            }
+          ]
+        }
+      ],
+      "approvalsReviewer": "auto_review",
+      "developerInstructions": "SYNTHETIC ADDITIONAL",
+      "approvalPolicy": "on-request",
+      "serviceName": "orbit_cca_desktop"
+    }
+  },
+  "syntheticMemoryConfig": {
+    "responsesapi_client_metadata": {
+      "aeon_kind": "orbit"
+    },
+    "features.current_time_reminder.enabled": true,
+    "features.code_mode.direct_only_tool_namespaces": [
+      "mcp__codex_apps__hotline"
+    ],
+    "features.orchestrator_skills": false,
+    "features.send_message_to_user_async": false,
+    "apps": {
+      "synthetic_app": {
+        "enabled": true
+      }
+    },
+    "network_requirements": {
+      "enabled": true,
+      "synthetic_requirement": true
+    },
+    "memories.generate_memories": false,
+    "memories.use_memories": true
+  }
+}

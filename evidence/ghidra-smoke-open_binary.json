@@ -1,0 +1,17 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"/Users/tylercaldwell/Downloads/REA/verification/ghidra-smoke\",\"format\":\"mach-o\",\"kind\":\"executable\",\"sha256\":\"b76e8e4d1f1371035e7287f2ed0871c0f692ee505bef0b348270ab564b125be8\",\"architecture\":\"arm64\"}}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "/Users/tylercaldwell/Downloads/REA/verification/ghidra-smoke",
+      "format": "mach-o",
+      "kind": "executable",
+      "sha256": "b76e8e4d1f1371035e7287f2ed0871c0f692ee505bef0b348270ab564b125be8",
+      "architecture": "arm64"
+    }
+  }
+}

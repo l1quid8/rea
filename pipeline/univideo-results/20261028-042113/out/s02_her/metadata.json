@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "shot": {
+    "name": "s02_her",
+    "who": "her",
+    "first_frame": 47,
+    "last_frame": 75,
+    "source_frames": 29,
+    "model_frames": 29,
+    "tail_padding": 0,
+    "frame_mapping": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "video": "s02_her/input.mp4",
+    "reference": "s02_her/her_reference.jpg",
+    "prompt": "Replace the woman in this source shot with the woman in the reference image: long wavy blonde balayage hair, dark red lipstick, black newsboy cap, white button-up blouse with rolled sleeves, black suspenders, black flared pants, white loafers, pearl bracelet and ring, holding a small black handbag. The first reference is the original full-body photo for the complete outfit and build. The second reference is a head-and-shoulders crop of the same person from that original photo for facial identity. Both references show the same person; replace only the one person in this shot. Copy the person's motion in this source shot exactly, including expressions, gestures, and gaze. Keep the clean white studio background, bright even lighting, and source camera framing. Preserve this person's face, build, and skin tone throughout. No additional people, extra limbs, face changes, or warped clothing.",
+    "video_sha256": "4258068dba0af4ad2a88d1e14d5f7dfd377cbeedf35a2c0ec1ec822912d9988f",
+    "reference_sha256": "c20d2b1a63edce7be8a89087858e00f9781161f3b131bf2cd6d2176d0df7d901",
+    "reference_crop": {
+      "path": "s02_her/her_head_shoulders.png",
+      "source_reference": "s02_her/her_reference.jpg",
+      "source_sha256": "c20d2b1a63edce7be8a89087858e00f9781161f3b131bf2cd6d2176d0df7d901",
+      "source_dimensions": [
+        1002,
+        1599
+      ],
+      "box_xyxy": [
+        365,
+        55,
+        745,
+        435
+      ],
+      "output_dimensions": [
+        380,
+        380
+      ],
+      "operation": "crop decoded RGB pixels; no resize, restoration, or synthesis",
+      "sha256": "f3462cca6f7fd3e4d051acf38495732435caaa00de7de51162cb3513e0175381"
+    },
+    "clip_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 29,
+      "fps": 24
+    },
+    "native_geometry": {
+      "resized_width": 843,
+      "resized_height": 474,
+      "width": 832,
+      "height": 464
+    }
+  },
+  "fps": 24,
+  "pins": {
+    "schema_version": 1,
+    "upstream": {
+      "url": "https://github.com/KlingAIResearch/UniVideo.git",
+      "revision": "893c9da04b87fdf5099e8e0e9ef164bca6753327"
+    },
+    "models": {
+      "univideo": {
+        "repo_id": "KlingTeam/UniVideo",
+        "revision": "c84ceb49b87c05e3ba50333f32b4ec6ca2aec35e",
+        "local_dir": "UniVideo",
+        "allow_patterns": [
+          "univideo_qwen2p5vl7b_hidden_hunyuanvideo/model.ckpt"
+        ],
+        "checkpoint_sha256": "79b8181617fc0cf5f770e26f5d66c0ddac98079b6b11297402d80d3824c70f76"
+      },
+      "qwen": {
+        "repo_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "local_dir": "Qwen2.5-VL-7B-Instruct",
+        "allow_patterns": [
+          "*.json",
+          "*.txt",
+          "*.safetensors",
+          "*.jinja",
+          "*.model"
+        ]
+      },
+      "hunyuan": {
+        "repo_id": "hunyuanvideo-community/HunyuanVideo",
+        "revision": "e8c2aaa66fe3742a32c11a6766aecbf07c56e773",
+        "local_dir": "HunyuanVideo",
+        "allow_patterns": [
+          "transformer/*",
+          "vae/*",
+          "scheduler/*"
+        ]
+      }
+    },
+    "runtime": {
+      "python": "3.11.14",
+      "uv": "0.9.7",
+      "torch": "2.4.1+cu121",
+      "torchvision": "0.19.1+cu121",
+      "transitive_dependencies": "unlocked; direct dependencies only are pinned"
+    }
+  },
+  "settings": {
+    "task": "i+v2v_edit",
+    "height": 480,
+    "width": 832,
+    "num_inference_steps": 50,
+    "guidance_scale": 7.0,
+    "image_guidance_scale": 2.0,
+    "timestep_shift": 7.0,
+    "seed": 42,
+    "dtype": "bfloat16",
+    "mllm_cond_video_num_frames": 2,
+    "geometry": "stock area budget; source aspect then bottom/right crop to multiples of 16"
+  },
+  "manifest_sha256": "8eb0bf03abac43ebe1eea79fa9fdb6fd34697996f9fdc2a136db519fdc8d96e3",
+  "runtime": {
+    "python": "3.11.14 (main, Oct 28 2025, 12:11:26) [Clang 20.1.4 ]",
+    "torch": "2.4.1+cu121",
+    "cuda": "12.1",
+    "cpu_count": 8,
+    "memory_total_gib": 64.0,
+    "memory_available_gib": 63.54264736175537,
+    "disk_free_gib": 79.0009765625,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "gpu_memory_gib": 79.2734375,
+    "gates": {
+      "memory_total_gib": 58,
+      "memory_available_gib": 48,
+      "disk_free_gib": 20
+    },
+    "memory_strategy": "BF16 resident models; mmap checkpoint parameter copies; no CPU offload",
+    "fit_validated": false,
+    "checkpoint": {
+      "validated_parameters": 1265,
+      "ignored_buffer_keys": [],
+      "checkpoint_sha256": "79b8181617fc0cf5f770e26f5d66c0ddac98079b6b11297402d80d3824c70f76"
+    }
+  },
+  "elapsed_seconds": 639.8748217746615,
+  "raw": {
+    "width": 832,
+    "height": 464,
+    "frames": 29,
+    "fps": 24,
+    "sha256": "3a3ff65906baa95aa558359beddf09fb642ca9afe961b92402f2c2acf1122ec1"
+  },
+  "video": {
+    "width": 832,
+    "height": 464,
+    "frames": 29,
+    "fps": 24,
+    "sha256": "df2eef4ee340afe24c49b34390f1ac2f6cfd2931d0b23e5bcd8368fc7c906dcb"
+  },
+  "postprocessing": "raw lossless H.264 YUV420 (QP0); trimmed preview H.264 High/YUV420 (CRF14); no resize, face pass, restoration, or upscaling"
+}

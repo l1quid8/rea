@@ -1,0 +1,75 @@
+Advisor Tool
+Aliases
+Artifact runtime capabilities
+Autonomous loop tick
+Autonomous loop tick (dynamic pacing)
+Background Session
+Batch
+Check for rg availability
+Claude Code 
+Claude Code Doctor
+Claude Code Insights
+Claude Code agent proxy
+Claude Code gateway protocol
+Claude in Chrome browser automation
+Committing changes with git
+Communicating with the user
+Context management
+Corrections
+Debug Skill
+Delivering work
+Doing tasks
+Dream
+Environment
+Environment update
+Eval-authoring interview
+Executing actions with care
+Fewer Permission Prompts
+Focus mode
+Functions
+Guided setup
+HELP 
+HELP claude
+HTTPS
+Hostnames are case-insensitive 
+Instructions
+Keybindings Skill
+Language
+MCP Server Instructions
+Machines
+Managed by Claude Code (CCR agent-proxy)
+Memory
+Messages from the system
+No user config file to source
+Output Style
+Plugin eval and /skill-doctor (embedded offline ref
+Project description
+Project setup brief
+Reporting outcomes
+Responsive mode
+Routes gh-to-github
+Saving skills
+Schedule Cloud Agents
+Send a message to a Claude Project
+Send this session
+Session-specific guidance
+Shadow find/grep with embedded bfs/ugrep
+Shadow pkill to refuse patterns matching the CLI pr
+Shell Options
+Shopt
+Skillify 
+Snapshot file
+Surface
+System
+TYPE 
+TYPE claude
+Text output (does not apply to tool calls)
+Tone and style
+Unavailable MCP Tools
+Unset all aliases to avoid conflicts with functions
+Update Config Skill
+Using your tools
+Welcome to 
+Workflow authoring reference
+Writing commit messages and PR descriptions
+Writing for the user

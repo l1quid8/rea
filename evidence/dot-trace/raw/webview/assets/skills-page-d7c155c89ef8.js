@@ -1,0 +1,1 @@
+import"./app-shared-60f4bb85435f.js";import{n as e,t}from"./skills-page-b5031a89aa45.js";e();export{t as SkillsPage};

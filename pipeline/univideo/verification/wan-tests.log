@@ -1,0 +1,36 @@
+test_cleanup_after_every_post_create_failure (test_thunder.SessionTests.test_cleanup_after_every_post_create_failure) ... Created instance 7; cleanup will delete only this instance.
+Instance 7 deleted; Thunder status is empty.
+Created instance 7; cleanup will delete only this instance.
+0 rendered shot(s) saved under /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/tmpbwe3jzvg/shots
+Instance 7 deleted; Thunder status is empty.
+Created instance 7; cleanup will delete only this instance.
+FINAL SHOT COPY FAILED (upload failed); deleting anyway to stop billing.
+0 rendered shot(s) saved under /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/tmpydndf_d1/shots
+Instance 7 deleted; Thunder status is empty.
+Created instance 7; cleanup will delete only this instance.
+0 rendered shot(s) saved under /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/tmpce7d9xtl/shots
+Instance 7 deleted; Thunder status is empty.
+Created instance 7; cleanup will delete only this instance.
+0 rendered shot(s) saved under /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/tmpdd95w0qq/shots
+Instance 7 deleted; Thunder status is empty.
+Created instance 7; cleanup will delete only this instance.
+0 rendered shot(s) saved under /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/tmpn9gi8lia/shots
+Instance 7 deleted; Thunder status is empty.
+ok
+test_finished_shots_copied_back_before_delete_on_failure (test_thunder.SessionTests.test_finished_shots_copied_back_before_delete_on_failure) ... Created instance 7; cleanup will delete only this instance.
+WARNING s01_him: render is , not 1280x720; preview left unscaled
+Copied s01_him to /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/tmpv244vf_g/shots/s01_him.mp4
+WARNING s02_her: render is , not 1280x720; preview left unscaled
+Copied s02_her to /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/tmpv244vf_g/shots/s02_her.mp4
+2 rendered shot(s) saved under /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/tmpv244vf_g/shots
+Instance 7 deleted; Thunder status is empty.
+ok
+test_help_never_creates (test_thunder.SessionTests.test_help_never_creates) ... ok
+test_new_python_stops_before_package_downloads (test_thunder.SessionTests.test_new_python_stops_before_package_downloads) ... ok
+test_official_torch28_cp312_wheels_both_abis (test_thunder.WheelTests.test_official_torch28_cp312_wheels_both_abis) ... ok
+test_wheel_must_match_all_tags (test_thunder.WheelTests.test_wheel_must_match_all_tags) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.862s
+
+OK

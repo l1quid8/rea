@@ -1,0 +1,47 @@
+   Compiling apex-adapters v0.8.2 (/Users/tylercaldwell/Downloads/apex-deck/crates/apex-adapters)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.07s
+     Running tests/live_checklist_context.rs (target/debug/deps/live_checklist_context-9c28637d5c52f968)
+
+running 1 test
+START codex turn 1
+codex turn 1: {"id":"codex","items":[{"status":"in_progress","text":"Inventory SQLite tables, indexes, and dialect-specific queries"},{"status":"pending","text":"Design the Postgres schema and translate database access"},{"status":"pending","text":"Rehearse data transfer and reconcile records and sequences"},{"status":"pending","text":"Cut over connections and verify production database behavior"}],"type":"todo"}
+END codex turn 1
+START codex turn 2
+codex turn 2: {"id":"codex","items":[{"status":"completed","text":"Inventory SQLite tables, indexes, and dialect-specific queries"},{"status":"in_progress","text":"Design the Postgres schema and translate database access"},{"status":"pending","text":"Rehearse data transfer and reconcile records and sequences"},{"status":"pending","text":"Cut over connections and verify production database behavior"}],"type":"todo"}
+END codex turn 2
+VERIFIED codex: true
+START claude turn 1
+claude turn 1: {"id":"claude","items":[{"status":"pending","text":"Inventory SQLite schema quirks and type mappings"}],"type":"todo"}
+claude turn 1: {"id":"claude","items":[{"status":"pending","text":"Inventory SQLite schema quirks and type mappings"},{"status":"pending","text":"Provision Postgres target and replay DDL migrations"}],"type":"todo"}
+claude turn 1: {"id":"claude","items":[{"status":"pending","text":"Inventory SQLite schema quirks and type mappings"},{"status":"pending","text":"Provision Postgres target and replay DDL migrations"},{"status":"pending","text":"Copy rows with checksum parity verification"}],"type":"todo"}
+claude turn 1: {"id":"claude","items":[{"status":"pending","text":"Inventory SQLite schema quirks and type mappings"},{"status":"pending","text":"Provision Postgres target and replay DDL migrations"},{"status":"pending","text":"Copy rows with checksum parity verification"},{"status":"pending","text":"Cut over application connection strings and retire SQLite"}],"type":"todo"}
+claude turn 1: {"id":"claude","items":[{"status":"in_progress","text":"Inventory SQLite schema quirks and type mappings"},{"status":"pending","text":"Provision Postgres target and replay DDL migrations"},{"status":"pending","text":"Copy rows with checksum parity verification"},{"status":"pending","text":"Cut over application connection strings and retire SQLite"}],"type":"todo"}
+END claude turn 1
+START claude turn 2
+claude turn 2: {"id":"claude","items":[{"status":"pending","text":"Inventory SQLite schema quirks and type mappings"}],"type":"todo"}
+claude turn 2: {"id":"claude","items":[{"status":"pending","text":"Inventory SQLite schema quirks and type mappings"},{"status":"pending","text":"Provision Postgres target and replay DDL migrations"}],"type":"todo"}
+claude turn 2: {"id":"claude","items":[{"status":"pending","text":"Inventory SQLite schema quirks and type mappings"},{"status":"pending","text":"Provision Postgres target and replay DDL migrations"},{"status":"pending","text":"Copy rows with checksum parity verification"}],"type":"todo"}
+claude turn 2: {"id":"claude","items":[{"status":"pending","text":"Inventory SQLite schema quirks and type mappings"},{"status":"pending","text":"Provision Postgres target and replay DDL migrations"},{"status":"pending","text":"Copy rows with checksum parity verification"},{"status":"pending","text":"Cut over application connection strings and retire SQLite"}],"type":"todo"}
+claude turn 2: {"id":"claude","items":[{"status":"completed","text":"Inventory SQLite schema quirks and type mappings"},{"status":"pending","text":"Provision Postgres target and replay DDL migrations"},{"status":"pending","text":"Copy rows with checksum parity verification"},{"status":"pending","text":"Cut over application connection strings and retire SQLite"}],"type":"todo"}
+claude turn 2: {"id":"claude","items":[{"status":"completed","text":"Inventory SQLite schema quirks and type mappings"},{"status":"in_progress","text":"Provision Postgres target and replay DDL migrations"},{"status":"pending","text":"Copy rows with checksum parity verification"},{"status":"pending","text":"Cut over application connection strings and retire SQLite"}],"type":"todo"}
+END claude turn 2
+VERIFIED claude: true
+START muse turn 1
+test live_two_turn_checklist_context has been running for over 60 seconds
+muse turn 1: {"id":"muse","items":[{"status":"in_progress","text":"Audit SQLite schema and export data snapshots"},{"status":"pending","text":"Provision Postgres instance and translate DDL types"},{"status":"pending","text":"Rewrite application queries for Postgres compatibility"},{"status":"pending","text":"Validate data integrity and cut over production traffic"}],"type":"todo"}
+END muse turn 1
+START muse turn 2
+muse turn 2: {"id":"muse","items":[{"status":"completed","text":"Audit SQLite schema and export data snapshots"},{"status":"in_progress","text":"Provision Postgres instance and translate DDL types"},{"status":"pending","text":"Rewrite application queries for Postgres compatibility"},{"status":"pending","text":"Validate data integrity and cut over production traffic"}],"type":"todo"}
+END muse turn 2
+VERIFIED muse: true
+START deepseek turn 1
+deepseek turn 1: {"id":"deepseek","items":[{"status":"in_progress","text":"Freeze the SQLite schema and snapshot a golden dataset for parity checks"},{"status":"pending","text":"Translate every DDL type and constraint into Postgres dialect by hand"},{"status":"pending","text":"Rewire the connection layer and driver bindings away from sqlite3"},{"status":"pending","text":"Shadow-write both stores, diff results, then cut production traffic over"}],"type":"todo"}
+END deepseek turn 1
+START deepseek turn 2
+deepseek turn 2: {"id":"deepseek","items":[{"status":"completed","text":"Freeze the SQLite schema and snapshot a golden dataset for parity checks"},{"status":"in_progress","text":"Translate every DDL type and constraint into Postgres dialect by hand"},{"status":"pending","text":"Rewire the connection layer and driver bindings away from sqlite3"},{"status":"pending","text":"Shadow-write both stores, diff results, then cut production traffic over"}],"type":"todo"}
+END deepseek turn 2
+VERIFIED deepseek: true
+test live_two_turn_checklist_context ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 80.70s
+

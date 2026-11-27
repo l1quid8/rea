@@ -1,0 +1,224 @@
+<div class='clay' id='clay'>
+<header class='top'>
+<div><h2>Clay for Apex Deck</h2><p>Claude-inspired and clean-room: system fonts, no Anthropic code or assets. Every value is a proposal.</p></div>
+<button type='button' class='btn sm' data-act='reset'>Reset</button>
+</header>
+<div class='ctl' role='group' aria-label='Theme controls'>
+<div class='f'><span class='lb' id='lk-mode'>Mode</span><div class='seg' data-k='mode' data-o='ember:Ember,paper:Paper' aria-labelledby='lk-mode'></div></div>
+<div class='f'><span class='lb' id='lk-acc'>Accent</span><div class='seg sw' data-k='acc' data-o='clay:Terracotta,sage:Sage,slate:Slate,ink:Ink' aria-labelledby='lk-acc'></div></div>
+<div class='f'><span class='lb' id='lk-font'>Replies</span><div class='seg' data-k='font' data-o='serif:Serif,sans:Sans' aria-labelledby='lk-font'></div></div>
+<div class='f'><span class='lb' id='lk-den'>Reading density</span><div class='seg' data-k='den' data-o='compact:Compact,roomy:Roomy' aria-labelledby='lk-den'></div></div>
+<div class='f'><label class='lb' for='k-rad'>Corners <output data-out='rad'></output></label><input type='range' id='k-rad' data-k='rad' min='0' max='20' step='1'></div>
+<div class='f'><span class='lb' id='lk-snd'>Senders</span><div class='seg' data-k='snd' data-o='id:Identicon,dot:Dot,ini:Initial' aria-labelledby='lk-snd'></div></div>
+<div class='f chk'><label><input type='checkbox' data-k='hc'> High contrast</label><label><input type='checkbox' data-k='rm'> Reduce motion</label></div>
+</div>
+<div class='tabs' role='tablist' aria-label='Mock sections'>
+<button type='button' role='tab' id='t-pv' aria-controls='p-pv'>Preview</button>
+<button type='button' role='tab' id='t-st' aria-controls='p-st'>States</button>
+<button type='button' role='tab' id='t-tk' aria-controls='p-tk'>Tokens</button>
+</div>
+
+<section id='p-pv' role='tabpanel' aria-labelledby='t-pv'>
+<div class='scn' role='group' aria-label='Simulate'>
+<span class='lb'>Simulated, nothing runs:</span>
+<button type='button' class='chip' data-act='stream'>Stream a reply</button>
+<button type='button' class='chip' data-act='net' aria-pressed='false'>Drop connection</button>
+<button type='button' class='chip' data-act='toast'>Show a toast</button>
+<button type='button' class='chip' data-act='del'>Delete thread…</button>
+<button type='button' class='chip' data-act='blank'>Empty thread</button>
+</div>
+<div class='win' id='win'>
+<div class='tb'>
+<button type='button' class='ic' data-act='side' id='b-side' aria-label='Sidebar' aria-pressed='true'><i data-i='rail'></i></button>
+<span class='modes' aria-hidden='true'><span>Agents</span><span>Code</span><span class='on'>Threads</span><span>Library</span></span>
+<span class='grow'></span>
+<button type='button' class='btn sm' data-act='blank'><i data-i='plus'></i>New</button>
+<button type='button' class='ic' data-act='rp' id='b-rp' aria-label='Right panel' aria-pressed='false'><i data-i='panel'></i></button>
+</div>
+<div class='wb'>
+<aside class='side' id='side' aria-label='Sidebar'>
+<div class='sec'><h3 class='sh'>Pinned</h3><ul class='rows' id='r-pin'></ul></div>
+<div class='sec'><h3 class='sh'>Projects</h3>
+<ul class='rows' id='r-prj'><li class='row'>apex-deck</li><li class='row'>REA</li></ul></div>
+<div class='sec'><h3 class='sh'>Recents</h3><ul class='rows' id='r-rec'></ul></div>
+<div class='sf'>
+<button type='button' class='lnk' data-act='arch' aria-expanded='false'>Archived (2) · Show</button>
+<span class='ver'>Apex Deck 0.7.0</span>
+<button type='button' class='ic' data-act='moon' aria-label='Appearance: switch mode'><i data-i='moon'></i></button>
+<button type='button' class='ic' data-act='gear' aria-label='Settings (⌘,)'><i data-i='gear'></i></button>
+</div>
+</aside>
+<main class='chat' id='chat'>
+<header class='ch' id='ch'>
+<span class='pchip'>apex-deck</span><h4 id='c-t'>Clay theme review</h4><span class='cst' id='c-st'>3 bots · idle</span><span class='flag' id='c-fl' hidden></span>
+<span class='grow'></span>
+<button type='button' class='lnk' data-act='files'>Changes · 4</button>
+<button type='button' class='ic' data-act='tm' id='b-tm' aria-label='Thread actions' aria-haspopup='menu' aria-expanded='false' aria-controls='m-th'><i data-i='more'></i></button>
+</header>
+<div class='ban' id='ban' hidden><span class='sd' data-s='needs'></span><p><b id='ban-h'>Reconnecting to This Mac… next try in 5 s.</b> Send is off until it reconnects; nothing is queued.</p><button type='button' class='btn sm' data-act='trynow'>Try now</button></div>
+<div class='scroll' id='scroll'>
+<div class='col' data-tx='clay'>
+<div class='hm'>@all Clay is the working name for the Claude-inspired skin. Pressure-test it before anyone writes CSS.</div>
+<div class='bm'><span class='who' data-s='1'></span>
+<details class='stp'><summary>3 steps</summary><ul class='steps'><li><i data-i='ok'></i>Reading <code>src/themes.ts</code></li><li><i data-i='ok'></i>Reading <code>src/glass-theme.css</code></li><li><i data-i='ok'></i>Searching for <code>AGENT_COLORS</code></li></ul></details>
+<div class='md'><p>Replies drop the bubble and set in a reading serif at about 65 characters a line. The interface stays in the system sans, so the chrome reads quieter than the conversation.</p><p>Three rules hold it together:</p><ul><li>One accent, spent on the primary action, focus and the unread mark.</li><li>Every status gets a word and a shape, never color alone.</li><li>Each model keeps a muted glaze, so <code>@all</code> threads stay easy to follow.</li></ul></div></div>
+<div class='bm'><span class='who' data-s='0'></span>
+<div class='md'><p><code>AppearanceValues</code> only carries numbers, so Clay needs its own block beside glass and flat:</p>
+<div class='cb'><div class='cbh'><span>css</span><button type='button' class='btn q sm' data-act='copy'>Copy</button></div><pre><span class='k'>:root[data-deck-theme='clay']</span> {
+  --deck-font-reading: 'Iowan Old Style', Charter, Georgia, serif;
+  --deck-message-width: 44rem;
+  --deck-human-fill: var(--deck-panel-raised);
+}</pre></div>
+<p>Then <code>themeMode()</code> learns the new name:</p>
+<div class='cb'><div class='cbh'><span>src/themes.ts</span><span>+2 −1</span></div><pre class='diff'><span class='meta'>@@ export function themeMode @@</span><span class='del'>-export function themeMode(values: AppearanceValues): "classic" | "flat" | "glass" {</span><span class='add'>+export function themeMode(values: AppearanceValues): "classic" | "flat" | "glass" | "clay" {</span><span class='add'>+  if (values.theme === "clay") return "clay";</span><span>   if (!values.accentColor &amp;&amp; !customBackdrop(values) …</span></pre></div>
+<p>Surfaces, both modes:</p>
+<table><thead><tr><th scope='col'>Surface</th><th scope='col'>Token</th><th scope='col'>Ember</th><th scope='col'>Paper</th></tr></thead><tbody id='stab'></tbody></table></div></div>
+<div class='bm'><span class='who' data-s='2'></span><div class='md'><p>I can take the phone tokens in <code>src/phone/phone-themes.css</code> once the desktop block settles.</p></div></div>
+<div class='bm'><span class='who' data-s='0'></span><div data-apv='0'></div></div>
+</div>
+</div>
+<div class='empty' id='empty' hidden>
+<canvas id='fld' aria-hidden='true'></canvas>
+<div class='eh'>
+<p class='sub'>A fresh perspective starts here</p>
+<h2>The room is yours.</h2>
+<p class='eb'>Type a message below. Use @name to pick who answers, or @all for everyone.</p>
+<div class='ex'><button type='button' class='chip' data-act='ex'>e.g. @all what would you change first?</button><button type='button' class='chip' data-act='ex'>e.g. @muck review the last commit</button><button type='button' class='chip' data-act='ex'>e.g. /export markdown</button></div>
+<p class='note' id='fnote'>The field follows the accent. Every third tap ripples as a diamond.</p>
+</div>
+</div>
+<div class='settings' id='settings' hidden>
+<nav class='snav' aria-label='Settings sections'><ul><li>General</li><li aria-current='page'>Appearance</li><li>Hosts</li><li>Remote access</li><li>Paired devices</li><li>Providers</li><li>New threads</li><li>Terminal</li><li>Mods</li><li>Shortcuts</li></ul></nav>
+<div class='spage'>
+<h3>Appearance</h3>
+<h4>Skins</h4>
+<ul class='skins' id='skins'></ul>
+<h4>Tune this skin</h4>
+<div class='srow'><span class='lb' id='ls-mode'>Surfaces</span><div class='seg' data-k='mode' data-o='ember:Ember,paper:Paper' aria-labelledby='ls-mode'></div></div>
+<p class='note'>Accent, corners, density and reply font also live here. Glow, Frost, Surface and Backdrop are hidden: Clay has no glass.</p>
+<h4>Empty thread field</h4>
+<div class='srow'><label class='lb'><input type='checkbox' data-k='tex'> Show the field</label></div>
+<div class='srow'><span class='lb' id='ls-tc'>Color</span><div class='seg' data-k='texc' data-o='acc:One color (accent),rb:Rainbow' aria-labelledby='ls-tc'></div></div>
+<div class='srow'><span class='lb' id='ls-sh'>Third-click ripple</span><div class='seg' data-k='shape' data-o='diamond:Diamond,circle:Circle,logo:!Apex logo (coming later)' aria-labelledby='ls-sh'></div></div>
+</div>
+</div>
+<div class='cmp' id='cmp'>
+<div class='box'>
+<div class='atts' id='atts'></div>
+<label class='sr' for='msg'>Message</label>
+<textarea id='msg' rows='2' placeholder='Message the room…'></textarea>
+<div class='tools'>
+<button type='button' class='ic' data-act='plus' id='b-plus' aria-label='Add' aria-haspopup='menu' aria-expanded='false' aria-controls='m-plus'><i data-i='plus'></i></button>
+<span class='kh'>↵ send · ⇧↵ new line · Esc stops</span>
+<span class='grow'></span>
+<button type='button' class='pill' data-act='tldr' aria-pressed='false' title='⌘⇧T'>TL;DR</button>
+<button type='button' class='send' data-act='send' id='b-send' aria-label='Send (↵)'><i data-i='up'></i></button>
+</div>
+</div>
+<div class='bots' id='bots'></div>
+</div>
+</main>
+<aside class='rp' id='rp' hidden aria-label='Right panel'>
+<div class='rpt' role='tablist' aria-label='Panel'>
+<button type='button' role='tab' id='rt-d' aria-controls='rp-d'>Dashboard</button>
+<button type='button' role='tab' id='rt-f' aria-controls='rp-f'>Files</button>
+<button type='button' role='tab' id='rt-w' aria-controls='rp-w'>Worktrees</button>
+<button type='button' role='tab' id='rt-b' aria-controls='rp-b'>Browser</button>
+</div>
+<div class='rpp' id='rp-d' role='tabpanel' aria-labelledby='rt-d'>
+<div class='fchips ex l' role='group' aria-label='Filter by status'><button type='button' data-f='all' aria-pressed='true'>All</button><button type='button' data-f='needs' aria-pressed='false'>Waiting for you</button><button type='button' data-f='working' aria-pressed='false'>Working</button><button type='button' data-f='done' aria-pressed='false'>Done</button><button type='button' data-f='idle' aria-pressed='false'>Idle</button></div>
+<p class='sub'>By status</p>
+<ul class='rows' id='dash'></ul>
+</div>
+<div class='rpp' id='rp-f' role='tabpanel' aria-labelledby='rt-f' hidden>
+<ul class='tree' id='tree'></ul>
+<pre class='code' id='fprev'></pre>
+</div>
+<div class='rpp' id='rp-w' role='tabpanel' aria-labelledby='rt-w' hidden>
+<ul class='wt' id='wt'><li><span><b>apex-deck</b><span class='badge'>Main</span></span><small>feat/local-qwen-project-tools</small></li><li><span><b>landing-texture</b></span><small>feat/landing-texture · e2584af</small></li></ul>
+</div>
+<div class='rpp' id='rp-b' role='tabpanel' aria-labelledby='rt-b' hidden>
+<label class='sr' for='q-url'>Address</label><input type='search' id='q-url' placeholder='Search or type an address'>
+<div class='ex l'><span class='chip'>localhost:3000</span><span class='chip'>localhost:5173</span></div>
+<p class='sub'>Start pages render here in Deck. Nothing loads inside this mock.</p>
+</div>
+<p class='mock'>Panel contents are sample data.</p>
+</aside>
+</div>
+<div class='pop' id='pop-bot' hidden role='dialog' aria-labelledby='pb-h'>
+<h5 id='pb-h'>Muck</h5>
+<p class='lb'>Model: <b id='pb-m'></b></p>
+<label class='lb' for='pb-r'>Reasoning <output id='pb-ro'></output></label>
+<input type='range' id='pb-r' min='0' max='5' step='1'>
+<p class='sub'>Default, Low, Medium, High, xHigh, Max</p>
+</div>
+<div class='menu' id='m-th' role='menu' hidden aria-label='Thread actions'>
+<button type='button' role='menuitem' data-act='pin'>Pin</button>
+<button type='button' role='menuitem' disabled>Share as PDF</button>
+<hr>
+<button type='button' role='menuitem' class='dz' data-act='del'>Delete…</button>
+</div>
+<div class='menu' id='m-plus' role='menu' hidden aria-label='Add'>
+<button type='button' role='menuitem' data-act='att' data-v='screenshot.png · 214 KB'>Photo or file</button>
+<button type='button' role='menuitem' data-act='att' data-v='src/'>Folder</button>
+<button type='button' role='menuitem' data-act='att' data-v='Tools: on'>Tools</button>
+<button type='button' role='menuitem' data-act='att' data-v='Plan first'>Plan</button>
+</div>
+<div class='toasts' id='toasts' role='status' aria-live='polite'></div>
+<div class='scrim' id='dlg' hidden><div class='dialog' role='dialog' aria-modal='true' aria-labelledby='dlg-h' aria-describedby='dlg-p'><h4 id='dlg-h'>Delete thread?</h4><p id='dlg-p'>Its messages, pins and temp files are removed. This can’t be undone after a few seconds.</p><div class='dr'><button type='button' class='btn' data-act='dlgc'>Cancel</button><button type='button' class='btn d' data-act='dlgok'>Delete thread</button></div></div></div>
+</div>
+</section>
+
+<section id='p-st' role='tabpanel' aria-labelledby='t-st' hidden>
+<div class='sgrid'>
+<div class='spec wide'><h3>Buttons</h3><div class='bmx' id='bmx'></div></div>
+<div class='spec'><h3>Thread rows</h3><ul class='rows' id='sp-rows'></ul></div>
+<div class='spec'><h3>Senders</h3><div id='sp-snd' class='sps'></div></div>
+<div class='spec'><h3>Fields</h3>
+<label class='lb' for='sp-b'>Focused</label><input type='text' id='sp-b' class='fz' value='Clay theme rev'>
+<label class='lb' for='sp-c'>Error</label><input type='text' id='sp-c' class='er' aria-invalid='true' aria-describedby='sp-ce' placeholder='Name the thread'><p class='err' id='sp-ce'>Give the thread a name.</p>
+<label class='lb' for='sp-d'>Disabled</label><input type='text' id='sp-d' value='Locked by Main' disabled>
+</div>
+<div class='spec'><h3>Working and streaming</h3>
+<div class='work'><span class='dots' aria-hidden='true'><i></i><i></i><i></i></span><span>Thinking</span><span class='el'>0m 04s</span></div>
+<div class='work'><span class='dots' aria-hidden='true'><i></i><i></i><i></i></span><span>Waiting for you</span><span class='el'>1m 05s</span></div>
+<div class='md'><p>Streaming text ends in a caret<span class='cur'></span></p></div>
+<ul class='steps'><li><i data-i='ok'></i>Reading <code>src/styles.css</code></li><li><i data-i='spin'></i>Running: <code>npm test</code></li><li><i data-i='no'></i>Fetching <code>localhost:5173</code></li></ul>
+</div>
+<div class='spec'><h3>Banners and toasts</h3>
+<div class='ban'><span class='sd' data-s='needs'></span><p><b>Reconnecting to This Mac… next try in 4 s</b></p></div>
+<div class='ban bad'><span class='sd' data-s='failed'></span><p><b>Can’t connect to This Mac.</b> The daemon isn’t running.</p></div>
+<div class='toast'><span class='sd' data-s='done'></span><span>Clay theme review deleted.</span><span class='btn q sm'>Undo</span></div>
+<div class='toast'><span class='sd' data-s='failed'></span><span>Couldn’t save the skin. The disk is full.</span></div>
+</div>
+<div class='spec'><h3>Menu</h3>
+<div class='menu st'><span class='mi'>Rename</span><span class='mi h'>Pin</span><span class='mi'>Mark as unread</span><span class='mi dis'>Share as PDF</span><hr><span class='mi dz'>Delete…</span></div>
+</div>
+<div class='spec'><h3>Approval</h3>
+<div data-apv='2'></div>
+<p class='res' data-s='done'>Allowed once</p><p class='res' data-s='done'>Always allowed</p><p class='res' data-s='failed'>Denied</p>
+</div>
+</div>
+</section>
+
+<section id='p-tk' role='tabpanel' aria-labelledby='t-tk' hidden>
+<div class='tk'>
+<div><h3>Color</h3><p class='sub' id='tk-sum'></p><div id='sw'></div></div>
+<div><h3>Contrast</h3><p class='sub'>WCAG 2.1 ratios for the current settings. Text needs 4.5:1. Focus rings need 3:1.</p>
+<table class='ct'><thead><tr><th scope='col'>Pair</th><th scope='col'>Ratio</th><th scope='col'>Result</th></tr></thead><tbody id='ct'></tbody></table></div>
+<div><h3>Type</h3><div class='ty'><div class='srow'><small>Reply, 16 or 15 px</small><span class='md'>Replies read like a page, not a log.</span></div><div class='srow'><small>Display, 29 px serif</small><span style='font:500 29px/1.15 var(--fr)'>The room is yours.</span></div><div class='srow'><small>Interface, 13 px</small><span>Message the room…</span></div><div class='srow'><small>Label, 12 px</small><span class='lb'>Reading density</span></div><div class='srow'><small>Meta, 11 px</small><span style='font-size:11px'>ctx 62% · asks first</span></div><div class='srow'><small>Code, 12 px mono</small><code>themeMode(values)</code></div></div></div>
+<div><h3>Shape and motion</h3><div class='shp' id='shp'></div>
+<table class='ct'><thead><tr><th scope='col'>Motion</th><th scope='col'>Timing</th><th scope='col'>With reduced motion</th></tr></thead><tbody>
+<tr><td>Message enters</td><td>180 ms ease-out, 4 px rise</td><td>Appears in place</td></tr>
+<tr><td>Thinking dots</td><td>1.2 s loop, staggered 0.2 s</td><td>Static dots</td></tr>
+<tr><td>Streaming caret</td><td>1 s blink</td><td>Steady caret</td></tr>
+<tr><td>Working dot</td><td>1.6 s pulse</td><td>Steady ring</td></tr>
+<tr><td>Empty thread field</td><td>30 fps, settles 20 s after the last move</td><td>One still frame</td></tr>
+</tbody></table></div>
+<div><h3>Export</h3><p class='sub'>Copy is off inside cards. This button asks Deck to stage the CSS so you can review it and add it to your draft.</p>
+<div class='ex l'><button type='button' class='btn p sm' data-act='exp'>Stage CSS for discussion</button></div>
+<p class='sub' id='exp-s' role='status'></p>
+<pre class='code' id='css'></pre></div>
+</div>
+</section>
+</div>

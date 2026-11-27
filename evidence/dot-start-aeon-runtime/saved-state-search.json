@@ -1,0 +1,6 @@
+{
+  "scope": "Top-level app IndexedDB, Local Storage, Session Storage only; byte substring scan, no decoding of compressed content",
+  "filesScanned": 22,
+  "hits": [],
+  "localTraceFileCount": 0
+}

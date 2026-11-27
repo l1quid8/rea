@@ -1,0 +1,8 @@
+# name,first_frame,last_frame,who[,mask]   (frames of source_720p24.mp4, inclusive, 24 fps)
+# who = which reference photo goes on that shot. Natural casting: her_reference on the woman in the source, him_reference on the man.
+# mask = normal (default) or wide (more dilation, for hair/clothing edges leaking the source person).
+# Step 1 likeness test: the same two shots UniVideo uses (s01, s02), plus s01 again with a wider mask.
+# All are <= 77 frames, so each costs exactly one 77-frame clip render.
+s02_her,47,75,her
+s01_him,0,46,him
+s01_him_wide,0,46,him,wide

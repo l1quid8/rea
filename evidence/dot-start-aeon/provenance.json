@@ -1,0 +1,9 @@
+{
+  "archive": "/Applications/ChatGPT.app/Contents/Resources/app.asar",
+  "archiveSHA256": "c9945f821fcbaf48424933a82860beac4dd4ad8b8a5444a75568fa6e38a1ad4b",
+  "archiveSize": 626349077,
+  "bundleVersion": "21421",
+  "shortVersion": "26.1016.61520",
+  "bundleId": "com.openai.codex",
+  "readOnlyAnalysis": true
+}

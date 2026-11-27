@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-10-22T18:30:39.740735+00:00",
+  "html_sha256": "199b6364c263eef10f221361c1c146b4b752feca4a70650d91a0d7b0451494f0",
+  "scope": "Standalone simulated UI prototype only",
+  "static": {
+    "javascript_syntax": "node --check passed",
+    "duplicate_ids": 0,
+    "html_nesting": "balanced",
+    "removed_layout_routes": true
+  },
+  "browser_observed": {
+    "assistant_main_pane_only": true,
+    "settings_inside_main": true,
+    "regular_sidebar_opens": true,
+    "default_sidebar_tabs": [
+      "Dashboard",
+      "Tasks",
+      "Details"
+    ],
+    "files_tab_added": true,
+    "sidebar_contains_assistant_configuration": false,
+    "assistant_sidebar_entry_border": "0px",
+    "pause_resume": true,
+    "conversation_retained_after_workspace_navigation": true,
+    "control_j_opens_main_conversation": true,
+    "memory_search": true,
+    "approval_disabled_until_both_checks": true,
+    "approval_completed_without_dispatch": true
+  },
+  "console": {
+    "application_errors_observed": 0,
+    "unrelated_errors": "MetaMask browser extension provider conflict"
+  },
+  "screenshot": "main-pane-regular-sidebar.png",
+  "not_checked": [
+    "Production Apex Deck integration",
+    "Remote backend behavior",
+    "Narrow viewport layout"
+  ]
+}

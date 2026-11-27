@@ -1,0 +1,56 @@
+{
+  "checked_utc": "2026-10-22T07:47:13.279078+00:00",
+  "raw_rows_checked": 303,
+  "storage_candidate_count": 0,
+  "timeline": [
+    {
+      "capture_file": "lookback.jsonl",
+      "capture_line": 15,
+      "source": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/22/codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "time": "2026-10-22T07:45:15.709Z",
+      "stage": "client.http_send",
+      "outcome": "started",
+      "inputTextCharacters": "886",
+      "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+      "clientRequestId": "298dc45b-f411-4845-91e2-7e45c5603a47",
+      "messageId": "undefined"
+    },
+    {
+      "capture_file": "lookback.jsonl",
+      "capture_line": 56,
+      "source": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/22/codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "time": "2026-10-22T07:45:16.685Z",
+      "stage": "client.http_send",
+      "outcome": "success",
+      "inputTextCharacters": "886",
+      "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+      "clientRequestId": "298dc45b-f411-4845-91e2-7e45c5603a47",
+      "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_0613edabed6081919657b5328e103d22"
+    },
+    {
+      "capture_file": "lookback.jsonl",
+      "capture_line": 92,
+      "source": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/22/codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "time": "2026-10-22T07:45:21.679Z",
+      "stage": "client.pubsub_received",
+      "outcome": "unmatched",
+      "inputTextCharacters": "undefined",
+      "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+      "clientRequestId": "undefined",
+      "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_2be8d655050c81919f4093980a676182"
+    },
+    {
+      "capture_file": "lookback.jsonl",
+      "capture_line": 141,
+      "source": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/22/codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "time": "2026-10-22T07:45:56.171Z",
+      "stage": "client.pubsub_received",
+      "outcome": "unmatched",
+      "inputTextCharacters": "undefined",
+      "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+      "clientRequestId": "undefined",
+      "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_5dce17bbd6cc81918af6517150cc8d13"
+    }
+  ],
+  "storage_candidates": []
+}

@@ -1,0 +1,1 @@
+["serve", "--contributor-mode", "off", "--no-session-log", "--disable-write", "--disable-shell"]

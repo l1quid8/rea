@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-10-22T19:11:03.107283+00:00",
+  "scope": "Browser-local simulated UI preview; no production app or backend changes",
+  "sha256": {
+    "index.html": "4bba377a8ff7605258fe521196fa0038151db5c1d883f3b20c224d4ed76096f5",
+    "profiles.js": "45837d6bc892acfaea0b9e9e002f728e7da2f05172aa6b27f29ace5a22fdc728",
+    "profiles.css": "72720ecdb22e5a3cc5f28ad0cde33f8fc77b3e8d2f81f11c69ba1f6646771e2a"
+  },
+  "browser_observed": {
+    "create_named_profile_with_agent_label": true,
+    "rename_preserves_identity_and_conversation": true,
+    "custom_type_updates_header_and_sidebar": true,
+    "profiles_name_label_conversation_and_draft_survive_reload": true,
+    "draft_and_conversation_independent_when_switching": true,
+    "pause_independent_when_switching": true,
+    "new_profile_does_not_show_null_sample_memories": true,
+    "regular_tasks_sidebar_stays_selected_across_profile_navigation": true,
+    "workspace_attachment_does_not_change_assistant_context": true,
+    "memory_and_settings_only_in_top_right_menu": true
+  },
+  "static_verification": {
+    "javascript_syntax": "profiles.js and inline script passed node --check",
+    "html_ids": "103 unique IDs",
+    "stale_tab_preserves_new_profile": "passed isolated JavaScript execution",
+    "stale_tab_preserves_other_profile_rename": "passed isolated JavaScript execution",
+    "unavailable_storage_fallback": "passed isolated JavaScript execution"
+  },
+  "review": "Independent source review; both reported issues corrected and rechecked",
+  "browser_console": "No application errors observed; unrelated MetaMask extension provider conflicts",
+  "screenshot": "named-assistants.png",
+  "limitations": [
+    "Production integration not implemented",
+    "No real model or memory backend",
+    "Same-profile edits from multiple tabs use the last save",
+    "Mobile viewport not interaction-tested"
+  ]
+}

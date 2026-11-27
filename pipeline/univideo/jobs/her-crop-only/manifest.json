@@ -1,0 +1,271 @@
+{
+  "schema_version": 2,
+  "fps": 24,
+  "settings": {
+    "task": "i+v2v_edit",
+    "height": 480,
+    "width": 832,
+    "num_inference_steps": 50,
+    "guidance_scale": 7.0,
+    "image_guidance_scale": 2.0,
+    "timestep_shift": 7.0,
+    "seed": 42,
+    "dtype": "bfloat16",
+    "mllm_cond_video_num_frames": 2,
+    "geometry": "stock area budget; source aspect then bottom/right crop to multiples of 16"
+  },
+  "negative_prompt": "Bright tones, overexposed, oversharpening, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, walking backwards, computer-generated environment, weak dynamics, distorted and erratic motions, unstable framing and a disorganized composition.",
+  "pins": {
+    "schema_version": 1,
+    "upstream": {
+      "url": "https://github.com/KlingAIResearch/UniVideo.git",
+      "revision": "893c9da04b87fdf5099e8e0e9ef164bca6753327"
+    },
+    "models": {
+      "univideo": {
+        "repo_id": "KlingTeam/UniVideo",
+        "revision": "c84ceb49b87c05e3ba50333f32b4ec6ca2aec35e",
+        "local_dir": "UniVideo",
+        "allow_patterns": [
+          "univideo_qwen2p5vl7b_hidden_hunyuanvideo/model.ckpt"
+        ],
+        "checkpoint_sha256": "79b8181617fc0cf5f770e26f5d66c0ddac98079b6b11297402d80d3824c70f76"
+      },
+      "qwen": {
+        "repo_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+        "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "local_dir": "Qwen2.5-VL-7B-Instruct",
+        "allow_patterns": [
+          "*.json",
+          "*.txt",
+          "*.safetensors",
+          "*.jinja",
+          "*.model"
+        ]
+      },
+      "hunyuan": {
+        "repo_id": "hunyuanvideo-community/HunyuanVideo",
+        "revision": "e8c2aaa66fe3742a32c11a6766aecbf07c56e773",
+        "local_dir": "HunyuanVideo",
+        "allow_patterns": [
+          "transformer/*",
+          "vae/*",
+          "scheduler/*"
+        ]
+      }
+    },
+    "runtime": {
+      "python": "3.11.14",
+      "uv": "0.9.7",
+      "torch": "2.4.1+cu121",
+      "torchvision": "0.19.1+cu121",
+      "transitive_dependencies": "unlocked; direct dependencies only are pinned"
+    }
+  },
+  "shots": [
+    {
+      "name": "s01_him",
+      "who": "him",
+      "first_frame": 0,
+      "last_frame": 46,
+      "source_frames": 47,
+      "model_frames": 49,
+      "tail_padding": 2,
+      "frame_mapping": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        46,
+        46
+      ],
+      "video": "s01_him/input.mp4",
+      "reference": "s01_him/him_reference.jpg",
+      "prompt": "Replace the man in this source shot with the man in the reference image: full dark beard and mustache, short dark hair, small black ear gauges, white dress shirt, black button-up vest, black tie, black dress pants, black leather shoes. The reference image is a head-and-shoulders photo of this person for facial identity; the description gives the rest of the outfit. Replace only the one person in this shot. Copy the person's motion in this source shot exactly, including expressions, gestures, and gaze. Keep the clean white studio background, bright even lighting, and source camera framing. Preserve this person's face, build, and skin tone throughout. No additional people, extra limbs, face changes, or warped clothing.",
+      "video_sha256": "b93ddfa921a134afc63016e992588e94c64438a37055dd29cb8ec0cfe06f3e5f",
+      "reference_sha256": "178e27ea7813b102291f7b82772358a98e60392801d1720b529a81b7924f7a01",
+      "reference_crop": {
+        "path": "s01_him/him_head_shoulders.png",
+        "source_reference": "s01_him/him_reference.jpg",
+        "source_sha256": "178e27ea7813b102291f7b82772358a98e60392801d1720b529a81b7924f7a01",
+        "source_dimensions": [
+          968,
+          1548
+        ],
+        "box_xyxy": [
+          270,
+          50,
+          650,
+          430
+        ],
+        "output_dimensions": [
+          380,
+          380
+        ],
+        "operation": "crop decoded RGB pixels; no resize, restoration, or synthesis",
+        "sha256": "a3962c0f8cf7961e794a0da98f63cef0e3946c45487fd4848b243d51ac63ea4d"
+      },
+      "clip_probe": {
+        "width": 1280,
+        "height": 720,
+        "frames": 49,
+        "fps": 24
+      },
+      "native_geometry": {
+        "resized_width": 843,
+        "resized_height": 474,
+        "width": 832,
+        "height": 464
+      }
+    },
+    {
+      "name": "s02_her",
+      "who": "her",
+      "first_frame": 47,
+      "last_frame": 75,
+      "source_frames": 29,
+      "model_frames": 29,
+      "tail_padding": 0,
+      "frame_mapping": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "video": "s02_her/input.mp4",
+      "reference": "s02_her/her_reference.jpg",
+      "prompt": "Replace the woman in this source shot with the woman in the reference image: long wavy blonde balayage hair, dark red lipstick, black newsboy cap, white button-up blouse with rolled sleeves, black suspenders, black flared pants, white loafers, pearl bracelet and ring, holding a small black handbag. The reference image is a head-and-shoulders photo of this person for facial identity; the description gives the rest of the outfit. Replace only the one person in this shot. Copy the person's motion in this source shot exactly, including expressions, gestures, and gaze. Keep the clean white studio background, bright even lighting, and source camera framing. Preserve this person's face, build, and skin tone throughout. No additional people, extra limbs, face changes, or warped clothing.",
+      "video_sha256": "4258068dba0af4ad2a88d1e14d5f7dfd377cbeedf35a2c0ec1ec822912d9988f",
+      "reference_sha256": "c20d2b1a63edce7be8a89087858e00f9781161f3b131bf2cd6d2176d0df7d901",
+      "reference_crop": {
+        "path": "s02_her/her_head_shoulders.png",
+        "source_reference": "s02_her/her_reference.jpg",
+        "source_sha256": "c20d2b1a63edce7be8a89087858e00f9781161f3b131bf2cd6d2176d0df7d901",
+        "source_dimensions": [
+          1002,
+          1599
+        ],
+        "box_xyxy": [
+          365,
+          55,
+          745,
+          435
+        ],
+        "output_dimensions": [
+          380,
+          380
+        ],
+        "operation": "crop decoded RGB pixels; no resize, restoration, or synthesis",
+        "sha256": "f3462cca6f7fd3e4d051acf38495732435caaa00de7de51162cb3513e0175381"
+      },
+      "clip_probe": {
+        "width": 1280,
+        "height": 720,
+        "frames": 29,
+        "fps": 24
+      },
+      "native_geometry": {
+        "resized_width": 843,
+        "resized_height": 474,
+        "width": 832,
+        "height": 464
+      }
+    }
+  ],
+  "render_order": [
+    "s02_her"
+  ],
+  "reference_mode": "crop",
+  "inputs": {
+    "source": {
+      "name": "source_720p24.mp4",
+      "sha256": "3c41554f7c048fe48899c072a9667a95d42a92bd69a2902f47f56f608de01171",
+      "probe": {
+        "width": 1280,
+        "height": 720,
+        "frames": 367,
+        "fps": 24
+      }
+    },
+    "shots_csv": {
+      "path": "inputs/shots_full.csv",
+      "sha256": "8f6a0f9520a7f62b4b2f4288b523fc22ea73836603ed7ac7adf493cf930fe404"
+    },
+    "recovered_prompt": {
+      "path": "inputs/recovered_prompt.txt",
+      "sha256": "350be23f19f45bd5870d473146460a0c22e413200f73178622ddc0d6f9de1d34"
+    },
+    "reference_crops": {
+      "path": "inputs/reference_crops.json",
+      "sha256": "da08cccdd9bd43719bbd3287dc3a32b98245ea8adb4ae05045ddb8b026ab5012"
+    }
+  }
+}

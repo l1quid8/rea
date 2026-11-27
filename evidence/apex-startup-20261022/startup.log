@@ -1,0 +1,5 @@
+2026-10-22 17:28:02 [apex-deck] protected ledgers unavailable (Could not read assistant tasks: Protected ledgers require the pinned daemon); starting with empty ledgers. Install or re-pin the provenance broker for this build.
+2026-10-22 17:28:02 [apex-deck] personal assistant worker unavailable (Protected ledgers require the pinned daemon); starting without it. Install or re-pin the provenance broker for this build.
+2026-10-22 17:28:02 apex-daemon: listening on ws://127.0.0.1:54335 and /tmp/apx-smoke-4d9stj66/daemon.sock
+2026-10-22 17:28:02 apex-daemon: stopping
+2026-10-22 17:28:02 apex-daemon: refused a socket connection whose user is unknown: Socket is not connected (os error 57)

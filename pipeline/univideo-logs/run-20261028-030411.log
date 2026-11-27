@@ -1,0 +1,97 @@
+Fetching instances...
+Fetching templates and snapshots...
+
+Estimated cost: $1.10/hr
+Creating instance...
+Owned instance 0; cleanup will delete only this ID.
+Fetching instances...
+Usage:
+  tnr connect [instance_id] [flags]
+
+Flags:
+  -h, --help             help for connect
+  -t, --tunnel strings   Port forwarding (can specify multiple times: -t 8080 -t 3000)
+
+Global Flags:
+      --json   Output in JSON format (non-interactive)
+  -y, --yes    Skip confirmation prompts
+
+{
+  "error": "usage error: instance '0' is not running (status: STARTING)"
+}
+
+Fetching instances...
+Usage:
+  tnr connect [instance_id] [flags]
+
+Flags:
+  -h, --help             help for connect
+  -t, --tunnel strings   Port forwarding (can specify multiple times: -t 8080 -t 3000)
+
+Global Flags:
+      --json   Output in JSON format (non-interactive)
+  -y, --yes    Skip confirmation prompts
+
+{
+  "error": "usage error: instance '0' is not running (status: STARTING)"
+}
+
+Fetching instances...
+Usage:
+  tnr connect [instance_id] [flags]
+
+Flags:
+  -h, --help             help for connect
+  -t, --tunnel strings   Port forwarding (can specify multiple times: -t 8080 -t 3000)
+
+Global Flags:
+      --json   Output in JSON format (non-interactive)
+  -y, --yes    Skip confirmation prompts
+
+{
+  "error": "usage error: instance '0' is not running (status: STARTING)"
+}
+
+Fetching instances...
+Checking SSH keys...
+Update available: v2.1.0 → v2.2.0. Automatic update skipped (last attempt Wed, 28 Oct 2026 09:59:12 UTC). Run 'tnr update' to retry now.
+Uploading /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/rea-univideo-upload-06hk69jr/runner.tar.gz to xu6fnb8q:/home/ubuntu/
+sending incremental file list
+runner.tar.gz
+         14,173 100%    0.00kB/s    0:00:00           14,173 100%    0.00kB/s    0:00:00 (xfr#1, to-chk=0/1)
+Uploading /var/folders/1s/z_vgd5616hgbkbppz4_4k_f40000gn/T/apex-deck-threads/pane-mvr8zvvo-0/rea-univideo-upload-06hk69jr/job.tar.gz to xu6fnb8q:/home/ubuntu/
+sending incremental file list
+job.tar.gz
+         32,768   0%    0.00kB/s    0:00:00        4,270,314 100%    4.14MB/s    0:00:00 (xfr#1, to-chk=0/1)
+Transfer complete
+Warning: Permanently added '[198.145.126.210]:32427' (ED25519) to the list of known hosts.
+Missing ffmpeg
+Update available: v2.1.0 → v2.2.0. Automatic update skipped (last attempt Wed, 28 Oct 2026 09:59:12 UTC). Run 'tnr update' to retry now.
+Downloading xu6fnb8q:/home/ubuntu/rea-univideo-session.log to /Users/tylercaldwell/Downloads/REA/pipeline/univideo/../univideo-results/20261028-030411/.session.log.partial
+receiving incremental file list
+rea-univideo-session.log
+              0   0%    0.00kB/s    0:00:00               15 100%   14.65kB/s    0:00:00 (xfr#1, to-chk=0/1)
+Transfer complete
+Fetching instances...
+Deleting instance...
+{
+  "message": "Instance deleted successfully",
+  "success": true
+}
+Fetching instances...
+Owned instance 0 is absent from Thunder status.
+Traceback (most recent call last):
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/univideo/thunder_session.py", line 406, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/univideo/thunder_session.py", line 398, in main
+    session(HERE, args.job, args.results_dir, budget_usd=args.budget_usd, hourly_usd=args.hourly_usd)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/univideo/thunder_session.py", line 332, in session
+    bounded(ssh + ['bash -lc ' + shlex.quote(render)], deadline)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/univideo/thunder_session.py", line 101, in bounded
+    return command(args, capture=capture, timeout=min(remaining, cap) if cap else remaining)
+  File "/Users/tylercaldwell/Downloads/REA/pipeline/univideo/thunder_session.py", line 57, in command
+    raise subprocess.CalledProcessError(process.returncode, args, output=output)
+subprocess.CalledProcessError: Command '['ssh', '-o', 'BatchMode=yes', '-o', 'IdentityAgent=none', '-o', 'IdentitiesOnly=yes', '-o', 'StrictHostKeyChecking=accept-new', '-o', 'ConnectTimeout=10', '-o', 'ServerAliveInterval=10', '-o', 'ServerAliveCountMax=2', '-i', '/Users/tylercaldwell/.thunder/keys/xu6fnb8q', '-p', '32427', 'ubuntu@198.145.126.210', "bash -lc 'REA_RENDER=1; set -o pipefail; timeout --signal=TERM --kill-after=1s 7172.452s bash /home/ubuntu/rea-univideo-runner/bootstrap.sh /home/ubuntu/rea-univideo-job 2>&1 | tee /home/ubuntu/rea-univideo-session.log'"]' returned non-zero exit status 1.

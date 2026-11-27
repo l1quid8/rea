@@ -1,0 +1,590 @@
+{
+  "extensions": {
+    "js": 15251,
+    "json": 1006,
+    "md": 76,
+    "ts": 141,
+    "node": 15,
+    "bin/hid-showdevices": 2,
+    "bin/semver": 2,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/esptool-js/LICENSE": 1,
+    "npmignore": 2,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/esptool-js/node_modules/pako/LICENSE": 1,
+    "mjs": 20,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/esptool-js/node_modules/pako/lib/zlib/README": 1,
+    "txt": 23,
+    "html": 7,
+    "gyp": 10,
+    "yml": 8,
+    "gitattributes": 1,
+    "yaml": 1,
+    "am": 7,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/hidapi/VERSION": 1,
+    "mk": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/hidapi/bootstrap": 1,
+    "ac": 1,
+    "podspec": 1,
+    "png": 704,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/hidapi/doxygen/Doxyfile": 1,
+    "h": 52,
+    "c": 12,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/hidapi/libusb/Makefile-manual": 1,
+    "freebsd": 2,
+    "haiku": 1,
+    "linux": 2,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/hidapi/linux/Makefile-manual": 1,
+    "gitignore": 1,
+    "m4": 2,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/hidapi/mac/Makefile-manual": 1,
+    "build": 1,
+    "in": 5,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/hidapi/testgui/Makefile-manual": 1,
+    "mac": 1,
+    "mingw": 2,
+    "plist": 1,
+    "in/Contents/PkgInfo": 1,
+    "strings": 1,
+    "icns": 1,
+    "sh": 1,
+    "m": 1,
+    "cpp": 7,
+    "sln": 2,
+    "vcproj": 3,
+    "rules": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/hidapi/windows/Makefile-manual": 1,
+    "rc": 1,
+    "vcxproj": 2,
+    "pp_data": 25,
+    "rpt_desc": 50,
+    "bin/pkg-prebuilds-copy": 2,
+    "bin/pkg-prebuilds-verify": 2,
+    "gypi": 9,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/node_modules/pkg-prebuilds/LICENSE": 1,
+    "cc": 6,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/semver/LICENSE": 1,
+    "bnf": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/LICENSE": 1,
+    "releaserc": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/binding-mock/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/binding-mock/node_modules/@serialport/bindings-interface/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/binding-mock/node_modules/debug/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/LICENSE": 1,
+    "bin/node-gyp-build": 4,
+    "bin/node-gyp-build-optional": 4,
+    "bin/node-gyp-build-test": 4,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/node_modules/@serialport/bindings-interface/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/node_modules/@serialport/parser-readline/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/node_modules/@serialport/parser-readline/node_modules/@serialport/parser-delimiter/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/node_modules/debug/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/node_modules/node-gyp-build/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-byte-length/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-cctalk/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-delimiter/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-inter-byte-timeout/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-packet-length/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-readline/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-readline/node_modules/@serialport/parser-delimiter/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-ready/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-regex/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-slip-encoder/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/parser-spacepacket/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/stream/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/stream/node_modules/@serialport/bindings-interface/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/stream/node_modules/debug/LICENSE": 1,
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/debug/LICENSE": 1,
+    "wasm": 34,
+    "/node_modules/better-sqlite3/LICENSE": 1,
+    "bin/prebuild-install": 1,
+    "/node_modules/file-uri-to-path/LICENSE": 1,
+    "/node_modules/node-pty/LICENSE": 1,
+    "/node_modules/node-pty/build/Release/spawn-helper": 1,
+    "stamp": 1,
+    "/node_modules/objc-js/LICENSE": 1,
+    "/node_modules/objc-js/node_modules/node-gyp-build/LICENSE": 1,
+    "mm": 6,
+    "svg": 2393,
+    "css": 333,
+    "woff2": 25,
+    "woff": 22,
+    "ttf": 20,
+    "webp": 937,
+    "mp4": 3,
+    "xlsx": 3,
+    "ogg": 6,
+    "pptx": 3,
+    "wav": 10,
+    "jpg": 3,
+    "avif": 1,
+    "docx": 3,
+    "mts": 5,
+    "data": 2,
+    "LICENSE": 1
+  },
+  "literals": {
+    "persistent_note": [],
+    "persistent-note": [],
+    "persistent notes": [],
+    "persistent_notes": [],
+    "orbit_memory": [],
+    "aeon_memory": [],
+    "agentMemory": [],
+    "memory_store": [],
+    "memory_search": [],
+    "/notes/": [
+      "/webview/assets/document-session-8f1ed3bd0eae.js"
+    ],
+    "/memory/": []
+  },
+  "endpoints": [
+    {
+      "path": "/.vite/build/src-CSKkIr_z.js",
+      "literal": "`/in-memory/config.toml`",
+      "charOffset": 35260,
+      "context": "e:{id:e.id,result:{status:`ok`,version:`in-memory-${this.inMemoryConfigVersion}`,filePath:`/in-memory/config.toml`,overriddenMetadata:null}}}}return e.method===`configRequirements/read`&&!this.options.forwardConfigRequirements?{type:`response`,response:{id:e.id,result:{requirements:null}}}:e.m"
+    },
+    {
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "literal": "`/memories/about_you/summary/cache/delete`",
+      "charOffset": 26170,
+      "context": ",!1),l?.memoryInSearchEnabled===!0&&await bt(c,r,`memory_in_search`,!1),await dt.safePost(`/memories/about_you/summary/cache/delete`,{additionalHeaders:{\"ChatGPT-Account-ID\":r},requestBody:{disableMemory:!0}})},n[0]=r,n[1]=c,n[2]=l?.memoryInSearchEnabled,n[3]=u):u=n[3];let d=u,f;return n[4]!==r||n[5]!==a||n[6]!"
+    },
+    {
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "literal": "`/memories/about_you/summary/checksum`",
+      "charOffset": 27390,
+      "context": "nUpdatedSection:at};if(l&&a==null&&(await m.fetchQuery({queryKey:w,queryFn:()=>dt.safeGet(`/memories/about_you/summary/checksum`,{additionalHeaders:{\"ChatGPT-Account-ID\":r},parameters:{query:{source:u}}}),staleTime:0})).isStale){let e=await Yn({accountId:r,...n});return await Promise.all([m.invalidateQuerie"
+    },
+    {
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "literal": "`/memories/about_you/summary/checksum`",
+      "charOffset": 27997,
+      "context": "leTime:Ue.ONE_MINUTE}),ie=M||(l||a!=null)&&N&&!T,ae;n[7]!==r||n[8]!==u?(ae=()=>dt.safeGet(`/memories/about_you/summary/checksum`,{additionalHeaders:{\"ChatGPT-Account-ID\":r},parameters:{query:{source:u}}}),n[7]=r,n[8]=u,n[9]=ae):ae=n[9];let P;n[10]!==w||n[11]!==ae?(P={queryKey:w,queryFn:ae,staleTime:Ue.ONE_M"
+    },
+    {
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "literal": "`/memories/about_you/selection_correction_actions`",
+      "charOffset": 28465,
+      "context": ".locale,n[15]=se):se=n[15];let ce;n[16]===r?ce=n[17]:(ce=async()=>{let e=await dt.safeGet(`/memories/about_you/selection_correction_actions`,{additionalHeaders:{\"ChatGPT-Account-ID\":r}});return qt.parse(e).actions},n[16]=r,n[17]=ce);let ue;n[18]!==ce||n[19]!==se?(ue={queryKey:se,queryFn:ce,staleTime:Ue.ONE_MINUTE,retry"
+    },
+    {
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "literal": "`/memories/about_you/correction`",
+      "charOffset": 54977,
+      "context": "veEventListener(`abort`,s),r(Error(e)))};if(t.signal?.aborted){s();return}o=dt.streamPost(`/memories/about_you/correction`,{additionalHeaders:{\"ChatGPT-Account-ID\":t.accountId},body:JSON.stringify(e),onComplete:()=>{c(`About You correction stream ended without a result`)},onError:e=>{c(e.error)},onEve"
+    },
+    {
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "literal": "`/memories/about_you/summary/regenerate`",
+      "charOffset": 56332,
+      "context": "tion response`)}}}}),a||t.signal?.addEventListener(`abort`,s,{once:!0})})}function Yn(e,t=`/memories/about_you/summary/regenerate`){return new Promise((n,r)=>{let i=!1,a=null,o=()=>{i||(i=!0,a!=null&&dt.cancelStream(a),r(new DOMException(`Memory summary cancelled`,`AbortError`)))},s=t=>{i||(i=!0,e.signal?.rem"
+    },
+    {
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "literal": "`/memories/about_you/summary/stream`",
+      "charOffset": 58276,
+      "context": "nse??t}}async function Zn(e,t){if(t!=null&&e!=null)try{return await Yn({...t,accountId:e},`/memories/about_you/summary/stream`)}catch(e){if(t.signal?.aborted)throw e}let n=await dt.safePost(`/memories/about_you/summary`,{signal:t?.signal,additionalHeaders:e==null?void 0:{\"ChatGPT-Account-ID\":e},parameters"
+    },
+    {
+      "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+      "literal": "`/memories/about_you/summary`",
+      "charOffset": 58376,
+      "context": "/about_you/summary/stream`)}catch(e){if(t.signal?.aborted)throw e}let n=await dt.safePost(`/memories/about_you/summary`,{signal:t?.signal,additionalHeaders:e==null?void 0:{\"ChatGPT-Account-ID\":e},parameters:{query:{source:t?.source??`personalization-setting`}},requestBody:t?.contextualHint==null?vo"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/threads`",
+      "charOffset": 3134670,
+      "context": "p(({thread_id:e})=>e)}async function ojn(e,t,n){let r=[],i=null;do{let a=await _g.safeGet(`/tbo/{tbo_id}/threads`,{parameters:{path:{tbo_id:e},query:{cursor:i,limit:100,include_hidden:n}},signal:t});r.push(...a.items),i=a.cursor??null}while(i!=null);return r}async function gw(e,t,n){try{retur"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/by-thread/{thread_id}`",
+      "charOffset": 3134892,
+      "context": "cursor??null}while(i!=null);return r}async function gw(e,t,n){try{return await _g.safeGet(`/tbo/by-thread/{thread_id}`,{parameters:{path:{thread_id:e}},additionalHeaders:n==null?void 0:{[Oa]:n},signal:t})}catch(e){if(e instanceof nc&&e.status===404)return null;throw e}}async function sjn(e,t){awai"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}`",
+      "charOffset": 3135116,
+      "context": "nceof nc&&e.status===404)return null;throw e}}async function sjn(e,t){await _g.safeDelete(`/tbo/{tbo_id}`,{parameters:{path:{tbo_id:e}},additionalHeaders:t==null?void 0:{\"ChatGPT-Account-Id\":t},expectedErrorStatuses:[503]})}function cjn(e,t){return performance.now(),_g.safeGet(`/tbo/p"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/primary`",
+      "charOffset": 3135304,
+      "context": "d\":t},expectedErrorStatuses:[503]})}function cjn(e,t){return performance.now(),_g.safeGet(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},signal:t}).finally(()=>{})}function ljn(e,t){return _g.safePut(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},requestBody:{"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/primary`",
+      "charOffset": 3135426,
+      "context": "s:{\"ChatGPT-Account-Id\":e},signal:t}).finally(()=>{})}function ljn(e,t){return _g.safePut(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},requestBody:{tbo_id:t}})}function ujn(e,t){return _g.safeDelete(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},parameters:{"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/primary`",
+      "charOffset": 3135549,
+      "context": ":{\"ChatGPT-Account-Id\":e},requestBody:{tbo_id:t}})}function ujn(e,t){return _g.safeDelete(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},parameters:{query:{generation:t}}})}function _w(){return(_w=t((()=>{w_(),fl(),XC(),pa(),Zi()})))()}function djn(e){let t=_jn(e.get);ret"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}`",
+      "charOffset": 3176532,
+      "context": "_pointer,avatar_manifest:{pet_id:y.id,snapshot:b}},signal:g,retry:!1})}return e.safePatch(`/tbo/{tbo_id}`,{additionalHeaders:{\"ChatGPT-Account-Id\":o},expectedErrorStatuses:[409],parameters:{path:{tbo_id:t.id}},requestBody:{avatar:n.avatar,only_if_default_avatar:r?.onlyIfDefault??!1},s"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}`",
+      "charOffset": 3183982,
+      "context": "gnal:t})=>{if(r==null||i==null||e==null)return null;let a=djn(n),o;try{o=await _g.safeGet(`/tbo/{tbo_id}`,{parameters:{path:{tbo_id:e}},additionalHeaders:{[Oa]:r},signal:t})}catch(a){if(hw(a)&&!t.aborted&&n.get(eg)===r&&n.get(tg)===i){mjn(n,new Set([e]),`denied`),n.queryClient.setQuer"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/runtime/pause`",
+      "charOffset": 3189731,
+      "context": "uptActiveTurn:r,threadMode:i}){if(i===`durable`){let n=await yNn(e,t),r=await _g.safePost(`/tbo/{tbo_id}/runtime/pause`,{parameters:{path:{tbo_id:n.id}}}),i=Ol(r.thread_id);i!==t&&e.query.setData(Iw,t,{...n,active_root_thread_id:i});let a=r.status===`applied`||await xNn(e,i);if(a!=null&&(e.set(MOn,"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/runtime/resume`",
+      "charOffset": 3190642,
+      "context": "{let n=!1;return await vOn(t,async()=>{let r=await yNn(e,t);qv(e);let i=await _g.safePost(`/tbo/{tbo_id}/runtime/resume`,{parameters:{path:{tbo_id:r.id}}}),a=Ol(i.thread_id);if(a!==t)return e.query.setData(Iw,t,{...r,active_root_thread_id:a}),await vOn(a,async()=>{let t=await xNn(e,a);return t===!0&"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo`",
+      "charOffset": 3441082,
+      "context": "atedAt:0,queryFn:i?async({signal:e})=>{let i=djn(t),a=[],o=null;do{let t=await _g.safeGet(`/tbo`,{parameters:{query:{cursor:o,limit:25,include_room_preview:!1}},additionalHeaders:{[Oa]:n},signal:e});a.push(...t.items),o=t.cursor??null}while(o!=null);if(e.throwIfAborted(),t.ge"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/onboarding/initialize`",
+      "charOffset": 3749610,
+      "context": "c function Aar(e,t,n){let{threadId:r,...i}=e,a=t==null?null:$Te({attributes:{\"http.route\":`/tbo/{tbo_id}/onboarding/initialize`},name:`turn.aeon_initialization_request`,trace:t}),o=!1;try{let s=await gw(r);if(s==null)throw new nc(`Your dot’s profile is unavailable`,404);if(s.messaging_room_id??(n!=null&&aw"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/messaging-room`",
+      "charOffset": 3749855,
+      "context": "file is unavailable`,404);if(s.messaging_room_id??(n!=null&&await n(),s=await _g.safePost(`/tbo/{tbo_id}/messaging-room`,{parameters:{path:{tbo_id:s.id}}})),s.messaging_room_id==null)throw new nc(`Your dot’s messaging room is unavailable`,409);let c={...e.turnOptions};delete c.personality,c.serviceT"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/onboarding/initialize`",
+      "charOffset": 3750145,
+      "context": "c.serviceTier=et(c.serviceTier),n!=null&&await n(),o=!0;let l=jar.parse(await _g.safePost(`/tbo/{tbo_id}/onboarding/initialize`,{parameters:{path:{tbo_id:s.id}},retry:!1,requestBody:{...i,turnOptions:c},...t==null?{}:{additionalHeaders:{traceparent:t.traceparent,...t.tracestate==null?{}:{tracestate:t.trace"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/memories`",
+      "charOffset": 6959017,
+      "context": "C(),Dao=Sc(J,e=>({queryKey:[`chatgpt-saved-memories`,e,`capacity`],queryFn:()=>_g.safeGet(`/memories`,{additionalHeaders:{\"ChatGPT-Account-ID\":e},parameters:{query:{include_memory_entries:!1}}}),staleTime:fu.THIRTY_SECONDS})),Oao=Sa(J,e=>null),kao=Yl(J,(e,{get:t})=>{if(e==null)ret"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}`",
+      "charOffset": 7279590,
+      "context": "_unavailable`);let l=c.display_name,u=async e=>{let t=xyo(e);try{let e=await _g.safePatch(`/tbo/{tbo_id}`,{parameters:{path:{tbo_id:c.id}},requestBody:{display_name:t}});s({...e,messaging_room_id:e.messaging_room_id??c.messaging_room_id,messaging_room_preview:e.messaging_room_preview?"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}`",
+      "charOffset": 7279869,
+      "context": "eview??c.messaging_room_preview})}catch(e){if(Syo(e))throw e;let n;try{n=await _g.safeGet(`/tbo/{tbo_id}`,{parameters:{path:{tbo_id:c.id}}})}catch{throw e}if(s(n),n.display_name!==t)throw e}};l!==r&&await TD(e,{label:i,transitionQueueKey:`thread-title:${n}:${t}`},{perform:()=>u(r),red"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/aip/ledger/financial_memories`",
+      "charOffset": 7905619,
+      "context": "edger/chats`,{parameters:{query:{offset:e}}})}listFinancialMemories(){return this.safeGet(`/aip/ledger/financial_memories`)}deleteFinancialMemory(e,t){return this.safeDelete(`/aip/ledger/financial_memories/{ledger_financial_memory_id}`,{parameters:{path:{ledger_financial_memory_id:e},query:t==null?{}:"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/aip/ledger/financial_memories/{ledger_financial_memory_id}`",
+      "charOffset": 7905703,
+      "context": "feGet(`/aip/ledger/financial_memories`)}deleteFinancialMemory(e,t){return this.safeDelete(`/aip/ledger/financial_memories/{ledger_financial_memory_id}`,{parameters:{path:{ledger_financial_memory_id:e},query:t==null?{}:{expected_revision:t}}})}startOAuthFlow(e,t){return this.safePost(`/aip/ledger/oauth/start`,{requestBody:e,signal"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/voice/calls`",
+      "charOffset": 10381003,
+      "context": "{this.assertOpen(),qv(this.scope),this.allocationRequested=!0;let r=await _g.postResponse(`/tbo/{tbo_id}/voice/calls`,{parameters:{path:{tbo_id:this.tboId}},requestBody:{sdp:e,instant_connect:t||void 0,debug_prompt_overrides:this.debugPromptOverrides},expectedIdentity:this.identity,additionalHead"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/voice/calls/{call_id}/stop`",
+      "charOffset": 10381823,
+      "context": ":i,allocatedAtMs:Date.now()}}async stopAllocation(){this.callId!=null&&(await _g.safePost(`/tbo/{tbo_id}/voice/calls/{call_id}/stop`,{parameters:{path:{tbo_id:this.tboId,call_id:this.callId}},expectedIdentity:this.identity,additionalHeaders:{[Oa]:this.identity.accountId},keepalive:!0,retry:!1}),this.callId=void"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/voice/calls/{call_id}/attach`",
+      "charOffset": 10389011,
+      "context": "ER_ERROR,qv(this.scope),this.attaching=this.startupTrace.run(`attach_call`,e=>_g.safePost(`/tbo/{tbo_id}/voice/calls/{call_id}/attach`,{parameters:{path:{tbo_id:this.tboId,call_id:r}},expectedIdentity:this.identity,additionalHeaders:{...e,[Oa]:this.identity.accountId},retry:!1})),await Promise.all([this.attaching"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/tasks`",
+      "charOffset": 10766721,
+      "context": "==null||i==null?ss:async({signal:t,pageParam:a,queryKey:o})=>{try{return await _g.safeGet(`/tbo/{tbo_id}/tasks`,{parameters:{path:{tbo_id:e},query:{cursor:a||void 0,limit:25}},signal:t,additionalHeaders:{[Oa]:r},expectedIdentity:{accountId:r,userId:i},expectedErrorStatuses:[403,404]})}catch"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/tasks/{task_id}`",
+      "charOffset": 10767350,
+      "context": "it-task-history`,r,i,e,`task`,t],queryFn:!a||r==null||i==null?ss:({signal:n})=>_g.safeGet(`/tbo/{tbo_id}/tasks/{task_id}`,{parameters:{path:{tbo_id:e,task_id:t}},signal:n,additionalHeaders:{[Oa]:r},expectedIdentity:{accountId:r,userId:i},expectedErrorStatuses:[403,404]}),staleTime:fu.ONE_MINUTE,retry"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/root-thread`",
+      "charOffset": 12542142,
+      "context": ".query.getOrFetch(Iw,n);if(!c())return;if(t!=null){let{root_thread_id:e}=await _g.safeGet(`/tbo/{tbo_id}/root-thread`,{parameters:{path:{tbo_id:t.id}},signal:i});if(e!==n)return}c()&&a()}catch(e){i.aborted||iu.warning(`Failed to verify Orbit notification eligibility`,{safe:{},sensitive:{error:e}}"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/root-thread`",
+      "charOffset": 12927322,
+      "context": "on_kind!==`orbit`||s.status!==`active`)return null;let{root_thread_id:c}=await _g.safeGet(`/tbo/{tbo_id}/root-thread`,{parameters:{path:{tbo_id:s.id}},signal:t});if(c==null)return null;let l=Ol(c);if(!a()||e.connectionThreadId!==e.threadId&&e.connectionThreadId!==l)return null;let u=await n.query"
+    },
+    {
+      "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+      "literal": "`/tbo/{tbo_id}/messaging-room`",
+      "charOffset": 14197641,
+      "context": "ch();if(c==null)throw L4(e);let l=c.messaging_room_id;if(l==null){let e=await _g.safePost(`/tbo/{tbo_id}/messaging-room`,{additionalHeaders:{[Oa]:d},parameters:{path:{tbo_id:c.id}}});l=e.messaging_room_id,await s.cancel(),s.setData(e)}if(l==null)throw L4(e);let u=r.commentAttachments?.filter(Gx)??[]"
+    },
+    {
+      "path": "/webview/assets/app-primary-9bb8fd8d770a.js",
+      "literal": "`/trusted-contact/personal-note`",
+      "charOffset": 157223,
+      "context": "roll`:return{type:`enroll`};case`/trusted-contact/no-thanks`:return{type:`no-thanks`};case`/trusted-contact/personal-note`:{let e=t.searchParams.get(`email`)?.trim(),n=t.searchParams.get(`phone_number`)?.trim(),r;return e?r=`mailto:${encodeURIComponent(e)}`:n&&(r=`sms:${n.replace(/\\s+/g,``)}`),{type:`"
+    },
+    {
+      "path": "/webview/assets/app-primary-9bb8fd8d770a.js",
+      "literal": "`/wham/memories/import`",
+      "charOffset": 1105069,
+      "context": "t[24]!==s?(H=async()=>{a&&!O&&(k(!0),await(async()=>{try{let{memories:e}=await gT.safeGet(`/wham/memories/import`);if(e.length===0){s.get(Qu).info(c.formatMessage({id:`composer.memoriesSlashCommand.importEmptyToast`,defaultMessage:`No ChatGPT memories to import`,description:`Toast shown when "
+    },
+    {
+      "path": "/webview/assets/chatgpt-personalization-route-36526df91ee9.js",
+      "literal": "`/settings/personalization?modal=memories`",
+      "charOffset": 95,
+      "context": "t{n as e}from\"./rolldown-runtime-2d059c5e81f4.js\";var t,n;function r(){return(r=e((()=>{t=`/settings/personalization?modal=memories`,n=`/settings/personalization#chatgpt-reference-photos`})))()}export{t as n,r,n as t};\n//# sourceMappingURL=chatgpt-personalization-route-36526df91ee9.js.map"
+    },
+    {
+      "path": "/webview/assets/chatgpt-saved-memory-state-fa3731d858dd.js",
+      "literal": "`/memories/{memory_id}`",
+      "charOffset": 473,
+      "context": "memory-source-feedback-657832afbf0b.js\";async function E(e,t){try{if(!(await b.safeDelete(`/memories/{memory_id}`,{additionalHeaders:{\"ChatGPT-Account-ID\":t},parameters:{path:{memory_id:e.trim()}}})).success)throw Error(`Memory deletion failed`);return`deleted`}catch(e){if(!D(e))throw e;retur"
+    },
+    {
+      "path": "/webview/assets/chatgpt-saved-memory-state-fa3731d858dd.js",
+      "literal": "`/memories`",
+      "charOffset": 2824,
+      "context": "(),n(),S(),r(),g(),w(),C(),x(),k=d(i,e=>({enabled:e!=null,queryFn:e==null?c:()=>b.safeGet(`/memories`,{additionalHeaders:{\"ChatGPT-Account-ID\":e},parameters:{query:{include_memory_entries:!0}}}),queryKey:[`chatgpt-saved-memories`,e],staleTime:m.THIRTY_SECONDS,refetchOnMount:!0})),"
+    },
+    {
+      "path": "/webview/assets/composer-controls-f7152b8b89d2.js",
+      "literal": "`/tbo/{tbo_id}/runtime/resume`",
+      "charOffset": 219438,
+      "context": "s no longer current`);try{a=`resume_request`,await Gi(n,async()=>{let s=await di.safePost(`/tbo/{tbo_id}/runtime/resume`,{parameters:{path:{tbo_id:t.profile.id}},requestBody:{clear_safety_flag:!0},additionalHeaders:{[q]:r},expectedIdentity:{accountId:r,userId:i}});if(a=`resume_response`,o=s.status,f"
+    },
+    {
+      "path": "/webview/assets/control-34e18cfa7987.js",
+      "literal": "`/tbo/{tbo_id}/meeting-sessions`",
+      "charOffset": 1371,
+      "context": ");let E;n[3]!==i||n[4]!==r?(E={mutationFn:e=>{let{meetingUrl:t,key:n}=e;return B.safePost(`/tbo/{tbo_id}/meeting-sessions`,{parameters:{path:{tbo_id:r},header:{\"Idempotency-Key\":n}},requestBody:{meeting_url:t},additionalHeaders:{[u]:i,\"Idempotency-Key\":n}})},retry:!1},n[3]=i,n[4]=r,n[5]=E):E=n[5];let{"
+    },
+    {
+      "path": "/webview/assets/desktop-connection-a541116ece0a.js",
+      "literal": "`/tbo/{tbo_id}/computers/{environment_id}/connect`",
+      "charOffset": 3183,
+      "context": "});try{await D(t,async()=>{let c=g(t);return await a.measure(`request`,()=>r?C.safePost(i?`/tbo/{tbo_id}/computers/{environment_id}/connect`:`/tbo/{tbo_id}/computers/{environment_id}/connect-and-replace`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1}):C.safePost(`/tbo/{tbo_id}/"
+    },
+    {
+      "path": "/webview/assets/desktop-connection-a541116ece0a.js",
+      "literal": "`/tbo/{tbo_id}/computers/{environment_id}/connect-and-replace`",
+      "charOffset": 3234,
+      "context": "a.measure(`request`,()=>r?C.safePost(i?`/tbo/{tbo_id}/computers/{environment_id}/connect`:`/tbo/{tbo_id}/computers/{environment_id}/connect-and-replace`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1}):C.safePost(`/tbo/{tbo_id}/computers/{environment_id}/disconnect`,{parameters:{path:{tbo_i"
+    },
+    {
+      "path": "/webview/assets/desktop-connection-a541116ece0a.js",
+      "literal": "`/tbo/{tbo_id}/computers/{environment_id}/disconnect`",
+      "charOffset": 3398,
+      "context": ":{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1}):C.safePost(`/tbo/{tbo_id}/computers/{environment_id}/disconnect`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1})),await e.queryClient.cancelQueries({queryKey:o}),e.queryClient.setQueriesData({queryKey:o"
+    },
+    {
+      "path": "/webview/assets/desktop-connection-a541116ece0a.js",
+      "literal": "`/tbo/{tbo_id}/computers`",
+      "charOffset": 4452,
+      "context": "m,e);if(!_(r,e))return null;let i=await new I(n,`list`,e).measure(`request`,()=>C.safeGet(`/tbo/{tbo_id}/computers`,{parameters:{path:{tbo_id:r.id},query:{expected_thread_id:e}},signal:t}));return!t.aborted&&i.thread_id===e&&F(n,i,n.queryClient.getQueryData(o)),i.thread_id===e?i:null},staleTime"
+    },
+    {
+      "path": "/webview/assets/last-frame-60b22575f7e6.js",
+      "literal": "`/tbo/{tbo_id}/environment/status`",
+      "charOffset": 808,
+      "context": "ll)return{environmentId:null,status:`unknown`,capabilities:[]};try{return await p.safeGet(`/tbo/{tbo_id}/environment/status`,{additionalHeaders:{\"ChatGPT-Account-ID\":r},parameters:{path:{tbo_id:a.id},query:{thread_id:e}},signal:t})}catch(e){if(e instanceof c&&e.status===404)return{environmentId:null,sta"
+    },
+    {
+      "path": "/webview/assets/memory-b678f2c23aa6.js",
+      "literal": "`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_url`",
+      "charOffset": 3655,
+      "context": "Id:s.accountId,userId:s.userId},c={path:{agent_id:t,file_id:n.file_id}},u=await z.safeGet(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_url`,{parameters:c,expectedIdentity:r,signal:l});if(G(e,i,a,o)==null)return`abandoned`;if(u.needs_auth_token===!0){let t=await z.getResponse(`/hermes/agent/{agent_id}/persistent-folder"
+    },
+    {
+      "path": "/webview/assets/memory-b678f2c23aa6.js",
+      "literal": "`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_raw`",
+      "charOffset": 3865,
+      "context": "(G(e,i,a,o)==null)return`abandoned`;if(u.needs_auth_token===!0){let t=await z.getResponse(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_raw`,{parameters:c,expectedIdentity:r,signal:l});if(!t.ok)return await t.body?.cancel(),l.throwIfAborted(),`failed`;let s=await t.blob();return l.aborted||G(e,i,a,o)==null?`abandoned`:"
+    },
+    {
+      "path": "/webview/assets/memory-b678f2c23aa6.js",
+      "literal": "`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_url`",
+      "charOffset": 4589,
+      "context": "{accountId:t.accountId,userId:t.userId},u={path:{agent_id:n,file_id:r}},d=await z.safeGet(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_url`,{parameters:u,expectedIdentity:l,signal:c});K(e,t.accountId,t.userId,t.accountUserId),c.throwIfAborted();let f=Le(d.mime_type??a,d.file_name??i);if(f==null&&!Ie(d.mime_type??a,d.f"
+    },
+    {
+      "path": "/webview/assets/memory-b678f2c23aa6.js",
+      "literal": "`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_raw`",
+      "charOffset": 5079,
+      "context": ":`unsupported`,reason:`too-large`};let h;if(d.needs_auth_token===!0)h=await z.getResponse(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_raw`,{parameters:u,expectedIdentity:l,signal:c});else{let e=H(d.download_url);if(e==null)throw Error(`Workspace Agent memory file download URL is unsafe`);h=await o.getInstance().fetch"
+    },
+    {
+      "path": "/webview/assets/memory-b678f2c23aa6.js",
+      "literal": "`/hermes/agent/{agent_id}/persistent-folder/tree`",
+      "charOffset": 8744,
+      "context": "agent`,`memory`,i,a,e,o,t],queryFn:async({signal:n})=>{let s=K(r,i,a,o),c=await z.safeGet(`/hermes/agent/{agent_id}/persistent-folder/tree`,{parameters:{path:{agent_id:e},query:{channel_binding_type:t.type,channel_binding_link_id:t.type===`slack`?t.linkId:void 0,channel_binding_channel_id:t.type===`slack`?t.channelId:"
+    },
+    {
+      "path": "/webview/assets/page-17b1fdab7ba2.js",
+      "literal": "`/settings/personalization?about_you=summary#chatgpt-memory`",
+      "charOffset": 72491,
+      "context": "CENTER_ACTION_TYPE_INLINE_LINK_TAPPED,e.id),children:t}),memorySummary:t=>(0,Q.jsx)(W,{to:`/settings/personalization?about_you=summary#chatgpt-memory`,target:`_blank`,rel:`noopener noreferrer`,className:`text-default! underline underline-offset-2`,onClick:()=>E(K.CHATGPT_PRIVACY_CENTER_ACTION_TYPE_INLINE_LINK_TAPPED,e.id),childr"
+    },
+    {
+      "path": "/webview/assets/page-17b1fdab7ba2.js",
+      "literal": "`/settings/personalization#chatgpt-memory`",
+      "charOffset": 75807,
+      "context": "f(),u(),mt(),lt(),b(),O(),xt(),r(),wt(),bt(),o(),tn(),Jt(),an(),Q=h(),un={Personalization:`/settings/personalization#chatgpt-memory`,DataControls:`/settings/data-controls`,Security:`/settings/security`,Plugins:`/settings/connectors`}})))()}function fn(){let e=(0,mn.c)(3),t=it(`1753656205`),n=ke(st),r;return e[0"
+    },
+    {
+      "path": "/webview/assets/page-1d12339f2e49.js",
+      "literal": "`/tbo/deletion-recovery`",
+      "charOffset": 42612,
+      "context": "ssage:!0,status:`creating`,submittedAtMs:Date.now()};if(zn(e,t,c),r)try{await Yn.safePost(`/tbo/deletion-recovery`,{expectedIdentity:{accountId:a,userId:o},retry:`never`,signal:AbortSignal.timeout(3e4)})}catch(n){return i.finish(`failure`,`create_rejected`),zn(e,t,{...c,status:`failed`}),{stat"
+    },
+    {
+      "path": "/webview/assets/page-1d12339f2e49.js",
+      "literal": "`/tbo`",
+      "charOffset": 43307,
+      "context": "e agent and must remain untranslated.`},{dot:`dot`}));for(;;)try{m=!0,l=await Yn.safePost(`/tbo`,{requestBody:{display_name:``,create_thread:!0,should_initialize:!0},expectedIdentity:{accountId:a,userId:o},retry:`never`,signal:AbortSignal.timeout(54e4)});break}catch(t){if(!bo"
+    },
+    {
+      "path": "/webview/assets/page-1d12339f2e49.js",
+      "literal": "`/tbo/{tbo_id}/messaging-room`",
+      "charOffset": 44951,
+      "context": ":{error:n}}),{status:`unknown`})}if(l.messaging_room_id==null)try{let e=await Yn.safePost(`/tbo/{tbo_id}/messaging-room`,{parameters:{path:{tbo_id:l.id}},expectedIdentity:{accountId:a,userId:o},retry:`never`});if(e.messaging_room_id==null)throw Error(`Orbit messaging room is unavailable`);l={...l,.."
+    },
+    {
+      "path": "/webview/assets/page-2a42bcf1dea0.js",
+      "literal": "`/tbo/{tbo_id}/misalignment-review`",
+      "charOffset": 655,
+      "context": "et(x)!==r)throw Error(`Account changed`)};a();let{detailed_explanation:o}=await w.safeGet(`/tbo/{tbo_id}/misalignment-review`,{parameters:{path:{tbo_id:t}},additionalHeaders:{[l]:n},expectedIdentity:{accountId:n,userId:r},signal:i});return a(),o?.trim()?o:null}function N(){return(N=e((()=>{y(),E(),T()}))"
+    },
+    {
+      "path": "/webview/assets/panel-a17f720b1d30.js",
+      "literal": "`/tbo/{tbo_id}/environment/recreate`",
+      "charOffset": 3766,
+      "context": ".data,x;t[0]!==n||t[1]!==i?(x=e=>{let{aeonId:t,authenticatedUserId:r}=e;return E.safePost(`/tbo/{tbo_id}/environment/recreate`,{additionalHeaders:{\"ChatGPT-Account-ID\":n},expectedIdentity:{accountId:n,userId:r},parameters:{path:{tbo_id:t},query:{thread_id:i}},retry:!1})},t[0]=n,t[1]=i,t[2]=x):x=t[2];let C"
+    },
+    {
+      "path": "/webview/assets/room-view-eaedc2a9dc3f.js",
+      "literal": "`/tbo/{tbo_id}/messaging-room`",
+      "charOffset": 16355,
+      "context": ",Le))||t.messaging_room_id!=null){we(e=>e?.key===n?null:e);return}let o=await ze.safePost(`/tbo/{tbo_id}/messaging-room`,{parameters:{path:{tbo_id:t.id}},additionalHeaders:{[ne]:m},expectedIdentity:{accountId:m,userId:h}});if(o.id!==t.id||o.messaging_room_id==null)throw Error(`Dot messaging room is "
+    },
+    {
+      "path": "/webview/assets/save-character-897304a800aa.js",
+      "literal": "`/tbo/{tbo_id}`",
+      "charOffset": 104999,
+      "context": "et d={additionalHeaders:{\"ChatGPT-Account-Id\":i},signal:o,retry:!1},f=e,m=await O.safeGet(`/tbo/{tbo_id}`,{...d,parameters:{path:{tbo_id:e.id}}});if(o.throwIfAborted(),this.uncertain&&J(m,this.uncertain)){let e;if(e=l==null?t==null?this.uncertain.avatar_type==null:(0,Y.default)(this.u"
+    },
+    {
+      "path": "/webview/assets/save-character-897304a800aa.js",
+      "literal": "`/tbo/{tbo_id}`",
+      "charOffset": 106940,
+      "context": "d}if(h.avatar_type==null&&c==null)return m;this.uncertain=h;let g;try{g=await O.safePatch(`/tbo/{tbo_id}`,{...d,parameters:{path:{tbo_id:e.id}},requestBody:h})}catch(t){if(o.throwIfAborted(),p(t))throw this.uncertain=void 0,t;if(g=await O.safeGet(`/tbo/{tbo_id}`,{...d,parameters:{path"
+    },
+    {
+      "path": "/webview/assets/save-character-897304a800aa.js",
+      "literal": "`/tbo/{tbo_id}`",
+      "charOffset": 107097,
+      "context": "})}catch(t){if(o.throwIfAborted(),p(t))throw this.uncertain=void 0,t;if(g=await O.safeGet(`/tbo/{tbo_id}`,{...d,parameters:{path:{tbo_id:e.id}}}),!J(g,h))throw t}if(o.throwIfAborted(),!J(g,h))throw Error(`Character save was not confirmed`);return this.uncertain=void 0,this.preloadImag"
+    },
+    {
+      "path": "/webview/assets/saved-memories-385516c3c951.js",
+      "literal": "`/settings/clear_account_user_memory`",
+      "charOffset": 8358,
+      "context": "3];let z=Fe,B;r[4]!==o||r[5]!==L||r[6]!==T?(B=async e=>{if(e===`all`){await Ae.safeDelete(`/settings/clear_account_user_memory`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},requestBody:T?{delete_history:L}:{}});return}if(!(await Ae.safeDelete(`/memories/{memory_id}`,{additionalHeaders:{\"ChatGPT-Account-ID\":"
+    },
+    {
+      "path": "/webview/assets/saved-memories-385516c3c951.js",
+      "literal": "`/memories/{memory_id}`",
+      "charOffset": 8510,
+      "context": "tGPT-Account-ID\":o},requestBody:T?{delete_history:L}:{}});return}if(!(await Ae.safeDelete(`/memories/{memory_id}`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},parameters:{path:{memory_id:e}},isExpectedError:ze}).catch(et)).success)throw Error(`Memory deletion failed`)},r[4]=o,r[5]=L,r[6]=T,r[7"
+    },
+    {
+      "path": "/webview/assets/saved-memories-385516c3c951.js",
+      "literal": "`/memories/{memory_id}/status`",
+      "charOffset": 9425,
+      "context": "e,isPending:H,isError:He}=Se(Le),U;r[15]===o?U=r[16]:(U=async e=>{if(!(await Ae.safePatch(`/memories/{memory_id}/status`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},parameters:{path:{memory_id:e}},requestBody:{status:`warm`}})).success)throw Error(`Memory status update failed`)},r[15]=o,r[16]=U);let"
+    },
+    {
+      "path": "/webview/assets/side-panel-3b170287d24e.js",
+      "literal": "`/tbo/{tbo_id}/activity`",
+      "charOffset": 19507,
+      "context": "row Error(`Activity cursor did not advance`);c.add(n),O=n;let f=Xa.parse(await xr.safeGet(`/tbo/{tbo_id}/activity`,{additionalHeaders:{[Te]:i},expectedIdentity:{accountId:i,userId:a},parameters:{path:{tbo_id:e.tboId},query:{cursor:n,limit:5}},signal:s,retry:!1,isExpectedError:e=>e instanceof d"
+    },
+    {
+      "path": "/webview/assets/side-panel-3b170287d24e.js",
+      "literal": "`/tbo/{tbo_id}/activity/stream`",
+      "charOffset": 20675,
+      "context": "P(),ee())});t.signal.addEventListener(`abort`,R,{once:!0});try{let n=await xr.getResponse(`/tbo/{tbo_id}/activity/stream`,{additionalHeaders:{[Te]:i},expectedIdentity:{accountId:i,userId:a},parameters:{path:{tbo_id:e.tboId}},signal:t.signal,retry:!1,assertRequestCurrent:o});if(!r()){await n.body?.can"
+    },
+    {
+      "path": "/webview/assets/state-5063f79b2eeb.js",
+      "literal": "`/tbo/{tbo_id}/channels/email`",
+      "charOffset": 371,
+      "context": " b,wLr as x,zRr as S}from\"./app-initial-f3e281fb9a71.js\";function C(e,t){return g.safeGet(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},signal:t})}function w(e,t){return g.safeGet(`/tbo/{tbo_id}/channels/email/options`,{parameters:{path:{tbo_id:e}},signal:t})}function T(e,t){return g."
+    },
+    {
+      "path": "/webview/assets/state-5063f79b2eeb.js",
+      "literal": "`/tbo/{tbo_id}/channels/email/options`",
+      "charOffset": 476,
+      "context": "channels/email`,{parameters:{path:{tbo_id:e}},signal:t})}function w(e,t){return g.safeGet(`/tbo/{tbo_id}/channels/email/options`,{parameters:{path:{tbo_id:e}},signal:t})}function T(e,t){return g.safePost(`/tbo/{tbo_id}/channels/email/claim`,{parameters:{path:{tbo_id:e}},requestBody:t})}function E(e,t){retur"
+    },
+    {
+      "path": "/webview/assets/state-5063f79b2eeb.js",
+      "literal": "`/tbo/{tbo_id}/channels/email/claim`",
+      "charOffset": 590,
+      "context": "email/options`,{parameters:{path:{tbo_id:e}},signal:t})}function T(e,t){return g.safePost(`/tbo/{tbo_id}/channels/email/claim`,{parameters:{path:{tbo_id:e}},requestBody:t})}function E(e,t){return g.safePut(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},requestBody:t})}function D(e){return g."
+    },
+    {
+      "path": "/webview/assets/state-5063f79b2eeb.js",
+      "literal": "`/tbo/{tbo_id}/channels/email`",
+      "charOffset": 706,
+      "context": "ail/claim`,{parameters:{path:{tbo_id:e}},requestBody:t})}function E(e,t){return g.safePut(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},requestBody:t})}function D(e){return g.safeDelete(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}}})}function O(e){if(!(e instanceof l))r"
+    },
+    {
+      "path": "/webview/assets/state-5063f79b2eeb.js",
+      "literal": "`/tbo/{tbo_id}/channels/email`",
+      "charOffset": 817,
+      "context": "ls/email`,{parameters:{path:{tbo_id:e}},requestBody:t})}function D(e){return g.safeDelete(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}}})}function O(e){if(!(e instanceof l))return{code:`unavailable`};let t=k.safeParse(e.errorCode??a(e.message));return t.success?{code:t.data}:[401,403,"
+    },
+    {
+      "path": "/webview/assets/state-cc8b0b648faf.js",
+      "literal": "`/tbo/{tbo_id}/automations`",
+      "charOffset": 696,
+      "context": "etData(f,e)??await g(e,t);if(i==null)return null;let a=[],o=null;do{let e=await _.safeGet(`/tbo/{tbo_id}/automations`,{parameters:{path:{tbo_id:i.id},query:{cursor:o,limit:100}},signal:t});t.throwIfAborted();for(let t of e.items)a.push(t.id),n.queryClient.setQueryData(p(t.id,r).queryKey,e=>e!=nul"
+    }
+  ]
+}

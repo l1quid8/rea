@@ -1,0 +1,143 @@
+[
+  { id: 'dot-start', owner: 'Dpn', byteLength: 2627, error: undefined },
+  {
+    id: 'dot-attribution',
+    owner: 'eon',
+    byteLength: 184,
+    error: undefined
+  },
+  { id: 'dot-config', owner: '$an', byteLength: 335, error: undefined },
+  { id: 'host-start', owner: 'HM', byteLength: 2618, error: undefined },
+  {
+    id: 'local-pipeline-gate',
+    owner: 'readCreationInputs',
+    byteLength: 773,
+    error: undefined
+  },
+  {
+    id: 'local-pipeline-status',
+    owner: 'FBo',
+    byteLength: 659,
+    error: undefined
+  },
+  {
+    id: 'bio-renderer',
+    owner: 'nYr',
+    byteLength: 906,
+    error: undefined
+  },
+  {
+    id: 'memory-tree',
+    owner: 'He',
+    byteLength: 1110,
+    error: undefined
+  },
+  {
+    id: 'memory-preview-query',
+    owner: 'He',
+    byteLength: 1110,
+    error: undefined
+  },
+  {
+    id: 'memory-preview',
+    owner: 'Fe',
+    byteLength: 1493,
+    error: undefined
+  },
+  {
+    id: 'memory-component',
+    owner: 'Ue',
+    byteLength: 4042,
+    error: undefined
+  },
+  {
+    id: 'workspace-tab',
+    owner: 'Ye',
+    byteLength: 6278,
+    error: undefined
+  },
+  {
+    id: 'workspace-import',
+    owner: 'tt',
+    byteLength: 670,
+    error: undefined
+  },
+  {
+    id: 'workspace-dialog',
+    owner: 'jt',
+    byteLength: 1819,
+    error: undefined
+  },
+  {
+    id: 'workspace-toggle',
+    owner: 'bt',
+    byteLength: 829,
+    error: undefined
+  },
+  {
+    id: 'saved-memory-reader',
+    owner: 'M',
+    byteLength: 510,
+    error: undefined
+  },
+  {
+    id: 'saved-memory-ui',
+    owner: 'Ke',
+    byteLength: 855,
+    error: undefined
+  },
+  {
+    id: 'about-you-correction',
+    owner: 'Jn',
+    byteLength: 1635,
+    error: undefined
+  },
+  {
+    id: 'about-you-summary',
+    owner: 'Zn',
+    byteLength: 527,
+    error: undefined
+  },
+  {
+    id: 'local-summary',
+    owner: 'readSummary',
+    byteLength: 248,
+    error: undefined
+  },
+  {
+    id: 'rea-caller-file-reader',
+    owner: null,
+    byteLength: 28,
+    error: undefined
+  },
+  {
+    id: 'rea-caller-correction',
+    owner: null,
+    byteLength: 616,
+    error: undefined
+  },
+  {
+    id: 'rea-caller-summary',
+    owner: null,
+    byteLength: 7,
+    error: undefined
+  },
+  {
+    id: 'rea-caller-startup',
+    owner: null,
+    byteLength: 776,
+    error: undefined
+  },
+  {
+    id: 'rea-caller-attribution',
+    owner: null,
+    byteLength: 65,
+    error: undefined
+  },
+  {
+    id: 'rea-caller-aeon-config',
+    owner: null,
+    byteLength: 92,
+    error: undefined
+  }
+]

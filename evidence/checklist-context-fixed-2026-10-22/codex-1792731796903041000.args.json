@@ -1,0 +1,1 @@
+["app-server", "-c", "tools.update_plan.enabled=true"]

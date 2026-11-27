@@ -1,0 +1,336 @@
+[
+ {
+  "file": "kling_20261026_VIDEO_Recreate_t_3002_0.mp4",
+  "size_bytes": 9942819,
+  "duration_s": 14.708333,
+  "container_tags": {
+   "minor_version": "512",
+   "major_brand": "isom",
+   "compatible_brands": "isomiso2avc1mp41",
+   "AIGC": "{\"Label\":\"1\",\"ContentProducer\":\"kling\",\"ProduceID\":\"SGP_PROD_ai_web_324957823306648\",\"ReservedCode1\":null,\"ContentPropagator\":\"kling\",\"PropagateID\":\"SGP_PROD_ai_web_324957823306648\",\"ReservedCode2\":null}",
+   "encoder": "Lavf60.16.100"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1416,
+   "h": 648,
+   "fps": "24/1",
+   "frames": "353",
+   "bitrate": "5273499",
+   "encoder": "Lavc60.31.102 h264_slapi",
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "44100",
+   "ch": 2,
+   "bitrate": "128436",
+   "duration": "14.708005"
+  }
+ },
+ {
+  "file": "kling_20261026_VIDEO_Recreate_t_3085_0.mp4",
+  "size_bytes": 10230130,
+  "duration_s": 15.041667,
+  "container_tags": {
+   "minor_version": "512",
+   "major_brand": "isom",
+   "compatible_brands": "isomiso2avc1mp41",
+   "AIGC": "{\"Label\":\"1\",\"ContentProducer\":\"kling\",\"ProduceID\":\"SGP_PROD_ai_web_324958856303533\",\"ReservedCode1\":null,\"ContentPropagator\":\"kling\",\"PropagateID\":\"SGP_PROD_ai_web_324958856303533\",\"ReservedCode2\":null}",
+   "encoder": "Lavf60.16.100"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1280,
+   "h": 720,
+   "fps": "24/1",
+   "frames": "361",
+   "bitrate": "5308438",
+   "encoder": "Lavc60.31.102 h264_slapi",
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "44100",
+   "ch": 2,
+   "bitrate": "128269",
+   "duration": "14.837007"
+  }
+ },
+ {
+  "file": "kling_20261026_VIDEO_Recreate_t_3250_0.mp4",
+  "size_bytes": 7655420,
+  "duration_s": 15.041667,
+  "container_tags": {
+   "minor_version": "512",
+   "major_brand": "isom",
+   "compatible_brands": "isomiso2avc1mp41",
+   "AIGC": "{\"Label\":\"1\",\"ContentProducer\":\"kling\",\"ProduceID\":\"SGP_PROD_ai_web_324961452318568\",\"ReservedCode1\":null,\"ContentPropagator\":\"kling\",\"PropagateID\":\"SGP_PROD_ai_web_324961452318568\",\"ReservedCode2\":null}",
+   "encoder": "Lavf60.16.100"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1280,
+   "h": 720,
+   "fps": "24/1",
+   "frames": "361",
+   "bitrate": "3937351",
+   "encoder": "Lavc60.31.102 h264_slapi",
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "44100",
+   "ch": 2,
+   "bitrate": "128350",
+   "duration": "15.022993"
+  }
+ },
+ {
+  "file": "kling_20261026_VIDEO_Recreate_t_5804_0.mp4",
+  "size_bytes": 18056298,
+  "duration_s": 11.041667,
+  "container_tags": {
+   "minor_version": "512",
+   "major_brand": "isom",
+   "compatible_brands": "isomiso2avc1mp41",
+   "AIGC": "{\"Label\":\"1\",\"ContentProducer\":\"kling\",\"ProduceID\":\"SGP_PROD_ai_web_324997250301180\",\"ReservedCode1\":null,\"ContentPropagator\":\"kling\",\"PropagateID\":\"SGP_PROD_ai_web_324997250301180\",\"ReservedCode2\":null}",
+   "encoder": "Lavf60.16.100"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 720,
+   "h": 1280,
+   "fps": "24/1",
+   "frames": "265",
+   "bitrate": "12947638",
+   "encoder": "Lavc60.31.102 h264_slapi",
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "44100",
+   "ch": 2,
+   "bitrate": "128256",
+   "duration": "11.029002"
+  }
+ },
+ {
+  "file": "kling_20261026_VIDEO_Replace_th_3149_0.mp4",
+  "size_bytes": 22963339,
+  "duration_s": 14.708333,
+  "container_tags": {
+   "minor_version": "512",
+   "major_brand": "isom",
+   "compatible_brands": "isomiso2avc1mp41",
+   "AIGC": "{\"Label\":\"1\",\"ContentProducer\":\"kling\",\"ProduceID\":\"SGP_PROD_ai_web_324959876308815\",\"ReservedCode1\":null,\"ContentPropagator\":\"kling\",\"PropagateID\":\"SGP_PROD_ai_web_324959876308815\",\"ReservedCode2\":null}",
+   "encoder": "Lavf60.16.100"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1080,
+   "h": 1920,
+   "fps": "24/1",
+   "frames": "353",
+   "bitrate": "12355529",
+   "encoder": "Lavc60.31.102 h264_slapi",
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "44100",
+   "ch": 2,
+   "bitrate": "128390",
+   "duration": "14.708005"
+  }
+ },
+ {
+  "file": "Put_a_\u201cfor_sale\u201d_sign_in_the_f.mp4",
+  "size_bytes": 2290945,
+  "duration_s": 10.005,
+  "container_tags": {
+   "major_brand": "isom",
+   "minor_version": "512",
+   "compatible_brands": "isomiso2avc1mp41",
+   "encoder": "Google"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1280,
+   "h": 720,
+   "fps": "24/1",
+   "frames": "240",
+   "bitrate": "1692596",
+   "encoder": null,
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "48000",
+   "ch": 2,
+   "bitrate": "128219",
+   "duration": "10.005000"
+  }
+ },
+ {
+  "file": "Glass_Mango_ASMR_Video_Creation.mp4",
+  "size_bytes": 1898395,
+  "duration_s": 8.0,
+  "container_tags": {
+   "major_brand": "isom",
+   "minor_version": "512",
+   "compatible_brands": "isomiso2avc1mp41",
+   "encoder": "Google"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1280,
+   "h": 720,
+   "fps": "24/1",
+   "frames": "192",
+   "bitrate": "1750726",
+   "encoder": null,
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "48000",
+   "ch": 2,
+   "bitrate": "140008",
+   "duration": "8.000000"
+  }
+ },
+ {
+  "file": "Glass_Strawberry_ASMR_Video_Ready.mp4",
+  "size_bytes": 2072784,
+  "duration_s": 8.0,
+  "container_tags": {
+   "major_brand": "isom",
+   "minor_version": "512",
+   "compatible_brands": "isomiso2avc1mp41",
+   "encoder": "Google"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1280,
+   "h": 720,
+   "fps": "24/1",
+   "frames": "192",
+   "bitrate": "1925076",
+   "encoder": null,
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "48000",
+   "ch": 2,
+   "bitrate": "140039",
+   "duration": "8.000000"
+  }
+ },
+ {
+  "file": "Stormtrooper_s_Snowman_Battlefield_Video.mp4",
+  "size_bytes": 3016111,
+  "duration_s": 8.0,
+  "container_tags": {
+   "major_brand": "isom",
+   "minor_version": "512",
+   "compatible_brands": "isomiso2avc1mp41",
+   "encoder": "Google"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1280,
+   "h": 720,
+   "fps": "24/1",
+   "frames": "192",
+   "bitrate": "2868112",
+   "encoder": null,
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "48000",
+   "ch": 2,
+   "bitrate": "140364",
+   "duration": "8.000000"
+  }
+ },
+ {
+  "file": "Lab_log__202506090353_7kisf.mp4",
+  "size_bytes": 3738362,
+  "duration_s": 8.0,
+  "container_tags": {
+   "major_brand": "isom",
+   "minor_version": "512",
+   "compatible_brands": "isomiso2avc1mp41",
+   "encoder": "Google"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 1280,
+   "h": 720,
+   "fps": "24/1",
+   "frames": "192",
+   "bitrate": "3591033",
+   "encoder": null,
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "48000",
+   "ch": 2,
+   "bitrate": "139705",
+   "duration": "8.000000"
+  }
+ },
+ {
+  "file": "Standard_Mode_I_want_the_subject_taking_a_larg.mp4",
+  "size_bytes": 498178,
+  "duration_s": 5.1,
+  "container_tags": {
+   "major_brand": "isom",
+   "minor_version": "512",
+   "compatible_brands": "isomiso2avc1mp41",
+   "encoder": "Lavf60.16.100"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 768,
+   "h": 1152,
+   "fps": "30/1",
+   "frames": "153",
+   "bitrate": "779137",
+   "encoder": "Lavc60.31.102 h264_slapi",
+   "handler": "VideoHandler"
+  },
+  "audio": null
+ },
+ {
+  "file": "Video-36935.mp4",
+  "size_bytes": 3718087,
+  "duration_s": 10.724762,
+  "container_tags": {
+   "major_brand": "isom",
+   "minor_version": "512",
+   "compatible_brands": "isomiso2avc1mp41"
+  },
+  "video": {
+   "codec": "h264",
+   "w": 720,
+   "h": 1280,
+   "fps": "30/1",
+   "frames": "318",
+   "bitrate": "2725122",
+   "encoder": "AVC Coding",
+   "handler": "VideoHandler"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": "44100",
+   "ch": 2,
+   "bitrate": "72616",
+   "duration": "10.724762"
+  }
+ }
+]

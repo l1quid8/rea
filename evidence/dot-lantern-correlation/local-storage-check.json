@@ -1,0 +1,32 @@
+[
+  {
+    "root": "/Users/tylercaldwell/Library/Application Support/Codex/Default/Local Storage",
+    "files": 10,
+    "bytes": 4593263,
+    "hits": []
+  },
+  {
+    "root": "/Users/tylercaldwell/Library/Application Support/Codex/Default/Session Storage",
+    "files": 6,
+    "bytes": 10426,
+    "hits": []
+  },
+  {
+    "root": "/Users/tylercaldwell/Library/Application Support/Codex/Default/IndexedDB",
+    "files": 9,
+    "bytes": 3774745,
+    "hits": []
+  },
+  {
+    "root": "/Users/tylercaldwell/Library/Application Support/Codex/Local Traces",
+    "files": 0,
+    "bytes": 0,
+    "hits": []
+  },
+  {
+    "root": "/Users/tylercaldwell/Library/Application Support/Codex/sentry",
+    "files": 4,
+    "bytes": 69040,
+    "hits": []
+  }
+]

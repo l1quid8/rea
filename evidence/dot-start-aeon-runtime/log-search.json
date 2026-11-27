@@ -1,0 +1,75 @@
+{
+  "thread/startAeon": {
+    "lines": 0,
+    "files": [],
+    "samples": []
+  },
+  "thread/start": {
+    "lines": 26,
+    "files": [
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/09/codex-desktop-ffa6bdbd-e5ff-433a-8be2-489affe39398-76994-t0-i1-151949-0.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/09/codex-desktop-ffa6bdbd-e5ff-433a-8be2-489affe39398-76994-t0-i1-151949-1.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/09/codex-desktop-ffa6bdbd-e5ff-433a-8be2-489affe39398-76994-t0-i1-151949-2.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/10/codex-desktop-0ce100e8-98a2-4d52-94a1-db75fd9f039e-38234-t0-i1-010829-0.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/10/codex-desktop-6baf15d9-a5c8-4799-8050-6f1c7ea49266-38856-t0-i1-195825-0.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/15/codex-desktop-88545c6b-f52e-4c3e-af4b-c059f81ddc84-17471-t0-i1-223939-0.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/16/codex-desktop-24ba8f78-58dc-4aad-9350-1db6df451581-80606-t0-i1-073839-0.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/16/codex-desktop-67fa2ed2-a805-4a3f-ae6f-b67562c0a9d7-1397-t0-i1-075743-0.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/16/codex-desktop-dfc3dbbc-268e-4d9f-9e54-15c11d10ac98-36304-t0-i1-004748-0.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/18/codex-desktop-21f269ed-f35b-4155-90ee-ebc3f41df2c5-68085-t0-i1-164808-0.log",
+      "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/18/codex-desktop-8f6c347d-eb6f-4e8f-aafc-2b867089bf63-68766-t0-i1-072021-0.log"
+    ],
+    "samples": [
+      {
+        "source": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/18/codex-desktop-21f269ed-f35b-4155-90ee-ebc3f41df2c5-68085-t0-i1-164808-0.log",
+        "line": 734,
+        "text": "2026-10-18T16:48:39.597Z info [AppServerConnection] response_routed broadcastFallback=false conversationId=null durationMs=331 errorCode=null hadInternalHandler=false hadPending=true method=thread/start originWebcontentsId=1 queueWaitMs=0 requestId=a2ce2fb5-aadb-4ac7-92ef-b715262df797 targetDestroyed=false"
+      },
+      {
+        "source": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/18/codex-desktop-21f269ed-f35b-4155-90ee-ebc3f41df2c5-68085-t0-i1-164808-0.log",
+        "line": 819,
+        "text": "2026-10-18T16:49:19.643Z info [electron-message-handler] VM lifecycle hostId=local method=thread/start rendererWebContentsId=1 rendererWindowAppearance=primary rendererWindowFocused=true rendererWindowId=1 rendererWindowVisible=true requestedEnvironmentIds=undefined threadStartKind=default traceId=undefined vmEvent=thread_start_requested vmProduct=unknown"
+      },
+      {
+        "source": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/18/codex-desktop-21f269ed-f35b-4155-90ee-ebc3f41df2c5-68085-t0-i1-164808-0.log",
+        "line": 820,
+        "text": "2026-10-18T16:49:19.768Z info [AppServerConnection] response_routed broadcastFallback=false conversationId=null durationMs=124 errorCode=null hadInternalHandler=false hadPending=true method=thread/start originWebcontentsId=1 queueWaitMs=0 requestId=dff5f35d-6fa9-4283-b81c-c715bfb94eb1 targetDestroyed=false"
+      }
+    ]
+  },
+  "Sending message to transport": {
+    "lines": 0,
+    "files": [],
+    "samples": []
+  },
+  "logRequests": {
+    "lines": 0,
+    "files": [],
+    "samples": []
+  },
+  "baseInstructions": {
+    "lines": 0,
+    "files": [],
+    "samples": []
+  },
+  "developerInstructions": {
+    "lines": 0,
+    "files": [],
+    "samples": []
+  },
+  "dynamicTools": {
+    "lines": 0,
+    "files": [],
+    "samples": []
+  },
+  "mcp_servers": {
+    "lines": 0,
+    "files": [],
+    "samples": []
+  },
+  "memories.generate_memories": {
+    "lines": 0,
+    "files": [],
+    "samples": []
+  }
+}

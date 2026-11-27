@@ -1,0 +1,14 @@
+{
+  "budget_usd": 3.0,
+  "assumed_total_hourly_usd": 1.2,
+  "cleanup_reserve_usd": 0.35,
+  "work_seconds": 7200,
+  "deletion_confirmed": true,
+  "recovery_max_seconds": 45,
+  "delete_max_seconds": 120,
+  "instance_id": "0",
+  "recovered_shots": [],
+  "recovery_errors": [],
+  "create_attempted": true,
+  "elapsed_seconds": 179.59032612500596
+}

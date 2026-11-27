@@ -1,0 +1,6 @@
+import {openAsar,walk,readFileFromAsar} from '../../tools/asar-inspect.mjs';import fs from 'node:fs/promises';
+const a=await openAsar('/Applications/ChatGPT.app/Contents/Resources/app.asar');let endpoints=[],literals={},extensions={};const keys=['persistent_note','persistent-note','persistent notes','persistent_notes','orbit_memory','aeon_memory','agentMemory','memory_store','memory_search','/notes/','/memory/'];for(const k of keys)literals[k]=[];
+for(const f of walk(a.json)){const ext=f.path.split('.').at(-1);extensions[ext]=(extensions[ext]??0)+1;if(f.unpacked)continue;const {data}=await readFileFromAsar(a,f.path);
+for(const k of keys)if(data.includes(Buffer.from(k)))literals[k].push(f.path);
+if(!/\.(?:js|mjs|cjs|json|ts|txt|md|html|yaml|yml)$/.test(f.path))continue;const s=data.toString('utf8');for(const m of s.matchAll(/([`"'])\/(?!\/)[^`"'\n]{0,240}\1/g)){if(!/memor|note|persist|\/tbo\/|\/tbo[`"']/.test(m[0]))continue;endpoints.push({path:f.path,literal:m[0],charOffset:m.index,context:s.slice(Math.max(0,m.index-90),m.index+m[0].length+180)});}}
+await a.fh.close();await fs.writeFile('endpoints.json',JSON.stringify({extensions,literals,endpoints},null,2));console.log(JSON.stringify({extensions,literals,endpointLiterals:[...new Set(endpoints.filter(e=>!e.literal.includes('</')).map(e=>e.literal))]},null,2));

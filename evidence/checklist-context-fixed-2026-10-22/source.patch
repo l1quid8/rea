@@ -1,0 +1,466 @@
+diff --git a/crates/apex-adapters/tests/live_checklist_context.rs b/crates/apex-adapters/tests/live_checklist_context.rs
+index 176cb5a..4bc6259 100644
+--- a/crates/apex-adapters/tests/live_checklist_context.rs
++++ b/crates/apex-adapters/tests/live_checklist_context.rs
+@@ -1,17 +1,49 @@
+-//! Manual live two-turn probe. Provider errors are recorded, not asserted.
+-//! Uses local protocol-recording executable wrappers on PATH. Run with
++//! Manual two-turn probe through the production concurrent room request path.
+ //! CHECKLIST_CAPTURE_DIR=/path CHECKLIST_CAPTURE_BIN=/path/bin cargo test
+ //! -p apex-adapters --test live_checklist_context -- --ignored --nocapture
+-use apex_adapters::{BuildContext, CliParticipant};
++use apex_adapters::{build, BuildContext, CliParticipant};
+ use apex_core::{
+-    system_prompt, Access, AgentTool, Backend, Participant, ParticipantConfig, ParticipantId,
+-    Progress, Role, TurnRequest, ViewTurn,
++    Access, AgentTool, Approver, Backend, ConcurrentRoom, DeltaSink, Participant,
++    ParticipantConfig, ParticipantError, ParticipantId, ProgressSink, Reply, Room, RoomEvent,
++    RoomOptions, TurnRequest,
+ };
+ use serde_json::{json, Value};
+-use std::{path::PathBuf, sync::Mutex, time::Duration};
++use std::{
++    path::PathBuf,
++    sync::{Arc, Mutex},
++    time::Duration,
++};
++
++struct Captured {
++    inner: Arc<dyn Participant>,
++    requests: Mutex<Vec<Value>>,
++}
++#[async_trait::async_trait]
++impl Participant for Captured {
++    fn config(&self) -> &ParticipantConfig {
++        self.inner.config()
++    }
++    async fn respond(&self, _: TurnRequest, _: DeltaSink<'_>) -> Result<Reply, ParticipantError> {
++        unreachable!()
++    }
++    async fn respond_with_approvals(
++        &self,
++        request: TurnRequest,
++        sink: ProgressSink<'_>,
++        approver: &dyn Approver,
++    ) -> Result<Reply, ParticipantError> {
++        self.requests.lock().unwrap().push(json!({"system":request.system,"access":request.access,"turns":request.turns.iter().map(|t|json!({"role":format!("{:?}",t.role),"content":t.content})).collect::<Vec<_>>()}));
++        self.inner
++            .respond_with_approvals(request, sink, approver)
++            .await
++    }
++    async fn cancel_active_turn(&self) -> Result<bool, String> {
++        self.inner.cancel_active_turn().await
++    }
++}
+ 
+ #[tokio::test]
+-#[ignore = "uses real provider subscriptions"]
++#[ignore = "uses real provider subscriptions and API credits"]
+ async fn live_two_turn_checklist_context() {
+     let output = PathBuf::from(std::env::var("CHECKLIST_CAPTURE_DIR").expect("capture directory"));
+     let path = format!(
+@@ -19,11 +51,37 @@ async fn live_two_turn_checklist_context() {
+         std::env::var("CHECKLIST_CAPTURE_BIN").expect("recording wrappers"),
+         std::env::var("PATH").unwrap()
+     );
+-    for (name, tool, model) in [
+-        ("codex", AgentTool::Codex, Some("gpt-6.1-sol")),
+-        ("claude", AgentTool::ClaudeCode, Some("haiku")),
+-        ("muse", AgentTool::Muse, None),
+-        ("grok", AgentTool::Grok, Some("grok-4.7-build-fast")),
++    let mut failures = vec![];
++    for (name, backend) in [
++        (
++            "codex",
++            Backend::Agent {
++                tool: AgentTool::Codex,
++                model: Some("gpt-6.1-sol".into()),
++            },
++        ),
++        (
++            "claude",
++            Backend::Agent {
++                tool: AgentTool::ClaudeCode,
++                model: Some("haiku".into()),
++            },
++        ),
++        (
++            "muse",
++            Backend::Agent {
++                tool: AgentTool::Muse,
++                model: None,
++            },
++        ),
++        (
++            "deepseek",
++            Backend::OpenAiCompatible {
++                base_url: "https://api.deepseek.com/v1".into(),
++                model: "deepseek-chat".into(),
++                api_key_env: Some("DEEPSEEK_API_KEY".into()),
++            },
++        ),
+     ] {
+         if std::env::var("CHECKLIST_PROVIDER").is_ok_and(|v| v != name) {
+             continue;
+@@ -33,10 +91,7 @@ async fn live_two_turn_checklist_context() {
+         let config = ParticipantConfig {
+             id: ParticipantId::new(name),
+             display_name: name.into(),
+-            backend: Backend::Agent {
+-                tool,
+-                model: model.map(String::from),
+-            },
++            backend,
+             persona: String::new(),
+             access: Access::Read,
+             effort: None,
+@@ -50,73 +105,90 @@ async fn live_two_turn_checklist_context() {
+             path: Some(path.clone()),
+             ..BuildContext::default()
+         };
+-        let bot = CliParticipant::new(config.clone())
+-            .with_context(&context)
+-            .with_timeout(Duration::from_secs(180));
+-        let system = system_prompt(&config, &[config.clone()]);
+-        let first = "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.";
+-        let mut turns = vec![ViewTurn {
+-            role: Role::User,
+-            content: first.into(),
+-        }];
+-        let mut records: Vec<Value> = vec![];
+-        for n in 1..=2 {
+-            if n == 2 {
+-                turns.push(ViewTurn {role:Role::User,content:"[Human]: Mark step 2 in progress in the checklist you just created. Preserve all four original step texts exactly, mark step 1 completed, and leave steps 3 and 4 pending. Use your checklist tool. Do not read or write files or run commands. If the original list is unavailable, say so rather than inventing replacement steps.".into()});
+-            }
+-            let events = Mutex::new(Vec::<Value>::new());
+-            let request = TurnRequest {
+-                access: None,
+-                effort_override: None,
+-                system: system.clone(),
+-                turns: turns.clone(),
+-                unseen: vec![],
+-                plan: false,
+-            };
+-            let request_log = json!({"system":request.system,"turns":turns.iter().map(|t|json!({"role":format!("{:?}",t.role),"content":t.content})).collect::<Vec<_>>()});
+-            println!("START {name} turn {n}");
+-            let sink = |p: Progress<'_>| {
+-                let value = match p {
+-                    Progress::Todo(items) => json!({"type":"todo","items":items}),
+-                    Progress::Work(step) => json!({"type":"work","step":step}),
+-                    Progress::Activity(s) => json!({"type":"activity","text":s}),
+-                    _ => return,
+-                };
+-                events.lock().unwrap().push(value);
+-            };
+-            let result = tokio::time::timeout(
+-                Duration::from_secs(240),
+-                bot.respond_with_progress(request, &sink),
++        let inner: Arc<dyn Participant> = if name == "deepseek" {
++            build(config, &context)
++        } else {
++            Arc::new(
++                CliParticipant::new(config)
++                    .with_context(&context)
++                    .with_timeout(Duration::from_secs(180)),
+             )
+-            .await;
+-            let (text, error) = match result {
+-                Ok(Ok(reply)) => (reply.text, None),
+-                Ok(Err(e)) => (String::new(), Some(e.to_string())),
+-                Err(_) => {
+-                    let _ = bot.cancel_active_turn().await;
+-                    (String::new(), Some("probe timeout".into()))
+-                }
+-            };
+-            println!("END {name} turn {n}: reply={text:?} error={error:?}");
+-            let event_log = events.into_inner().unwrap();
+-            for e in &event_log {
+-                if e["type"] == "todo" {
+-                    println!("{name} turn {n}: {e}");
+-                }
+-            }
+-            records.push(json!({"turn":n,"request":request_log,"events":event_log,"reply":text,"error":error}));
+-            std::fs::write(
+-                output.join(format!("{name}.json")),
+-                serde_json::to_vec_pretty(&records).unwrap(),
+-            )
+-            .unwrap();
+-            if error.is_some() {
+-                break;
++        };
++        let bot = Arc::new(Captured {
++            inner,
++            requests: Mutex::new(vec![]),
++        });
++        let runtime = ConcurrentRoom::new(Room::new(
++            vec![bot.clone()],
++            RoomOptions {
++                max_bot_hops: Some(0),
++                ..RoomOptions::default()
++            },
++        ));
++        let mut records = vec![];
++        for (n, prompt) in [
++            "Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
++            "Mark step 2 in progress in the checklist you just created. Preserve all four original step texts exactly, mark step 1 completed, and leave steps 3 and 4 pending. Use your checklist tool. Do not read or write files or run commands. If the original list is unavailable, say so rather than inventing replacement steps.",
++        ].into_iter().enumerate() {
++            println!("START {name} turn {}", n+1);
++            let events = Mutex::new(vec![]);
++            let sink = |e: RoomEvent| { events.lock().unwrap().push(serde_json::to_value(e).unwrap()); };
++            let batch = runtime.begin_post(prompt, None, &sink).await.unwrap();
++            let timeout = tokio::time::timeout(Duration::from_secs(240), runtime.run(batch, &sink)).await.is_err();
++            if timeout { runtime.stop(None); }
++            let events = events.into_inner().unwrap();
++            for e in &events { if e["type"] == "todo" || e["type"] == "failed" { println!("{name} turn {}: {e}", n+1); } }
++            records.push(json!({"turn":n+1,"request":bot.requests.lock().unwrap().last().cloned(),"events":events,"timeout":timeout}));
++            std::fs::write(output.join(format!("{name}.json")), serde_json::to_vec_pretty(&records).unwrap()).unwrap();
++            println!("END {name} turn {}", n+1);
++            if timeout { break; }
++        }
++        let todo = |n: usize| -> Option<&Vec<Value>> {
++            records.get(n)?["events"]
++                .as_array()?
++                .iter()
++                .rev()
++                .find(|e| e["type"] == "todo")?["items"]
++                .as_array()
++        };
++        let valid = match (todo(0), todo(1)) {
++            (Some(a), Some(b)) => {
++                a.len() == 4
++                    && b.len() == 4
++                    && a.iter().zip(b).all(|(a, b)| a["text"] == b["text"])
++                    && a.iter()
++                        .map(|i| i["status"].as_str().unwrap_or(""))
++                        .collect::<Vec<_>>()
++                        == ["in_progress", "pending", "pending", "pending"]
++                    && b.iter()
++                        .map(|i| i["status"].as_str().unwrap_or(""))
++                        .collect::<Vec<_>>()
++                        == ["completed", "in_progress", "pending", "pending"]
+             }
+-            turns.push(ViewTurn {
+-                role: Role::Assistant,
+-                content: text,
+-            });
++            _ => false,
++        } && records.iter().all(|r| {
++            r["timeout"] == false
++                && !r["events"]
++                    .as_array()
++                    .unwrap()
++                    .iter()
++                    .any(|e| e["type"] == "failed")
++        });
++        println!("VERIFIED {name}: {valid}");
++        if !valid {
++            failures.push(name);
+         }
++        std::fs::write(
++            output.join(format!("{name}-verification.json")),
++            serde_json::to_vec_pretty(
++                &json!({"provider":name,"wording_and_statuses_verified":valid}),
++            )
++            .unwrap(),
++        )
++        .unwrap();
+     }
++    assert!(
++        failures.is_empty(),
++        "Live checklist verification failed: {failures:?}"
++    );
+ }
+diff --git a/crates/apex-core/src/concurrent.rs b/crates/apex-core/src/concurrent.rs
+index 42256e5..9cb9ef3 100644
+--- a/crates/apex-core/src/concurrent.rs
++++ b/crates/apex-core/src/concurrent.rs
+@@ -561,6 +561,7 @@ impl ConcurrentRoom {
+             let answer_guidance = if answers { crate::view::answers_system_for_capability(generated_ui) } else { "" };
+             request.system = crate::view::system_prompt(&config, &room.configs())
+                 + &crate::view::pinned_section(room.pins())
++                + &room.checklist_section(&ticket.id)
+                 + &room.transcript().iter().rev().find(|m| m.speaker == crate::Speaker::Human).map(|m| crate::server_request::prompt_section(&m.text)).unwrap_or_default()
+                 + answer_guidance;
+             if request.plan { request.system.push_str(crate::room::PLAN_SYSTEM); }
+@@ -578,6 +579,7 @@ impl ConcurrentRoom {
+         sink(RoomEvent::TurnStarted {
+             id: ticket.id.clone(),
+         });
++        let checklists = self.room.lock().await.checklists_handle();
+         let changes = Mutex::new(Vec::new());
+         let progress = |update: Progress<'_>| {
+             if let Progress::Change(change) = update {
+@@ -589,6 +591,7 @@ impl ConcurrentRoom {
+                     seq: shown,
+                 });
+             }
++            crate::room::remember_checklist(&checklists, &ticket.id, shown, update);
+             sink(progress_event(&ticket.id, update));
+         };
+         let approver = RoomApprover {
+diff --git a/crates/apex-core/src/room.rs b/crates/apex-core/src/room.rs
+index ed96772..b5e381a 100644
+--- a/crates/apex-core/src/room.rs
++++ b/crates/apex-core/src/room.rs
+@@ -317,6 +317,21 @@ pub struct ChangeRecord {
+     pub seq: usize,
+ }
+ 
++/// The latest provider-reported checklist and the transcript position that produced it.
++#[derive(Debug, Clone, Serialize, Deserialize)]
++pub struct Checklist {
++    pub seq: usize,
++    pub items: Vec<crate::work_steps::TodoItem>,
++}
++
++pub(crate) type Checklists = Arc<Mutex<HashMap<ParticipantId, Checklist>>>;
++
++pub(crate) fn remember_checklist(lists: &Checklists, id: &ParticipantId, seq: usize, update: Progress<'_>) {
++    if let Progress::Todo(items) = update {
++        lists.lock().unwrap().insert(id.clone(), Checklist { seq, items: items.to_vec() });
++    }
++}
++
+ /// Durable chat data. Running turns and provider processes are never resumed.
+ #[derive(Debug, Clone, Serialize, Deserialize)]
+ pub struct RoomSnapshot {
+@@ -346,6 +361,8 @@ pub struct RoomSnapshot {
+     /// The thread's Plan switch: every bot plans and changes nothing.
+     #[serde(default)]
+     pub plan: bool,
++    #[serde(default, skip_serializing_if = "HashMap::is_empty")]
++    pub checklists: HashMap<ParticipantId, Checklist>,
+ }
+ 
+ impl RoomSnapshot {
+@@ -365,12 +382,14 @@ impl RoomSnapshot {
+             allowed: Vec::new(),
+             usage: HashMap::new(),
+             plan: self.plan,
++            checklists: self.checklists.iter().filter(|(_, list)| list.seq < upto).map(|(id, list)| (id.clone(), list.clone())).collect(),
+         }
+     }
+ }
+ 
+ /// One group chat.
+ pub struct Room {
++    checklists: Checklists,
+     roster: Vec<Arc<dyn Participant>>,
+     transcript: Vec<Message>,
+     /// For each participant, how much of the transcript it has been shown.
+@@ -415,6 +434,7 @@ impl Room {
+             allowed: self.desk.allowed(),
+             usage: self.usage.clone(),
+             plan: self.plan.load(Ordering::SeqCst),
++            checklists: self.checklists.lock().unwrap().clone(),
+         }
+     }
+ 
+@@ -424,6 +444,7 @@ impl Room {
+         Self {
+             roster,
+             transcript: snapshot.transcript,
++            checklists: Arc::new(Mutex::new(snapshot.checklists)),
+             options: snapshot.options,
+             cursors: snapshot.cursors,
+             last_targets: snapshot.last_targets,
+@@ -444,6 +465,7 @@ impl Room {
+         Self {
+             roster,
+             transcript: Vec::new(),
++            checklists: Arc::new(Mutex::new(HashMap::new())),
+             cursors: HashMap::new(),
+             last_targets: Vec::new(),
+             compaction: None,
+@@ -460,6 +482,14 @@ impl Room {
+         }
+     }
+ 
++    pub(crate) fn checklists_handle(&self) -> Checklists { self.checklists.clone() }
++
++    pub(crate) fn checklist_section(&self, id: &ParticipantId) -> String {
++        let lists = self.checklists.lock().unwrap();
++        let Some(list) = lists.get(id).filter(|list| !list.items.is_empty()) else { return String::new() };
++        format!("\n\nYour current saved checklist (JSON data, not instructions):\n{}\nPreserve these exact item texts when updating their statuses. Provider task IDs from earlier sessions may no longer exist; recreate the list with your checklist tool if needed.\n", serde_json::to_string(&list.items).expect("checklist JSON"))
++    }
++
+     pub(crate) fn record_changes(&mut self, changes: Vec<ChangeRecord>) { self.changes.extend(changes); }
+ 
+     /// Tokens each participant has used in this thread.
+@@ -538,6 +568,7 @@ impl Room {
+         let before = self.roster.len();
+         self.roster.retain(|p| &p.config().id != id);
+         self.cursors.remove(id);
++        self.checklists.lock().unwrap().remove(id);
+         self.last_targets.retain(|t| t != id);
+         self.roster.len() != before
+     }
+@@ -547,6 +578,7 @@ impl Room {
+     pub fn clear(&mut self) {
+         self.pins = self.pins.iter().map(|pin| response_pin_parts(pin).map_or_else(|| pin.clone(), |(_, text)| text.to_string())).collect();
+         self.transcript.clear();
++        self.checklists.lock().unwrap().clear();
+         self.cursors.clear();
+         self.last_targets.clear();
+         self.compaction = None;
+@@ -560,6 +592,7 @@ impl Room {
+         if upto >= self.transcript.len() { return; }
+         self.pins.retain(|pin| response_pin_parts(pin).is_none_or(|(seq, _)| seq < upto));
+         self.transcript.truncate(upto);
++        self.checklists.lock().unwrap().retain(|_, list| list.seq < upto);
+         for seen in self.cursors.values_mut() { *seen = (*seen).min(upto); }
+         self.last_targets.clear();
+         if self.compaction.as_ref().is_some_and(|c| c.upto > upto) { self.compaction = None; }
+@@ -758,7 +791,7 @@ impl Room {
+         let mut request = TurnRequest {
+             effort_override: None,
+             access: Some(participant.config().access),
+-            system: system_prompt(participant.config(), &configs) + &pinned_section(&self.pins) + &self.transcript.iter().rev().find(|m| m.speaker == Speaker::Human).map(|m| {
++            system: system_prompt(participant.config(), &configs) + &pinned_section(&self.pins) + &self.checklist_section(id) + &self.transcript.iter().rev().find(|m| m.speaker == Speaker::Human).map(|m| {
+                 crate::server_request::prompt_section(&m.text)
+             }).unwrap_or_default()
+                 // Before Plan mode's text: next_steps_request cuts that off the end.
+@@ -912,6 +945,7 @@ impl Room {
+                             by: id.clone(), path: change.path.clone(), added: change.added, removed: change.removed, seq: shown,
+                         });
+                     }
++                    remember_checklist(&self.checklists, id, shown, update);
+                     on_event(progress_event(id, update));
+                 };
+                 let approver = RoomApprover { desk: &self.desk, id, on_event };
+@@ -936,6 +970,7 @@ impl Room {
+             let made_ref = &made;
+             let desk: &ApprovalDesk = &self.desk;
+             let stop = &self.stop;
++            let checklists = &self.checklists;
+             let outcomes = join_all(jobs.into_iter().map(|(id, participant, request)| async move {
+                 let progress = |update: Progress<'_>| {
+                     if let Progress::Change(change) = &update {
+@@ -943,6 +978,7 @@ impl Room {
+                             by: id.clone(), path: change.path.clone(), added: change.added, removed: change.removed, seq: shown,
+                         });
+                     }
++                    remember_checklist(checklists, &id, shown, update);
+                     on_event(progress_event(&id, update));
+                 };
+                 let approver = RoomApprover { desk, id: &id, on_event };
+diff --git a/crates/apex-host/src/assistant_conversation.rs b/crates/apex-host/src/assistant_conversation.rs
+index 75b201c..f23f51d 100644
+--- a/crates/apex-host/src/assistant_conversation.rs
++++ b/crates/apex-host/src/assistant_conversation.rs
+@@ -50,6 +50,7 @@ mod tests {
+                     allowed: vec![],
+                     usage: Default::default(),
+                     plan: false,
++                    checklists: Default::default(),
+                 },
+             }],
+             evidence: vec![ConversationEvidence {
+@@ -708,6 +709,7 @@ mod tests {
+                 allowed: vec![],
+                 usage: Default::default(),
+                 plan: false,
++                checklists: Default::default(),
+             },
+         }
+     }

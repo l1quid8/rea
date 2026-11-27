@@ -1,0 +1,981 @@
+[
+  {
+    "path": "/.vite/build/main-JI9qDiXp.js",
+    "hits": {
+      "isDurable": "areTurnRequest?.(t,n)??n;return Iue(T,t,r,e,m.signal)}}});g=T;let E=e.hostId===i.ji;T.turnCoordinator.setServerQueue(a.Yn({manager:T,isCloudQueue:E,isRemoteHost:e.hostId!==`local`,isDurableThread:E,enabled:()=>E?e.evaluations.getReadyClient()?.checkGate(`codex-app-cca-queued-follow-ups`)===!0:e.evaluations.getReadyClient()?.checkGate(`codex-app-server-queued-follow-ups`)===!0&&i.Di(t.appServerVersion,`threadQueue`),assertQueueAdmission:e=>T.turnCoordinator.assertReplayAdmission(e),createMessageId:v.randomUUID,subscribeReconn",
+      "developer_instructions": "p(async([e,{agentName:n,sourcePath:r}])=>{if(await wT(e))return null;let i=await(0,A.readFile)(r,`utf8`);return await KT(e,{name:n,description:`Migrated Claude Cowork agent ${n}.`,developer_instructions:i.trim()}),t.push(e),e})).then(e=>e.filter(e=>e!=null))}function Vbe({content:e,name:t}){return Hbe(e)?e:[`---`,`name: ${JSON.stringify(t)}`,`description: ${JSON.stringify(`Migrated Claude Cowork skill ${t}.`)}`,`---`,``,e.trim(),``].join(`\n`)}function Hbe(e){let t=/^---\\n([\\s\\S]*?)\\n---\\n?/.exec(e);return t!=null&&/\\bname\\s*",
+      "memory_summary": "ecutionHost=e}async readSummary(){let[e,t]=await Promise.all([this.executionHost.codexHome(),this.executionHost.platformPath()]);try{let n=await a.bi.readFile(t.join(e,`memories`,`memory_summary.md`),this.executionHost);return n.trim()?n:null}catch{return null}}},cKe=class{ledger;onUpdate;#e=new Map;#t=new i.kt;#n=new Map;constructor(e,t=()=>{}){this.ledger=e,this.onUpdate=t}getSnapshot(e){let t=this.#r(e);return t==null?{entries:[],isLoaded:!0,records:[]}:this.#p(t)}markEphemeral(e){let t=this.#r(e);t!=null&&(t.ephemeral=!0",
+      "memory.md": "ormally and concisely. Explain what you found, what you did, and what the user should focus on now.\n- Automations: use the memory file at \\`$CODEX_HOME/automations/<automation_id>/memory.md\\` (create it if missing).\n  - Read it first (if present) to avoid repeating recent work, especially for \"changes since last run\" tasks.\n  - Memory is important: some tasks must build on prior work, and others must avoid duplicating prior focus.\n  - Before returning the directive, write a concise summary of what you did/decided plus the cu",
+      "AGENTS.md": "f Jx)||e.stage===`filesystem`)throw e;await(0,A.rm)(c,{force:!0}),o.push({fileOrdinal:e.fileOrdinal??r+1,stage:e.stage,status:e.status})}}if(await(0,A.writeFile)(C.default.join(c,`AGENTS.md`),ame(i,r,o.length),{encoding:`utf8`,mode:292}),await(0,A.mkdir)(a,{recursive:!0}),!(await(0,A.lstat)(a)).isDirectory())throw Error(`Project workspace is not a directory`);await(0,A.mkdir)(l);let p=[Xx,`AGENTS.md`].map(e=>({name:e,backedUp:!1,published:!1}));try{for(let e of p){try{await(0,A.rename)(C.default.join(a,e.name),C.default.join"
+    }
+  },
+  {
+    "path": "/.vite/build/src-CSKkIr_z.js",
+    "hits": {
+      "developer_instructions": "null,sandbox_mode:null,sandbox_workspace_write:null,forced_chatgpt_workspace_id:null,forced_login_method:null,web_search:null,tools:null,profile:null,profiles:{},instructions:null,developer_instructions:null,compact_prompt:null,model_reasoning_effort:null,model_reasoning_summary:null,model_verbosity:null,service_tier:null,analytics:null,apps:null,browser_use:null,computer_use:null,desktop:null},Xr=class{options;inMemoryConfigVersion=0;inMemoryConfig=structuredClone(Yr);constructor(e={forwardConfigRequirements:!1}){this.optio"
+    }
+  },
+  {
+    "path": "/.vite/build/src-CsH31EEu.js",
+    "hits": {
+      "orchestrator_skills": "ull&&!a.allowedModelIds.includes(c)&&(c=a.defaultModelId);let l=Sw(e,{isAeon:o,isDurable:s,hasLocalRuntime:n&&t===`local`,model:c});return o&&s?{...l,config:{...l.config,\"features.orchestrator_skills\":!0,\"features.send_message_to_user_async\":!1}}:l}function nT(e,t,n){let r=e?.responsesapi_client_metadata;if(typeof r==`object`&&r&&!Array.isArray(r)&&r.aeon_kind===`orbit`)return t?`orbit_cca_desktop`:n?`orbit_cca_web`:`orbit_cca`}function rT(e){let t={...eT.parse(e?.network_requirements??{}),...Object.fromEntries(Object.entrie",
+      "isDurable": "imes, and recurring schedules unless specified otherwise.`}function xw(e){let t=bw();return e.includes(t)?e:vw.test(e)?e.replace(vw,t):`${e}\\n\\n${t}`}function Sw(e,t){let{isAeon:n,isDurable:r}=t;if(!n&&!r)return e;let i=n&&!r&&t.hasLocalRuntime,a={...n?{\"features.concurrent_reasoning_summaries\":!0,\"features.current_time_reminder.enabled\":!0,...r?{\"features.code_mode.direct_only_tool_namespaces\":[`mcp__codex_apps__hotline`]}:{\"features.sleep_tool\":!0}}:{},\"tools.experimental_request_user_input.enabled\":!1},o={...e.config,...a",
+      "developer_instructions": ",modelProvider:e.modelProvider,daybreakEnabled:e.daybreakEnabled,latestModel:``,latestReasoningEffort:null,previousTurnModel:null,latestCollaborationMode:{mode:`default`,settings:{developer_instructions:null,model:``,reasoning_effort:null}},hasUnreadTurn:e.hasUnreadTurn,threadGoal:null,threadRuntimeStatus:e.threadRuntimeStatus,rolloutPath:``,gitInfo:e.gitInfo,resumeState:`needs_resume`,latestTokenUsageInfo:null,workspaceKind:e.workspaceKind,cwd:e.cwd??void 0,environments:e.environments,environmentConfigId:e.environmentConfig",
+      "memory.md": "()=>r==null||PI(e,a)!=null&&a.get(e)===r,c=sa();if(o==null||c==null||!s())return null;let l=vI(e),u=vI(t.id);try{if(e!==t.id){(0,m.mkdirSync)(u,{recursive:!0});let e=(0,h.join)(l,`memory.md`),n=(0,h.join)(u,`memory.md`);(0,m.existsSync)(e)&&(!(0,m.existsSync)(n)||fI(t.id)?.accountId==null)&&(0,m.copyFileSync)(e,n)}c.prepare(`BEGIN`).run();try{let r=fI(e)??fI(t.id);if(!pI({automation:{...i,nextRunNominalAt:r==null?i.nextRunNominalAt:r.nextRunNominalAt},nextRunAt:r==null?i.nextRunAt:r.nextRunAt,lastRunAt:r==null?i.lastRunAt:r.",
+      "AGENTS.md": "sync function en(e){let t=n.Hi(e.appServerClient.hostConfig)?await e.appServerClient.codexHome():o.lt({preferWsl:e.preferWsl}),r=await e.appServerClient.platformPath(),i=r.join(t,`AGENTS.md`);await U.mkdir(r.dirname(i),{recursive:!0},e.appServerClient);try{await U.stat(i,e.appServerClient)}catch{await U.writeFile(i,``,e.appServerClient)}return i}async function tn(e){let t=await en(e),n=await U.readFile(t,e.appServerClient),r=await e.appServerClient.platformPath(),i=r.join(r.dirname(t),`AGENTS.override.md`),a=!1;try{a=!!(awai",
+      "allowedModelIds": "ngth>0&&(r.features=Object.fromEntries(e))}else r[t]=i}return r}var eT=t.j(t.N(),t.S());function tT(e,t,n,r,i,a){let o=i===`aeon`,s=r===`durable`,c=e.model;o&&a!=null&&c!=null&&!a.allowedModelIds.includes(c)&&(c=a.defaultModelId);let l=Sw(e,{isAeon:o,isDurable:s,hasLocalRuntime:n&&t===`local`,model:c});return o&&s?{...l,config:{...l.config,\"features.orchestrator_skills\":!0,\"features.send_message_to_user_async\":!1}}:l}function nT(e,t,n){let r=e?.responsesapi_client_metadata;if(typeof r==`object`&&r&&!Array.isArray(r)&&r.aeon_"
+    }
+  },
+  {
+    "path": "/webview/assets/CompilerIntrinsics-911dadf0345c.js",
+    "hits": {
+      "memory_summary": "ory_settings_learn_more:()=>M_,memory_settings_legacy_memory_footer:()=>N_,memory_settings_load_error_message:()=>P_,memory_settings_memory_in_search_footer:()=>F_,memory_settings_memory_summary:()=>I_,memory_settings_nickname_placeholder:()=>L_,memory_settings_nickname_title:()=>R_,memory_settings_occupation_placeholder:()=>z_,memory_settings_occupation_title:()=>B_,memory_settings_ok:()=>V_,memory_settings_reference_chat_history:()=>H_,memory_settings_reference_chat_history_footer:()=>U_,memory_settings_reference_saved_mem"
+    }
+  },
+  {
+    "path": "/webview/assets/_virtual_settings-search-documents-c229b8f25f3e.js",
+    "hits": {
+      "AGENTS.md": "space funding was removed from this repository. Reconnect funding to run automatic reviews.`,id:`settings.codeReview.repository.funding`},{defaultMessage:`Add review guidelines to AGENTS.md in this repository`,id:`settings.codeReview.repository.instructions.description`},{defaultMessage:`AGENTS.md`,id:`settings.codeReview.repository.instructions.fileName`},{defaultMessage:`Open file`,id:`settings.codeReview.repository.instructions.open`},{defaultMessage:`Review instructions`,id:`settings.codeReview.repository.instructions.ti"
+    }
+  },
+  {
+    "path": "/webview/assets/about-you-summary-f8a9f58c3be9.js",
+    "hits": {
+      "memory_summary": "))()}function mn(e){let n=(0,vn.c)(43),{accountId:r,conversationId:a,response:o,version:s,onOpenConversation:c}=e,l=t($e),u=Oe(),d;n[0]===u?d=n[1]:(d=u.formatMessage({id:`settings.memory_summary.response.show`,defaultMessage:`Show conversation`,description:`Restores the latest Memory summary answer preview above the composer`}),n[0]=u,n[1]=d);let f=d,p=V(Ge),m=De(a==null?null:it,a??``),h=(0,yn.useContext)(nt),g=m??p!==`disabled`?`restricted`:h,[_,ee]=(0,yn.useState)(!1),v;n[2]!==r||n[3]!==a||n[4]!==s?(v=[`chatgpt-about-you-c"
+    }
+  },
+  {
+    "path": "/webview/assets/am-53c8fa8dec68.js",
+    "hits": {
+      "memory_summary": "s.memory.retry\":`እንደገና ይሞክሩ`,\"settings.memory.toolAssistedSaveError\":`በመሣሪያ የታገዘ ትውስታ ምርጫውን ማስቀመጥ አልተቻለም`,\"settings.memory.unavailable\":`የCodex ትውስታ በዚህ ኮምፒውተር ላይ አይገኝም`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT ስለ እርስዎ ጠቃሚ መረጃዎችን በራስ-ሰር ያስታውሳል፣ ወቅታዊም አድርጎ ይይዛቸዋል። ይህ የማጠቃለያ ገጽ የታወሱትን ነገሮች ባጭሩ ያሳያል — ሙሉ ዝርዝር ግን አይደለም።`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`ገባኝ`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`ተጨማሪ ይወቁ`,\"settings.memory_summary.about_memory_dialo",
+      "AGENTS.md": "ext\":`ተጨማሪ አብነቶችን አሳይ`,\"composer.imagePicker.previous\":`የቀደሙ አብነቶችን አሳይ`,\"composer.imageUploadFailed\":`ምስል መስቀል አልተሳካም`,\"composer.initSlashCommand.description\":`ለCodex መመሪያዎችን የያዘ AGENTS.md ፋይል ይፍጠሩ`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md እዚህ አስቀድሞ አለ። እንዳይተካ ለማድረግ /init እየተዘለለ ነው`,\"composer.initSlashCommand.title\":`ማስጀመር`,\"composer.intelligenceDropdown.loadingModel\":`ሞዴልን በመጫን ላይ…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {ከቀጣይነት ያለው ውጭ ያሉ የአመክንዮ ደረጃዎች በዚህ "
+    }
+  },
+  {
+    "path": "/webview/assets/am-87795a194191.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+    "hits": {
+      "orchestrator_skills": "ll&&!a.allowedModelIds.includes(c)&&(c=a.defaultModelId);let l=lan(e,{isAeon:o,isDurable:s,hasLocalRuntime:n&&t===`local`,model:c});return o&&s?{...l,config:{...l.config,\"features.orchestrator_skills\":!0,\"features.send_message_to_user_async\":!1}}:l}function eon(e,t,n){let r=e?.responsesapi_client_metadata;if(typeof r==`object`&&r&&!Array.isArray(r)&&r.aeon_kind===`orbit`)return t?`orbit_cca_desktop`:n?`orbit_cca_web`:`orbit_cca`}function ton(e){let t={...non.parse(e?.network_requirements??{}),...Object.fromEntries(Object.ent",
+      "isDurable": "(t)?e:san.test(e)?e.replace(san,t):`${e}\\n\\n${t}`}var oan,san;function can(){return(can=t((()=>{oan=31536e3,san=/^The user's timezone is .*$/m})))()}function lan(e,t){let{isAeon:n,isDurable:r}=t;if(!n&&!r)return e;let i=n&&!r&&t.hasLocalRuntime,a={...n?{\"features.concurrent_reasoning_summaries\":!0,\"features.current_time_reminder.enabled\":!0,...r?{\"features.code_mode.direct_only_tool_namespaces\":[`mcp__codex_apps__hotline`]}:{\"features.sleep_tool\":!0}}:{},\"tools.experimental_request_user_input.enabled\":!1},o={...e.config,...a",
+      "system_prompt": "e.UserTranscriptionText=`user_transcription_text`,e.UpdateSettingsRequest=`update_settings_request`,e.UpdateSettingsResult=`update_settings_result`,e.GetBidiSystemPrompt=`get_bidi_system_prompt`,e.BidiSystemPrompt=`bidi_system_prompt`,e.ClientToolInvoke=`client_tool_invoke`,e.ClientToolResult=`client_tool_result`,e.ClientToolUpdate=`client_tool_update`,e}({}),Sui=function(e){return e.Retry=`retry`,e.LoggedOut=`logged-out`,e.Composer=`composer`,e.ModalNewChat=`modal-new-chat`,e.ModalSwitchToStandard=`modal-switch-to-standard`",
+      "developer_instructions": "null,sandbox_mode:null,sandbox_workspace_write:null,forced_chatgpt_workspace_id:null,forced_login_method:null,web_search:null,tools:null,profile:null,profiles:{},instructions:null,developer_instructions:null,compact_prompt:null,model_reasoning_effort:null,model_reasoning_summary:null,service_tier:null,model_verbosity:null,analytics:null,mcp_servers:{},apps:{_default:jwt},browser_use:null,computer_use:null,desktop:null},origins:{},layers:null},xh=Sc(J,({cwd:e,hostId:t,failClosed:n=!1},{queryClient:r,scope:i})=>({queryKey:n?[.",
+      "memory_summary": "TKt,EKt,DKt,OKt,kKt,AKt,jKt,MKt,NKt,PKt,FKt,IKt,LKt;function RKt(){return(RKt=t((()=>{fl(),Hr(),mKt=`prompt`,hKt=`greeting_enabled`,gKt=`realtime_continuity_enabled`,_Kt=`realtime_memory_summary_enabled`,vKt=`realtime_memory_summary_prompt`,yKt=`realtime_continuity_max_items`,bKt=`realtime_continuity_max_text_length`,xKt=`realtime_continuity_prompt`,SKt=`{{ memory_summary }}`,CKt=`{{ recent_voice_transcript }}`,wKt=`{{ user_first_name }}`,TKt=`there`,EKt=Y().refine(e=>e.trim().length>0),DKt=zi().catch(!1),OKt=zi().catch(!1),",
+      "memory_enabled": "ty_trait:rN(`update_personality_trait`,{level:Y(),trait:Y(),updated_trait_settings_dict:bi(Y(),Y())}),update_user_personalization_setting:rN(`update_user_personalization_setting`,{memory_enabled:zi(),success_toast_message:aN})},wFr=T(Object.values(CFr)),TFr=T(Object.values((0,mFr.default)(CFr,[`create_presence_session`,`invite_domain_members`,`enable_codex_fast_mode`,`enable_web_push_and_responses_push`,`open_external_agent_import`]))),EFr=Q({action_enum:Ma().transform(()=>void 0).optional()}).loose(),DFr=Q({action_v2:T([EFr",
+      "AGENTS.md": "||t[9]!==r?(h=c?(0,IK.jsx)(Mc,{tooltipContent:r?(0,IK.jsx)($,{id:`projectSetup.createLocalProject.primarySourceWorkTooltip`,defaultMessage:`ChatGPT looks in the primary folder for AGENTS.md, config.toml, and skill files`,description:`Tooltip explaining the primary local project source folder in Work mode`}):(0,IK.jsx)($,{id:`projectSetup.createLocalProject.primarySourceCodexTooltip`,defaultMessage:`Codex looks in the primary folder for AGENTS.md, config.toml, and skill files`,description:`Tooltip explaining the primary local",
+      "allowedModelIds": "Qan=t((()=>{Mi(),Wi(),fne(),V8t(),han(),mx(),Din(),Min(),Can(),qan(),Yan(),Xin()})))()}function $an(e,t,n,r,i,a){let o=i===`aeon`,s=r===`durable`,c=e.model;o&&a!=null&&c!=null&&!a.allowedModelIds.includes(c)&&(c=a.defaultModelId);let l=lan(e,{isAeon:o,isDurable:s,hasLocalRuntime:n&&t===`local`,model:c});return o&&s?{...l,config:{...l.config,\"features.orchestrator_skills\":!0,\"features.send_message_to_user_async\":!1}}:l}function eon(e,t,n){let r=e?.responsesapi_client_metadata;if(typeof r==`object`&&r&&!Array.isArray(r)&&r.aeo"
+    }
+  },
+  {
+    "path": "/webview/assets/app-primary-9bb8fd8d770a.js",
+    "hits": {
+      "developer_instructions": "aultReasoningEffort??null;h===`persistent`&&(h=hTe);let g=uve(i);return{baseInstructions:null,collaborationMode:{mode:`default`,settings:{model:c,reasoning_effort:l?`persistent`:h,developer_instructions:g}},serviceTier:p}}function Ktt(){return(Ktt=e((()=>{aO(),uae(),Jg(),hMe(),cs(),D_(),fE(),rMe()})))()}function qtt(e,t,n){return e.set(OG,t,n),()=>{e.get(OG,t)===n&&e.set(OG,t,null)}}var Jtt,OG,kG,Ytt;function AG(){return(AG=e((()=>{Jtt=t(Kc(),1),X(),yd(),y(),xE(),OG=gi(Y,e=>null,void 0,{owner:e=>e}),kG=U(My,({get:e,scope:t})",
+      "memory_enabled": ".promptVersion,reasoning_effort:t.reasoningEffort,parent_reasoning_effort:t.parentReasoningEffort,host_kind:t.hostKind,total_duration_ms:t.totalDurationMs,outcome:i,edited:a??null,memory_enabled:ave(e,o)??null}}}})}catch(e){Jf.warning(`codex_prediction_uus_failed`,{safe:{status:e instanceof pl?e.status:null},sensitive:{error:e}})}}function qft(){return(qft=e((()=>{ow(),qO(),oae(),ri(),Mr()})))()}function Jft(e){let t=/^\\s*\\/feedback(?:\\s+([\\s\\S]*))?\\s*$/.exec(e);return t!=null&&GE(`feedback`,`composer_slash_command`,{feedbac",
+      "AGENTS.md": "[17]=d,t[18]=f):f=t[18],ey(f),null}var sst;function cst(){return(cst=e((()=>{sst=J(),ud(),Dd(),to(),Eh()})))()}var lst;function ust(){return(ust=e((()=>{lst=`Generate a file named AGENTS.md that serves as a contributor guide for this repository.\nYour goal is to produce a clear, concise, and well-structured document with descriptive headings and actionable explanations for each section.\nFollow the outline below, but adapt as needed — add sections if relevant, and omit those that do not apply to this project.\n\nDocument Require",
+      "allowedModelIds": "===`local`&&tl?.customRuntime!=null?`persistent`:null,g=vOe(f??`local`,m),_=ah(!1),v;t[5]!==r||t[6]!==m||t[7]!==_?(v=m&&_?eme(r):r,t[5]=r,t[6]=m,t[7]=_,t[8]=v):v=t[8];let y=v,b=g?.allowedModelIds,x=m&&_,S;t[9]!==y||t[10]!==b||t[11]!==x?(S={additionalAvailableModels:b,enabled:x,hostId:y},t[9]=y,t[10]=b,t[11]=x,t[12]=S):S=t[12];let{data:C,status:w}=LD(S),T;t[13]!==g||t[14]!==m||t[15]!==p||t[16]!==_||t[17]!==C||t[18]!==i?(T=m&&_&&(p||i.modelSettings.isLoading||C==null||g==null||g.allowedModelIds.has(i.modelSettings.model)&&C.mo"
+    }
+  },
+  {
+    "path": "/webview/assets/ar-f7d28f20ceb7.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ar-fe7ef44bcf0f.js",
+    "hits": {
+      "memory_summary": "ttings.memory.toolAssistedSaveError\":`تعذّر حفظ تفضيل الذاكرة للمحادثات التي استُخدمت فيها أدوات`,\"settings.memory.unavailable\":`ذاكرة Codex غير متاحة على هذا الكمبيوتر`,\"settings.memory_summary.about_memory_dialog.description\":`يتذكر ChatGPT تلقائيًا معلومات مهمة عنك ويبقيها محدثة. تقدم صفحة الملخص هذه نظرة عامة موجزة على ما تم حفظه، وليست قائمة كاملة.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`حسنًا`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`تعرف على المزيد`,\"settings.memory_summa",
+      "AGENTS.md": "t\":`عرض المزيد من القوالب`,\"composer.imagePicker.previous\":`عرض القوالب السابقة`,\"composer.imageUploadFailed\":`تعذر تحميل الصورة`,\"composer.initSlashCommand.description\":`أنشئ ملف AGENTS.md يتضمن تعليمات لـ Codex`,\"composer.initSlashCommand.skippedToast\":`ملف AGENTS.md موجود هنا بالفعل. تم تخطي /init لتجنب الكتابة فوقه.`,\"composer.initSlashCommand.title\":`تهيئة`,\"composer.intelligenceDropdown.loadingModel\":`جارٍ تحميل النموذج…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {م"
+    }
+  },
+  {
+    "path": "/webview/assets/avatar-overlay-native-page-48cbc35fadc8.js",
+    "hits": {
+      "developer_instructions": "rationMode:u;await Ta({scope:n,startupAnalytics:P,activeCollaborationMode:i!=null&&!O?{mode:`default`,settings:{model:i.settings.model,reasoning_effort:i.settings.reasoning_effort,developer_instructions:null}}:i,activateRealtimeConversation:async(e,i)=>{if(f&&!T){if(T=await Vn(n,{hostId:x,conversationId:e}),V.current!==a)return`app_cancelled`;T&&q()}let c=m&&t.preferredPresentationSurface===`in-window`&&!n.get(vo,{hostId:x,threadId:e})?`main-thread`:t.preferredPresentationSurface;P.mark(l.CODEX_REALTIME_VOICE_STARTUP_PHASE_T"
+    }
+  },
+  {
+    "path": "/webview/assets/bg-747f9460b11a.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/bg-BG-df3aceac2d9f.js",
+    "hits": {
+      "memory_summary": "`Неуспешно запазване на настройката за памет от чатове, в които са използвани инструменти`,\"settings.memory.unavailable\":`Паметта на Codex не е налична на този компютър`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT автоматично запомня важна информация за Вас и я поддържа актуална. Тази страница с обобщение предоставя кратък преглед на запомнената информация, а не изчерпателен списък.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Разбрано`,\"settings.memory_summary.about_memory_dialog.lea",
+      "AGENTS.md": "agePicker.previous\":`Показване на предишните шаблони`,\"composer.imageUploadFailed\":`Грешка при качване на изображението`,\"composer.initSlashCommand.description\":`Създаване на файл AGENTS.md с инструкции за Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md вече съществува тук. Пропускам /init, за да не го презапиша`,\"composer.initSlashCommand.title\":`Инициализиране`,\"composer.intelligenceDropdown.loadingModel\":`Зареждане на модела…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, se"
+    }
+  },
+  {
+    "path": "/webview/assets/bn-75bcc5d14617.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/bn-BD-b89aa8450e00.js",
+    "hits": {
+      "memory_summary": "stedSaveError\":`টুল ব্যবহার করা চ্যাট থেকে স্মৃতি তৈরির পছন্দটি সেভ করা যায়নি`,\"settings.memory.unavailable\":`এই কম্পিউটারে কোডেক্সের স্মৃতি সুবিধা ব্যবহার করা যায় না`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT স্বয়ংক্রিয়ভাবে আপনার গুরুত্বপূর্ণ তথ্য মনে রাখে এবং সেগুলো হালনাগাদ রাখে। এই সারাংশ পৃষ্ঠাটি মনে রাখা তথ্যের সংক্ষিপ্ত বিবরণ—সম্পূর্ণ তালিকা নয়।`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`বুঝেছি`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`আরও জানুন",
+      "AGENTS.md": "imagePicker.previous\":`পূর্ববর্তী টেমপ্লেটগুলো দেখান`,\"composer.imageUploadFailed\":`ছবি আপলোড করা যায়নি`,\"composer.initSlashCommand.description\":`কোডেক্স-এর জন্য নির্দেশনাসহ একটি AGENTS.md ফাইল তৈরি করুন`,\"composer.initSlashCommand.skippedToast\":`এখানে AGENTS.md আগে থেকেই আছে। ওভাররাইট এড়াতে /init বাদ দেওয়া হচ্ছে।`,\"composer.initSlashCommand.title\":`ইনিট`,\"composer.intelligenceDropdown.loadingModel\":`মডেল লোড হচ্ছে…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {Persisten"
+    }
+  },
+  {
+    "path": "/webview/assets/bs-BA-ea3799baa604.js",
+    "hits": {
+      "memory_summary": "Error\":`Nije bilo moguće sačuvati postavku memorije za razgovore u kojima se koriste alati`,\"settings.memory.unavailable\":`Codex memorija nije dostupna na ovom računaru`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT automatski pamti važne informacije o vama i održava ih ažurnim. Ova stranica sažetka pruža kratak pregled zapamćenog — ne i potpunu listu.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Zatvori`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Saznajte više`,\"s",
+      "AGENTS.md": "`,\"composer.imagePicker.previous\":`Prikaži prethodne predloške`,\"composer.imageUploadFailed\":`Neuspjelo učitavanje slike`,\"composer.initSlashCommand.description\":`Kreiraj datoteku AGENTS.md s uputama za Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md već postoji ovdje. Preskačem /init da ga ne bih prepisao.`,\"composer.initSlashCommand.title\":`Inicijalizacija`,\"composer.intelligenceDropdown.loadingModel\":`Učitavanje modela…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, "
+    }
+  },
+  {
+    "path": "/webview/assets/bs-af6b3a3d20b5.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ca-ES-76c7ce54c90f.js",
+    "hits": {
+      "memory_summary": "aveError\":`No s'ha pogut desar la preferència de memòria assistida per eines`,\"settings.memory.unavailable\":`La memòria del Codex no està disponible en aquest ordinador`,\"settings.memory_summary.about_memory_dialog.description\":`El ChatGPT recorda automàticament informació important sobre tu i la manté actualitzada. Aquesta pàgina de resum ofereix una breu visió general del que s'ha recordat, no una llista completa.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Tanca`,\"settings.memory_summary.about_memory_di",
+      "AGENTS.md": "mposer.imagePicker.previous\":`Mostra les plantilles anteriors`,\"composer.imageUploadFailed\":`No s’ha pogut pujar la imatge`,\"composer.initSlashCommand.description\":`Crea un fitxer AGENTS.md amb instruccions per a Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ja existeix aquí. S'omet /init per evitar sobreescriure'l.`,\"composer.initSlashCommand.title\":`Inicialitza`,\"composer.intelligenceDropdown.loadingModel\":`S'està carregant el model…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersi"
+    }
+  },
+  {
+    "path": "/webview/assets/ca-fe8df8818824.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/code-review-a937b461a913.js",
+    "hits": {
+      "AGENTS.md": "epository Rule Attribution\n\nUse the root and scoped project instruction files applicable to changed files, respecting normal project-document precedence (\\`AGENTS.override.md\\`, \\`AGENTS.md\\`, then configured fallback filenames) and selecting at most one file per directory. Guidance may use headings, checklists, bullets, tables, or concise prose; do not require formal IDs or schemas. More-specific guidance wins on conflict, and user instructions about review scope or style take precedence.\n\nReview the diff independently and "
+    }
+  },
+  {
+    "path": "/webview/assets/content-e8408b370149.js",
+    "hits": {
+      "orchestrator_skills": "oid 0;r===`image`?d={...d,\"features.imagegenext\":!0,\"features.image_generation\":!0,\"features.omit_app_server_notification_media\":!1}:r===`visualization`&&Eg(t)&&(d={...d,\"features.orchestrator_skills\":!0});let p=h_({prompt:a,modelContextAttachments:v,callId:crypto.randomUUID()});y?.requestModel(s),y?.stage(`creating_task`);let b=await m(v_(e,t,{input:[p.input],responseItems:p.responseItems,turnTrigger:l,cwd:o.cwd,workspaceRoots:o.workspaceRoots,workspaceKind:`projectless`,projectlessOutputDirectory:o.projectlessOutputDirecto",
+      "developer_instructions": "eKind:`projectless`,projectlessOutputDirectory:o.projectlessOutputDirectory,collaborationMode:c?null:{mode:`default`,settings:{model:s.model??eY,reasoning_effort:s.reasoningEffort,developer_instructions:null}},serviceTier:s.serviceTier,useAppServerPermissionDefault:!0,sideConversation:{parentNavigationPath:`/space/${n}`},memoryPreferences:{generateMemories:!1,useMemories:!1},additionalDeveloperInstructions:i,config:d},{beforeFirstTurn:async({conversationId:t})=>{if(y?.stage(`creating_task`,t),w=t,S.throwIfAborted(),u?.(),e.g"
+    }
+  },
+  {
+    "path": "/webview/assets/cs-2ba3382c25b3.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/cs-CZ-8229134e5ba2.js",
+    "hits": {
+      "memory_summary": "AssistedSaveError\":`Nastavení paměti pro chaty s použitím nástrojů se nepodařilo uložit.`,\"settings.memory.unavailable\":`Paměť Codexu není k dispozici na tomto počítači`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT si automaticky pamatuje důležité informace o tobě a průběžně je aktualizuje. Tato stránka nabízí stručný přehled zapamatovaných informací – nejde o úplný seznam.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Rozumím`,\"settings.memory_summary.about_memory_dialog.learn_more_but",
+      "AGENTS.md": "`,\"composer.imagePicker.previous\":`Zobrazit předchozí šablony`,\"composer.imageUploadFailed\":`Obrázek se nepodařilo nahrát`,\"composer.initSlashCommand.description\":`Vytvořit soubor AGENTS.md s pokyny pro Codex`,\"composer.initSlashCommand.skippedToast\":`Soubor AGENTS.md zde už existuje. Přeskakuji /init, aby nedošlo k jeho přepsání.`,\"composer.initSlashCommand.title\":`Inicializovat`,\"composer.intelligenceDropdown.loadingModel\":`Načítání modelu…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent,"
+    }
+  },
+  {
+    "path": "/webview/assets/da-DK-c0d2490249f1.js",
+    "hits": {
+      "memory_summary": "istedSaveError\":`Kunne ikke gemme indstillingen for værktøjsassisteret hukommelse`,\"settings.memory.unavailable\":`Codex-hukommelse er ikke tilgængelig på denne computer`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT husker automatisk vigtige oplysninger om dig og holder dem opdateret. Denne oversigtsside giver et kort overblik over, hvad der er blevet husket – ikke en komplet liste.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Forstået`,\"settings.memory_summary.about_memory_dialog.learn",
+      "AGENTS.md": "kabeloner`,\"composer.imagePicker.previous\":`Vis tidligere skabeloner`,\"composer.imageUploadFailed\":`Billedet kunne ikke uploades`,\"composer.initSlashCommand.description\":`Opret en AGENTS.md-fil med instruktioner til Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md findes allerede her. Springer /init over for at undgå at overskrive den.`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Indlæser model…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersis"
+    }
+  },
+  {
+    "path": "/webview/assets/da-f1d24b05ca3e.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/data-controls-b2791431d90a.js",
+    "hits": {
+      "isDurable": "[27]=W,t[28]=F,t[29]=C,t[30]=ve):ve=t[30],(0,Q.jsx)(wn,{archivedChats:U,backSlot:n,projects:me,hostId:a,localChatsAvailable:u,isLocalArchiveFetching:u&&B,isLocalArchiveError:u&&fe,isDurableArchiveFetching:u&&b[1]!=null&&(b[1].isFetching||v===`connecting`||v===`restarting`),isDurableArchiveError:u&&b[1]!=null&&(b[1].isError||v===`disconnected`||v===`error`),onRetryLocalArchive:K,onRetryDurableArchive:q,hasNextPage:W||G,isLoading:U.length===0&&(E||A&&I||a===`local`&&z),isFetchingNextPage:O||A&&ne,isError:U.length===0&&(x==null"
+    }
+  },
+  {
+    "path": "/webview/assets/de-DE-4d026643adb8.js",
+    "hits": {
+      "memory_summary": "für Erinnerungen aus toolgestützten Chats konnte nicht gespeichert werden.`,\"settings.memory.unavailable\":`Die Codex-Erinnerung ist auf diesem Computer nicht verfügbar.`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT merkt sich automatisch wichtige Informationen über dich und hält sie auf dem neuesten Stand. Diese Zusammenfassungsseite gibt einen kurzen Überblick über die gespeicherten Erinnerungen\\xA0–\\xA0keine vollständige Liste.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Verstanden`",
+      "AGENTS.md": "oser.imagePicker.previous\":`Vorherige Vorlagen anzeigen`,\"composer.imageUploadFailed\":`Bild konnte nicht hochgeladen werden`,\"composer.initSlashCommand.description\":`Erstelle eine AGENTS.md-Datei mit Anweisungen für Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ist hier bereits vorhanden. /init wird übersprungen, um die Datei nicht zu überschreiben.`,\"composer.initSlashCommand.title\":`Initialisieren`,\"composer.intelligenceDropdown.loadingModel\":`Modell wird geladen…`,\"composer.intelligenceDropdown.lockedModel.ef"
+    }
+  },
+  {
+    "path": "/webview/assets/de-a857a6bad716.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/el-7c3f3d1e1689.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/el-GR-7b9348755048.js",
+    "hits": {
+      "memory_summary": "τή η αποθήκευση της προτίμησης για μνήμη από συνομιλίες με χρήση εργαλείων`,\"settings.memory.unavailable\":`Η μνήμη του Codex δεν είναι διαθέσιμη σε αυτόν τον υπολογιστή`,\"settings.memory_summary.about_memory_dialog.description\":`Το ChatGPT θυμάται αυτόματα σημαντικές πληροφορίες για εσάς και τις διατηρεί ενημερωμένες. Αυτή η σελίδα σύνοψης παρέχει μια σύντομη επισκόπηση όσων έχουν απομνημονευτεί — όχι μια πλήρη λίστα.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Το κατάλαβα`,\"settings.memory_summary.about_m",
+      "AGENTS.md": "mposer.imagePicker.previous\":`Εμφάνιση προηγούμενων προτύπων`,\"composer.imageUploadFailed\":`Αποτυχία αποστολής εικόνας`,\"composer.initSlashCommand.description\":`Δημιουργία αρχείου AGENTS.md με οδηγίες για το Codex`,\"composer.initSlashCommand.skippedToast\":`Το AGENTS.md υπάρχει ήδη εδώ. Παραλείπεται το /init για να μην αντικατασταθεί.`,\"composer.initSlashCommand.title\":`Αρχικοποίηση`,\"composer.intelligenceDropdown.loadingModel\":`Φόρτωση μοντέλου…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersiste"
+    }
+  },
+  {
+    "path": "/webview/assets/es-419-aa620a27dd7f.js",
+    "hits": {
+      "memory_summary": "ror\":`No se pudo guardar la preferencia de memoria asistida por herramientas`,\"settings.memory.unavailable\":`La memoria de Codex no está disponible en esta computadora.`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT recuerda automáticamente información importante sobre ti y la mantiene actualizada. Esta página de resumen ofrece un breve panorama de lo que recuerda, no una lista completa.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Entendido`,\"settings.memory_summary.about_memory_dialog",
+      "AGENTS.md": "`,\"composer.imagePicker.previous\":`Mostrar plantillas anteriores`,\"composer.imageUploadFailed\":`Error al cargar la imagen`,\"composer.initSlashCommand.description\":`Crea un archivo AGENTS.md con instrucciones para Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ya existe aquí. Se omite /init para evitar sobrescribirlo`,\"composer.initSlashCommand.title\":`Inicializar`,\"composer.intelligenceDropdown.loadingModel\":`Cargando modelo…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, sele"
+    }
+  },
+  {
+    "path": "/webview/assets/es-58648dff3bda.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/es-ES-3b41134a612b.js",
+    "hits": {
+      "memory_summary": "r\":`No se ha podido guardar la preferencia de memoria asistida por herramientas`,\"settings.memory.unavailable\":`La memoria de Codex no está disponible en este ordenador`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT recuerda automáticamente información importante sobre ti y la mantiene actualizada. Esta página de resumen ofrece una breve visión general de lo que recuerda, no una lista completa.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Entendido`,\"settings.memory_summary.about_memory",
+      "AGENTS.md": "ker.previous\":`Mostrar plantillas anteriores`,\"composer.imageUploadFailed\":`Se ha producido un error al cargar la imagen`,\"composer.initSlashCommand.description\":`Crear un archivo AGENTS.md con instrucciones para Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ya existe aquí. Se omite /init para no sobrescribirlo`,\"composer.initSlashCommand.title\":`Iniciar`,\"composer.intelligenceDropdown.loadingModel\":`Cargando modelo…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true"
+    }
+  },
+  {
+    "path": "/webview/assets/es-ES-8eb0ddf5d6f6.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/et-EE-49430609c520.js",
+    "hits": {
+      "memory_summary": "toolAssistedSaveError\":`Tööriistu kasutavate vestluste mälu eelistust ei õnnestunud salvestada.`,\"settings.memory.unavailable\":`Codexi mälu pole selles arvutis saadaval`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT jätab sinu kohta olulise teabe automaatselt meelde ja hoiab seda ajakohasena. See kokkuvõtteleht annab lühiülevaate meelde jäetud teabest, mitte täieliku loendi.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Sain aru`,\"settings.memory_summary.about_memory_dialog.learn_more_bu",
+      "AGENTS.md": ",\"composer.imagePicker.previous\":`Kuva eelmisi malle`,\"composer.imageUploadFailed\":`Pildi üles laadimine nurjus`,\"composer.initSlashCommand.description\":`Loo Codexi juhistega fail AGENTS.md`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md on siin juba olemas. Ülekirjutamise vältimiseks jätan /init vahele.`,\"composer.initSlashCommand.title\":`Algata`,\"composer.intelligenceDropdown.loadingModel\":`Mudeli laadimine…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {Muud arutlust"
+    }
+  },
+  {
+    "path": "/webview/assets/et-e1fd7432010f.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/fa-2539ae3ba40a.js",
+    "hits": {
+      "memory_summary": "لاش مجدد`,\"settings.memory.toolAssistedSaveError\":`تنظیم برگزیدهٔ حافظه با کمک ابزار ذخیره نشد.`,\"settings.memory.unavailable\":`حافظهٔ Codex در این رایانه در دسترس نیست`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT اطلاعات مهم درباره شما را به‌صورت خودکار به خاطر می‌سپارد و به‌روز نگه می‌دارد. این صفحهٔ خلاصه مروری کوتاه بر موارد به‌خاطرسپرده‌شده است، نه فهرستی کامل.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`متوجه شدم`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":",
+      "AGENTS.md": "ایش قالب‌های بیشتر`,\"composer.imagePicker.previous\":`نمایش قالب‌های قبلی`,\"composer.imageUploadFailed\":`بارگذاری تصویر ناموفق بود`,\"composer.initSlashCommand.description\":`یک فایل AGENTS.md با دستورالعمل‌ها برای Codex ایجاد کنید`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md از قبل اینجا وجود دارد. برای جلوگیری از بازنویسی آن، /init اجرا نشد`,\"composer.initSlashCommand.title\":`راه‌اندازی اولیه`,\"composer.intelligenceDropdown.loadingModel\":`در حال بارگیری مدل…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2"
+    }
+  },
+  {
+    "path": "/webview/assets/fi-353c07f4ce47.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/fi-FI-8605a6eecd27.js",
+    "hits": {
+      "memory_summary": "istedSaveError\":`Työkaluavusteisen muistin asetuksen tallentaminen ei onnistunut`,\"settings.memory.unavailable\":`Codexin muisti ei ole käytettävissä tällä tietokoneella`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT muistaa automaattisesti tärkeitä tietoja sinusta ja pitää ne ajan tasalla. Tällä yhteenvetosivulla näet lyhyen yhteenvedon siitä, mitä se muistaa. Tämä ei ole kuitenkaan täydellinen luettelo.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Selvä`,\"settings.memory_summary.about_",
+      "AGENTS.md": " lisää malleja`,\"composer.imagePicker.previous\":`Näytä edelliset mallit`,\"composer.imageUploadFailed\":`Kuvan lähettäminen epäonnistui`,\"composer.initSlashCommand.description\":`Luo AGENTS.md-tiedosto Codexin ohjeilla`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md on jo täällä. /init ohitetaan, jotta sitä ei korvata.`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Ladataan mallia…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {Muut"
+    }
+  },
+  {
+    "path": "/webview/assets/fr-7deb250f3ee4.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/fr-CA-8d2cba4afcfd.js",
+    "hits": {
+      "memory_summary": "gistrer la préférence de mémoire pour les conversations utilisant des outils`,\"settings.memory.unavailable\":`La mémoire de Codex n’est pas disponible sur cet ordinateur`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT mémorise automatiquement les renseignements importants à votre sujet et les tient à jour. Cette page de résumé donne un bref aperçu de ce qui a été mémorisé — il ne s’agit pas d’une liste complète.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`J’ai compris`,\"settings.memory_s",
+      "AGENTS.md": ".imagePicker.previous\":`Afficher les modèles précédents`,\"composer.imageUploadFailed\":`Échec du téléversement de l’image`,\"composer.initSlashCommand.description\":`Créer un fichier AGENTS.md avec des instructions pour Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md existe déjà ici. /init ignoré pour éviter de l’écraser.`,\"composer.initSlashCommand.title\":`Initialiser`,\"composer.intelligenceDropdown.loadingModel\":`Chargement du modèle…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersisten"
+    }
+  },
+  {
+    "path": "/webview/assets/fr-CA-bdd75cfab42f.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/fr-FR-7916989b44a3.js",
+    "hits": {
+      "memory_summary": "gistrer la préférence de mémoire pour les conversations utilisant des outils`,\"settings.memory.unavailable\":`La mémoire de Codex n’est pas disponible sur cet ordinateur`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT mémorise automatiquement les informations importantes vous concernant et les tient à jour. Cette page de résumé donne un bref aperçu de ce qui a été mémorisé, pas une liste exhaustive.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Compris`,\"settings.memory_summary.about_memor",
+      "AGENTS.md": "r.imagePicker.previous\":`Afficher les templates précédents`,\"composer.imageUploadFailed\":`Échec du chargement de l’image`,\"composer.initSlashCommand.description\":`Créer un fichier AGENTS.md avec des instructions pour Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md existe déjà ici. La commande /init est ignorée pour éviter de l’écraser.`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Chargement du modèle…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{support"
+    }
+  },
+  {
+    "path": "/webview/assets/gu-IN-9903f3eef63b.js",
+    "hits": {
+      "memory_summary": "gs.memory.toolAssistedSaveError\":`ટૂલની સહાયથી બનતી મેમરી માટેની પસંદગી સાચવવાનું શક્ય બન્યું નહીં`,\"settings.memory.unavailable\":`આ કમ્પ્યુટર પર Codex મેમરી ઉપલબ્ધ નથી`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT આપમેળે તમારા વિશેની મહત્ત્વપૂર્ણ માહિતી યાદ રાખે છે અને તેને અદ્યતન રાખે છે. સારાંશ દર્શાવતું આ પેજ યાદ રખાયેલી માહિતીની ટૂંકી ઝાંખી છે, સંપૂર્ણ સૂચિ નથી.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`સમજાઈ ગયું`,\"settings.memory_summary.about_memory_dialog.learn_more_button\"",
+      "AGENTS.md": "poser.imagePicker.previous\":`પાછલા ટેમ્પ્લેટ્સ બતાવો`,\"composer.imageUploadFailed\":`છબી અપલોડ કરવામાં નિષ્ફળ રહ્યા`,\"composer.initSlashCommand.description\":`Codex માટે સૂચનાઓ સાથે AGENTS.md ફાઇલ બનાવો`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md અહીં પહેલેથી જ છે. તેને ઓવરરાઇટથી બચવા છોડી/init રહ્યા છીએ`,\"composer.initSlashCommand.title\":`આરંભ`,\"composer.intelligenceDropdown.loadingModel\":`મોડેલ લોડ થઈ રહ્યું છે…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {પર્સિસ્"
+    }
+  },
+  {
+    "path": "/webview/assets/gu-b56b01b4af67.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/handoff-f31b254c8c0a.js",
+    "hits": {
+      "isDurable": "handoff`}),u()&&q(e,{...l,phase:`submitted`});else{if(i.kind!==`codex`)throw Error(`Native publishing requires a native source chat`);let t=se({context:b,isRemoteHost:l.hostId!==d,isDurableThread:o,callId:crypto.randomUUID()}),r=S(i.threadId),s=e.get(Ce,{hostId:i.hostId,threadId:r}),c=await De({scope:e,sourceConversationId:r,hostId:l.hostId,parentNavigationPath:Qe(r,i.hostId),collaborationMode:s==null?null:{...s,mode:`default`},input:t.input,attachments:t.attachments,responseItems:t.responseItems,turnTrigger:`visualization_s"
+    }
+  },
+  {
+    "path": "/webview/assets/hi-IN-7c264b3984a8.js",
+    "hits": {
+      "memory_summary": "sistedSaveError\":`टूल का इस्तेमाल करने वाली चैट से मेमोरी बनाने की प्राथमिकता सेव नहीं हो सकी`,\"settings.memory.unavailable\":`इस कंप्यूटर पर Codex मेमोरी उपलब्ध नहीं है`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT आपके बारे में अहम जानकारी अपने आप याद रखता है और उसे अपडेट करता रहता है. यह सारांश पेज इस बात की एक छोटी सी झलक है कि क्या-क्या याद रखा गया है — यह पूरी लिस्ट नहीं है.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`ठीक है`,\"settings.memory_summary.about_memory_dialog.learn_mor",
+      "AGENTS.md": "poser.imagePicker.previous\":`पिछले टेम्पलेट दिखाएँ`,\"composer.imageUploadFailed\":`इमेज अपलोड नहीं कर पाए`,\"composer.initSlashCommand.description\":`Codex के लिए निर्देशों के साथ एक AGENTS.md फ़ाइल बनाएँ`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md यहाँ पहले से मौजूद है। इसे ओवरराइट होने से बचाने के लिए /init स्किप किया जा रहा है`,\"composer.initSlashCommand.title\":`आरंभ`,\"composer.intelligenceDropdown.loadingModel\":`मॉडल लोड हो रहा है…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, "
+    }
+  },
+  {
+    "path": "/webview/assets/hi-f6e0e0c7e25d.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/hr-864a1e442f5f.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/hr-HR-b4d6566468c5.js",
+    "hits": {
+      "memory_summary": "veError\":`Nije moguće spremiti postavku memorije za razgovore u kojima se koriste alati`,\"settings.memory.unavailable\":`Memorija za Codex nije dostupna na ovom računalu`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT automatski pamti važne informacije o vama i održava ih ažurnima. Ova stranica sažetka kratak je pregled onoga što je zapamćeno, a ne cijeli popis.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Razumijem`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Saznajt",
+      "AGENTS.md": "\"composer.imagePicker.previous\":`Prikaži prethodne predloške`,\"composer.imageUploadFailed\":`Neuspješno učitavanje slike`,\"composer.initSlashCommand.description\":`Izradite datoteku AGENTS.md s uputama za Codex`,\"composer.initSlashCommand.skippedToast\":`Datoteka AGENTS.md ovdje već postoji. Preskače se /init kako se ne bi prebrisala`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Učitavanje modela…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select"
+    }
+  },
+  {
+    "path": "/webview/assets/hu-9c346f6b0b32.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/hu-HU-752fdfa3d12a.js",
+    "hits": {
+      "memory_summary": "nteni, hogy létrehozhatók-e emlékek az eszközhasználattal járó beszélgetésekből`,\"settings.memory.unavailable\":`Ezen a számítógépen nem érhető el a Codex emlékfunkciója`,\"settings.memory_summary.about_memory_dialog.description\":`A ChatGPT automatikusan megjegyzi és naprakészen tartja a veled kapcsolatos fontos információkat. Ez az összefoglaló oldal rövid áttekintést ad a megjegyzett információkról, nem pedig teljes listát.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Értem`,\"settings.memory_summary.about_m",
+      "AGENTS.md": "omposer.imagePicker.previous\":`Előző sablonok megjelenítése`,\"composer.imageUploadFailed\":`Nem sikerült feltölteni a képet`,\"composer.initSlashCommand.description\":`Hozz létre egy AGENTS.md fájlt a Codexnek szóló utasításokkal`,\"composer.initSlashCommand.skippedToast\":`Itt már létezik az AGENTS.md. Kihagyjuk az /init parancsot, nehogy felülírjuk.`,\"composer.initSlashCommand.title\":`Inicializálás`,\"composer.intelligenceDropdown.loadingModel\":`Modell betöltése folyamatban…`,\"composer.intelligenceDropdown.lockedModel.effortTool"
+    }
+  },
+  {
+    "path": "/webview/assets/hy-AM-2509892aa721.js",
+    "hits": {
+      "memory_summary": "eError\":`Չհաջողվեց պահել գործիքների օգնությամբ հիշողություններ ստեղծելու կարգավորումը`,\"settings.memory.unavailable\":`Codex-ի հիշողությունը հասանելի չէ այս համակարգչում`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT-ն ավտոմատ կերպով հիշում է ձեր մասին կարևոր տեղեկությունները և թարմացնում դրանք։ Այս ամփոփման էջը հիշվածի համառոտ ակնարկն է, ոչ թե ամբողջական ցանկը։`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Պարզ է`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Իմանալ ավ",
+      "AGENTS.md": "ուշներ`,\"composer.imagePicker.previous\":`Ցույց տալ նախորդ ձևանմուշները`,\"composer.imageUploadFailed\":`Չհաջողվեց վերբեռնել պատկերը`,\"composer.initSlashCommand.description\":`Ստեղծել AGENTS.md ֆայլ՝ Codex-ի հրահանգներով`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md-ն այստեղ արդեն կա։ /init-ը բաց է թողնվում՝ վրայից չգրելու համար`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Մոդելը բեռնվում է…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, selec"
+    }
+  },
+  {
+    "path": "/webview/assets/hy-a889f7150b95.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/id-ID-564fbe562a64.js",
+    "hits": {
+      "memory_summary": "tings.memory.toolAssistedSaveError\":`Tidak dapat menyimpan preferensi memori berbantuan alat`,\"settings.memory.unavailable\":`Memori Codex tidak tersedia di komputer ini`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT secara otomatis mengingat informasi penting tentang Anda dan terus memperbaruinya. Halaman ringkasan ini memberikan gambaran singkat tentang apa yang telah diingat—bukan daftar lengkap.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Mengerti`,\"settings.memory_summary.about_mem",
+      "AGENTS.md": "t lainnya`,\"composer.imagePicker.previous\":`Tampilkan templat sebelumnya`,\"composer.imageUploadFailed\":`Gagal mengunggah gambar`,\"composer.initSlashCommand.description\":`Buat file AGENTS.md dengan instruksi untuk Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md sudah ada di sini. Melewati /init agar tidak menimpanya.`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Memuat model…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {T"
+    }
+  },
+  {
+    "path": "/webview/assets/id-ID-8c0c59f2df94.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/is-IS-f3b504501ec6.js",
+    "hits": {
+      "memory_summary": "veError\":`Ekki tókst að vista stillinguna fyrir minni úr spjöllum þar sem verkfæri voru notuð`,\"settings.memory.unavailable\":`Minni Codex er ekki í boði á þessari tölvu`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT man sjálfkrafa mikilvægar upplýsingar um þig og heldur þeim uppfærðum. Þessi yfirlitssíða gefur stutt yfirlit yfir það sem hefur verið munað og er ekki tæmandi listi.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Loka`,\"settings.memory_summary.about_memory_dialog.learn_more_b",
+      "AGENTS.md": " fleiri sniðmát`,\"composer.imagePicker.previous\":`Sýna fyrri sniðmát`,\"composer.imageUploadFailed\":`Ekki tókst að hlaða upp mynd`,\"composer.initSlashCommand.description\":`Búðu til AGENTS.md-skrá með leiðbeiningum fyrir Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md er þegar til hér. Sleppi /init til að forðast að skrifa yfir það.`,\"composer.initSlashCommand.title\":`Frumstilla`,\"composer.intelligenceDropdown.loadingModel\":`Hleður líkani …`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPers"
+    }
+  },
+  {
+    "path": "/webview/assets/is-eb8e0e86102f.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/it-IT-83d894af2cf3.js",
+    "hits": {
+      "memory_summary": "Error\":`Impossibile salvare la preferenza per la memoria assistita da strumenti`,\"settings.memory.unavailable\":`La memoria di Codex non è disponibile su questo computer`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT ricorda automaticamente le informazioni importanti su di te e le mantiene aggiornate. Questa pagina di riepilogo offre una breve panoramica di ciò che è stato ricordato, non un elenco completo.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Ho capito`,\"settings.memory_summary.",
+      "AGENTS.md": ",\"composer.imagePicker.previous\":`Mostra i modelli precedenti`,\"composer.imageUploadFailed\":`Impossibile caricare l'immagine`,\"composer.initSlashCommand.description\":`Crea un file AGENTS.md con istruzioni per Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md esiste già qui. /init verrà ignorato per evitare di sovrascriverlo`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Caricamento del modello…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent"
+    }
+  },
+  {
+    "path": "/webview/assets/it-a193782dee59.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ja-74bdb514a625.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ja-JP-c6ed19e0cb74.js",
+    "hits": {
+      "memory_summary": ",\"settings.memory.retry\":`再試行`,\"settings.memory.toolAssistedSaveError\":`ツールを使用したチャットからのメモリ作成設定を保存できませんでした`,\"settings.memory.unavailable\":`このコンピューターでは Codex のメモリを利用できません`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPTは、あなたに関する重要な情報を自動で記憶し、最新の状態に保ちます。この概要ページでは、記憶された内容の一部を簡単に確認できます。完全な一覧ではありません。`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`了解`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`詳細を見る`,\"settings.memory_summary.about_memory_dialog.title\":`メモリについて`,\"settings.memor",
+      "AGENTS.md": "Picker.next\":`テンプレートをもっと表示`,\"composer.imagePicker.previous\":`前のテンプレートを表示`,\"composer.imageUploadFailed\":`画像をアップロードできませんでした`,\"composer.initSlashCommand.description\":`Codex 用の指示を記載した AGENTS.md ファイルを作成します`,\"composer.initSlashCommand.skippedToast\":`ここにはすでに AGENTS.md があります。上書きを避けるため、/init はスキップします。`,\"composer.initSlashCommand.title\":`初期化`,\"composer.intelligenceDropdown.loadingModel\":`モデルを読み込み中…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {パーシステント以外の推論レベルは、このエージェントには影響しません} other"
+    }
+  },
+  {
+    "path": "/webview/assets/ka-GE-119724032624.js",
+    "hits": {
+      "memory_summary": "ენებით ჩატარებული ჩატებიდან მეხსიერების შექმნის პარამეტრის შენახვა ვერ მოხერხდა`,\"settings.memory.unavailable\":`ამ კომპიუტერზე Codex-ის მეხსიერება ხელმისაწვდომი არ არის`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT ავტომატურად იმახსოვრებს თქვენ შესახებ მნიშვნელოვან ინფორმაციას და მუდმივად აახლებს მას. შეჯამების ეს გვერდი დამახსოვრებული ინფორმაციის მოკლე მიმოხილვაა და არა სრული სია.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`გასაგებია`,\"settings.memory_summary.about_memory_dialog.lear",
+      "AGENTS.md": "ი შაბლონის ჩვენება`,\"composer.imagePicker.previous\":`წინა შაბლონების ჩვენება`,\"composer.imageUploadFailed\":`სურათის ატვირთვა ვერ მოხერხდა`,\"composer.initSlashCommand.description\":`AGENTS.md ფაილის Codex-ისთვის განკუთვნილი ინსტრუქციებით შექმნა`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md აქ უკვე არსებობს. გადაწერის თავიდან ასაცილებლად /init გამოტოვებულია`,\"composer.initSlashCommand.title\":`ინიციალიზაცია`,\"composer.intelligenceDropdown.loadingModel\":`მოდელი იტვირთება…`,\"composer.intelligenceDropdown.lockedModel.effortT"
+    }
+  },
+  {
+    "path": "/webview/assets/ka-f8b0228f14f3.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/kk-137cc3bc722f.js",
+    "hits": {
+      "memory_summary": ".memory.toolAssistedSaveError\":`Құралдар көмегімен жад жасау параметрін сақтау мүмкін болмады`,\"settings.memory.unavailable\":`Бұл компьютерде Codex жады қолжетімді емес`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT сіз туралы маңызды ақпаратты автоматты түрде есте сақтап, жаңартып отырады. Бұл қорытынды беті — есте сақталған ақпаратқа қысқаша шолу ғана, толық тізім емес.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Түсіндім`,\"settings.memory_summary.about_memory_dialog.learn_more_butto",
+      "AGENTS.md": "composer.imagePicker.previous\":`Алдыңғы үлгілерді көрсету`,\"composer.imageUploadFailed\":`Сурет жүктеп салынбады`,\"composer.initSlashCommand.description\":`Codex үшін нұсқаулары бар AGENTS.md файлын жасау`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md мұнда бұрыннан бар. Үстінен жазбау үшін /init іске қосылмады`,\"composer.initSlashCommand.title\":`Инициализация`,\"composer.intelligenceDropdown.loadingModel\":`Модель жүктелуде…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {"
+    }
+  },
+  {
+    "path": "/webview/assets/kk-60db6cea3c7b.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/kn-IN-4441ae301458.js",
+    "hits": {
+      "memory_summary": "ತ್ನಿಸಿ`,\"settings.memory.toolAssistedSaveError\":`ಪರಿಕರಗಳ ನೆರವಿನ ಮೆಮೊರಿ ಆದ್ಯತೆಯನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ`,\"settings.memory.unavailable\":`ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ Codex ಮೆಮೊರಿ ಲಭ್ಯವಿಲ್ಲ`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT ನಿಮ್ಮ ಬಗ್ಗೆ ಪ್ರಮುಖ ಮಾಹಿತಿಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನೆನಪಿಟ್ಟುಕೊಂಡು, ಅದನ್ನು ಅಪ್‌ ಟು ಡೇಟ್ ಆಗಿರಿಸುತ್ತದೆ. ಈ ಸಾರಾಂಶ ಪುಟವು ನೆನಪಿಟ್ಟುಕೊಂಡಿರುವ ಮಾಹಿತಿಯ ಸಂಕ್ಷಿಪ್ತ ಅವಲೋಕನ ಮಾತ್ರ — ಸಂಪೂರ್ಣ ಪಟ್ಟಿಯಲ್ಲ.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`ಅರ್ಥವಾಯಿತು`,\"settings.memory_summary.about_memory",
+      "AGENTS.md": "r.imagePicker.previous\":`ಹಿಂದಿನ ಟೆಂಪ್ಲೇಟ್‌ಗಳನ್ನು ತೋರಿಸಿ`,\"composer.imageUploadFailed\":`ಇಮೇಜ್ ಅಪ್ಲೋಡ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ`,\"composer.initSlashCommand.description\":`Codex ಗಾಗಿ ಸೂಚನೆಗಳಿರುವ AGENTS.md ಫೈಲ್ ರಚಿಸಿ`,\"composer.initSlashCommand.skippedToast\":`ಇಲ್ಲಿ AGENTS.md ಈಗಾಗಲೇ ಇದೆ. ಅದನ್ನು ಓವರ್‌ರೈಟ್ ಆಗದಂತೆ /init ಅನ್ನು ಸ್ಕಿಪ್ ಮಾಡಲಾಗುತ್ತಿದೆ`,\"composer.initSlashCommand.title\":`ಪ್ರಾರಂಭಿಸು`,\"composer.intelligenceDropdown.loadingModel\":`ಮಾದರಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPers"
+    }
+  },
+  {
+    "path": "/webview/assets/kn-d53483ac36e6.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ko-968eacb21091.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ko-KR-8a007bddadf3.js",
+    "hits": {
+      "memory_summary": "settings.memory.retry\":`다시 시도`,\"settings.memory.toolAssistedSaveError\":`도구를 사용한 대화의 메모리 생성 설정을 저장하지 못했습니다`,\"settings.memory.unavailable\":`이 컴퓨터에서는 Codex 메모리를 사용할 수 없습니다`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT는 사용자에 관한 중요한 정보를 자동으로 기억하고 최신 상태로 유지합니다. 이 요약 페이지는 기억된 내용을 간략히 보여주며, 전체 목록은 아닙니다.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`확인`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`자세히 알아보기`,\"settings.memory_summary.about_memory_dialog.title\":`메모리 정보`,\"setting",
+      "AGENTS.md": "ser.imagePicker.next\":`템플릿 더 보기`,\"composer.imagePicker.previous\":`이전 템플릿 보기`,\"composer.imageUploadFailed\":`이미지를 업로드하지 못했습니다`,\"composer.initSlashCommand.description\":`Codex용 지침이 담긴 AGENTS.md 파일을 작성합니다`,\"composer.initSlashCommand.skippedToast\":`여기에는 AGENTS.md가 이미 있습니다. 덮어쓰지 않도록 /init을 건너뜁니다.`,\"composer.initSlashCommand.title\":`초기화`,\"composer.intelligenceDropdown.loadingModel\":`모델 불러오는 중…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {Persistent 외의 추론 수준은 이 에이전트에 영향을 주지 않습니다} o"
+    }
+  },
+  {
+    "path": "/webview/assets/local-conversation-thread-8fc19d13d0c3.js",
+    "hits": {
+      "developer_instructions": "ll}catch(e){return Un.warning(`Failed to refresh environments after setup`,{safe:{},sensitive:{error:e}}),null}},b=e.get(Fu,a),x=b==null?null:{...b,mode:Ud,settings:{...b.settings,developer_instructions:null}},S=Ac(e,i,{collaborationMode:x,cwd:o,displayTitle:d,threadSource:`local_environment_configuration`,hostId:n,intl:s,sourceConversationId:a,onDiscard:t=>{if(f=!t,y(),!t){e.get(hn).danger(s.formatMessage({id:`environmentSetup.panel.cleanupError`,defaultMessage:`Failed to stop environment setup. Restart Codex before trying ",
+      "AGENTS.md": "}if(n==null)return;let r=`sidechat:${n}`,i=Gp(e,r);i!=null&&nl(e,i,r)}function kx(e){return`Create a Codex local environment for this repository at ${e}.\n\nInspect the repository's AGENTS.md files, development documentation, manifests, scripts, CI configuration, and existing Codex hooks before editing. Create a version 1 TOML environment with a clear project name, an idempotent non-interactive setup script for a fresh worktree, and a small set of useful actions backed by commands that actually exist.\n\nUse the repository's pac"
+    }
+  },
+  {
+    "path": "/webview/assets/lt-82aa12ae27a1.js",
+    "hits": {
+      "memory_summary": "p_editing:tm,memory_settings_learn_more:nm,memory_settings_legacy_memory_footer:rm,memory_settings_load_error_message:im,memory_settings_memory_in_search_footer:am,memory_settings_memory_summary:om,memory_settings_nickname_placeholder:sm,memory_settings_nickname_title:cm,memory_settings_occupation_placeholder:lm,memory_settings_occupation_title:um,memory_settings_ok:dm,memory_settings_reference_chat_history:fm,memory_settings_reference_chat_history_footer:pm,memory_settings_reference_saved_memories:mm,memory_settings_retry:h"
+    }
+  },
+  {
+    "path": "/webview/assets/lt-d15700cb7f25.js",
+    "hits": {
+      "memory_summary": "epavyko išsaugoti nuostatos dėl atminties kūrimo iš pokalbių, kuriuose naudoti įrankiai`,\"settings.memory.unavailable\":`Šiame kompiuteryje „Codex“ atmintis nepasiekiama`,\"settings.memory_summary.about_memory_dialog.description\":`„ChatGPT“ automatiškai įsimena svarbią informaciją apie jus ir ją atnaujina. Šiame santraukos puslapyje trumpai apžvelgiama, kas įsiminta, tačiau tai nėra visas sąrašas.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Supratau`,\"settings.memory_summary.about_memory_dialog.learn_more_bu",
+      "AGENTS.md": "au šablonų`,\"composer.imagePicker.previous\":`Rodyti ankstesnius šablonus`,\"composer.imageUploadFailed\":`Nepavyko įkelti vaizdo`,\"composer.initSlashCommand.description\":`Sukurkite „AGENTS.md“ failą su „Codex“ skirtomis instrukcijomis`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md čia jau yra. /init praleidžiama, kad jis nebūtų perrašytas.`,\"composer.initSlashCommand.title\":`Pradėti`,\"composer.intelligenceDropdown.loadingModel\":`Įkeliamas modelis…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPe"
+    }
+  },
+  {
+    "path": "/webview/assets/lv-366bd94d70cf.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/lv-LV-b1fedc796c65.js",
+    "hits": {
+      "memory_summary": "ttings.memory.toolAssistedSaveError\":`Neizdevās saglabāt ar rīkiem atbalstītas atmiņas iestatījumu`,\"settings.memory.unavailable\":`Codex atmiņa šajā datorā nav pieejama`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT automātiski atceras svarīgu informāciju par tevi un uztur to aktuālu. Šī kopsavilkuma lapa sniedz īsu pārskatu par to, kas ir saglabāts atmiņā, — tas nav pilnīgs saraksts.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Skaidrs`,\"settings.memory_summary.about_memory_dialog.lear",
+      "AGENTS.md": "veidņu`,\"composer.imagePicker.previous\":`Rādīt iepriekšējās veidnes`,\"composer.imageUploadFailed\":`Neizdevās augšupielādēt attēlu`,\"composer.initSlashCommand.description\":`Izveido AGENTS.md failu ar norādēm Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md šeit jau pastāv. Izlaiž /init, lai to nepārrakstītu`,\"composer.initSlashCommand.title\":`Inicializēt`,\"composer.intelligenceDropdown.loadingModel\":`Notiek modeļa ielāde…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, tru"
+    }
+  },
+  {
+    "path": "/webview/assets/mk-94b6ff6ed50a.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/mk-MK-5e0fb24d042d.js",
+    "hits": {
+      "memory_summary": "е можеше да се зачува поставката за меморија од разговори во кои се користеле алатки`,\"settings.memory.unavailable\":`Меморијата на Codex не е достапна на овој компјутер`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT автоматски запомнува важни информации за тебе и ги ажурира. Оваа страница со резиме е краток преглед на запомнетото — не целосен список.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Разбрав`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Дознај повеќе`,\"set",
+      "AGENTS.md": "они`,\"composer.imagePicker.previous\":`Прикажи претходни шаблони`,\"composer.imageUploadFailed\":`Неуспешно прикачување на сликата`,\"composer.initSlashCommand.description\":`Создадете AGENTS.md датотека со инструкции за Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md веќе постои тука. Се прескокнува /init за да не се презапише`,\"composer.initSlashCommand.title\":`Иницирај`,\"composer.intelligenceDropdown.loadingModel\":`Се вчитува моделот…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent"
+    }
+  },
+  {
+    "path": "/webview/assets/ml-8d28ef8362ba.js",
+    "hits": {
+      "memory_summary": "ry.toolAssistedSaveError\":`ടൂളുകളുടെ സഹായത്തോടെയുള്ള മെമ്മറി സംബന്ധിച്ച മുൻഗണന സംരക്ഷിക്കാനായില്ല`,\"settings.memory.unavailable\":`ഈ കമ്പ്യൂട്ടറിൽ Codex മെമ്മറി ലഭ്യമല്ല`,\"settings.memory_summary.about_memory_dialog.description\":`നിങ്ങളെക്കുറിച്ചുള്ള പ്രധാനപ്പെട്ട വിവരങ്ങൾ ChatGPT സ്വയമേവ ഓർമ്മിക്കുകയും അവ കാലികമായി നിലനിർത്തുകയും ചെയ്യുന്നു. ഓർമ്മിച്ചിരിക്കുന്ന കാര്യങ്ങളുടെ ഹ്രസ്വ അവലോകനമാണ് ഈ സംഗ്രഹ പേജ് — പൂർണ്ണമായ പട്ടികയല്ല.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`മനസ്സിലായി`,\"settings.memory_summa",
+      "AGENTS.md": "ous\":`മുമ്പത്തെ ടെംപ്ലേറ്റുകൾ കാണിക്കുക`,\"composer.imageUploadFailed\":`ചിത്രം അപ്‌ലോഡ് ചെയ്യാനായില്ല`,\"composer.initSlashCommand.description\":`Codex-നുള്ള നിർദ്ദേശങ്ങളോടുകൂടിയ ഒരു AGENTS.md ഫയൽ സൃഷ്ടിക്കുക`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ഇവിടെ ഇതിനകം ഉണ്ട്. അത് ഓവർറൈറ്റ് ചെയ്യാതിരിക്കാൻ /init ഒഴിവാക്കുന്നു`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`മോഡൽ ലോഡ് ചെയ്യുന്നു…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select,"
+    }
+  },
+  {
+    "path": "/webview/assets/ml-c2ff7cf3fb30.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/mn-5c7d25caca1b.js",
+    "hits": {
+      "memory_summary": "or\":`Хэрэгсэл ашигласан чатаас санах ой үүсгэх эсэх тохиргоог хадгалж чадсангүй`,\"settings.memory.unavailable\":`Энэ компьютер дээр Codex-ийн санах ойг ашиглах боломжгүй`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT таны тухай чухал мэдээллийг автоматаар санаж, шинэчилж байдаг. Энэхүү хураангуй хуудас нь санасан зүйлсийн товч тойм болохоос бүрэн жагсаалт биш.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Ойлголоо`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Дэлгэрэнг",
+      "AGENTS.md": "imagePicker.previous\":`Өмнөх загваруудыг харуулах`,\"composer.imageUploadFailed\":`Зураг байршуулж чадсангүй`,\"composer.initSlashCommand.description\":`Codex-д зориулсан заавар бүхий AGENTS.md файлыг үүсгэ`,\"composer.initSlashCommand.skippedToast\":`Энд AGENTS.md аль хэдийн байгаа тул дарж бичихээс зайлсхийхийн тулд /init-г алгаслаа`,\"composer.initSlashCommand.title\":`Эхлүүлэх`,\"composer.intelligenceDropdown.loadingModel\":`Загварыг ачаалж байна…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, "
+    }
+  },
+  {
+    "path": "/webview/assets/mn-b5d57d7853a6.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/mr-696831d64fde.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/mr-IN-77ec13623e2f.js",
+    "hits": {
+      "memory_summary": "ory.toolAssistedSaveError\":`टूल वापरलेल्या चॅटमधून मेमरी तयार करण्याबाबतची पसंती सेव्ह करता आली नाही`,\"settings.memory.unavailable\":`या संगणकावर Codex मेमरी उपलब्ध नाही`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT तुमच्याबद्दलची महत्त्वाची माहिती आपोआप लक्षात ठेवते आणि ती अद्ययावत ठेवते. या सारांश पृष्ठावर लक्षात ठेवलेल्या माहितीचे संक्षिप्त विहंगावलोकन दिले आहे—ही संपूर्ण यादी नाही.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`समजले`,\"settings.memory_summary.about_memory_dialog.learn",
+      "AGENTS.md": "ा`,\"composer.imagePicker.previous\":`मागील टेम्पलेट्स दाखवा`,\"composer.imageUploadFailed\":`प्रतिमा अपलोड करण्यात अपयशी`,\"composer.initSlashCommand.description\":`Codex साठी सूचनांसह AGENTS.md फाइल तयार करा`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md येथे आधीच अस्तित्वात आहे. ते ओव्हरराइट होऊ नये म्हणून /init वगळत आहोत`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`मॉडेल लोड होत आहे…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true"
+    }
+  },
+  {
+    "path": "/webview/assets/ms-79c883474da6.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ms-MY-c439f3d1141e.js",
+    "hits": {
+      "memory_summary": "tings.memory.toolAssistedSaveError\":`Tidak dapat menyimpan tetapan memori berbantukan alat`,\"settings.memory.unavailable\":`Memori Codex tidak tersedia pada komputer ini`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT secara automatik mengingati maklumat penting tentang anda dan memastikannya sentiasa terkini. Halaman ringkasan ini memberikan gambaran ringkas tentang perkara yang telah diingati—bukan senarai lengkap.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Faham`,\"settings.memory_sum",
+      "AGENTS.md": "i templat`,\"composer.imagePicker.previous\":`Tunjukkan templat sebelumnya`,\"composer.imageUploadFailed\":`Gagal memuat naik imej`,\"composer.initSlashCommand.description\":`Cipta fail AGENTS.md dengan arahan untuk Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md sudah wujud di sini. Melangkau /init untuk mengelakkannya ditulis ganti`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Memuatkan model…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, "
+    }
+  },
+  {
+    "path": "/webview/assets/my-927c04719fcd.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/my-MM-9dc49906acd1.js",
+    "hits": {
+      "memory_summary": "eError\":`ကိရိယာအထောက်အပံ့ခံ မှတ်ဉာဏ်ဆိုင်ရာ စိတ်ကြိုက်သတ်မှတ်ချက်ကို မသိမ်းဆည်းနိုင်ပါ`,\"settings.memory.unavailable\":`ဒီကွန်ပျူတာမှာ Codex မှတ်ဉာဏ်ကို အသုံးမပြုနိုင်ပါ`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT သည် သင့်အကြောင်း အရေးကြီးသော အချက်အလက်များကို အလိုအလျောက် မှတ်သားပြီး နောက်ဆုံးအခြေအနေဖြစ်အောင် ထိန်းသိမ်းထားသည်။ ဤအနှစ်ချုပ်စာမျက်နှာသည် မှတ်သားထားသည့်အရာများကို အကျဉ်းချုံး ဖော်ပြထားခြင်းသာဖြစ်ပြီး စာရင်းအပြည့်အစုံ မဟုတ်ပါ။`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`နားလ",
+      "AGENTS.md": "gePicker.previous\":`ယခင် နမူနာပုံစံများကို ပြပါ`,\"composer.imageUploadFailed\":`ပုံကို အပ်လုဒ်လုပ်၍မရပါ`,\"composer.initSlashCommand.description\":`Codex အတွက် လမ်းညွှန်ချက်များပါသော AGENTS.md ဖိုင်တစ်ခု ဖန်တီးပါ`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md သည် ဤနေရာတွင် ရှိပြီးသားဖြစ်သည်။ ထပ်ရေးမိခြင်းမှ ရှောင်ရန် /init ကို ကျော်သွားပါသည်။`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`မော်ဒယ်ကို ရယူနေသည်…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsP"
+    }
+  },
+  {
+    "path": "/webview/assets/nb-2e7c8617315e.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/nb-NO-c102985cca96.js",
+    "hits": {
+      "memory_summary": "ror\":`Kunne ikke lagre innstillingen for minner fra chatter der verktøy ble brukt`,\"settings.memory.unavailable\":`Codex-minne er ikke tilgjengelig på denne datamaskinen`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT husker automatisk viktig informasjon om deg og holder den oppdatert. Denne sammendragssiden gir en kort oversikt over det som er husket – ikke en fullstendig liste.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Skjønner`,\"settings.memory_summary.about_memory_dialog.learn_more",
+      "AGENTS.md": "`Vis flere maler`,\"composer.imagePicker.previous\":`Vis forrige maler`,\"composer.imageUploadFailed\":`Kunne ikke laste opp bilde`,\"composer.initSlashCommand.description\":`Opprett en AGENTS.md-fil med instruksjoner for Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md finnes allerede her. Hopper over /init for å unngå å overskrive den`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Laster inn modell …`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersist"
+    }
+  },
+  {
+    "path": "/webview/assets/nl-2abc9b2c1bcc.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/nl-NL-47d571d01262.js",
+    "hits": {
+      "memory_summary": "oor het geheugen voor chats waarin tools worden gebruikt, kan niet worden opgeslagen`,\"settings.memory.unavailable\":`Codex-geheugen is niet beschikbaar op deze computer`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT onthoudt automatisch belangrijke informatie over jou en houdt die actueel. Deze overzichtspagina geeft kort weer wat er is onthouden en is geen volledige lijst.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Oké`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":",
+      "AGENTS.md": "even`,\"composer.imagePicker.previous\":`Vorige sjablonen weergeven`,\"composer.imageUploadFailed\":`Uploaden van afbeelding mislukt`,\"composer.initSlashCommand.description\":`Maak een AGENTS.md-bestand met instructies voor Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md bestaat hier al. /init wordt overgeslagen om te voorkomen dat het wordt overgeschreven`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Model laden…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{"
+    }
+  },
+  {
+    "path": "/webview/assets/pa-a6b284370f11.js",
+    "hits": {
+      "memory_summary": ",\"settings.memory.toolAssistedSaveError\":`ਟੂਲਾਂ ਦੀ ਸਹਾਇਤਾ ਵਾਲੀ ਮੈਮੋਰੀ ਦੀ ਤਰਜੀਹ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕੀ`,\"settings.memory.unavailable\":`ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ Codex ਮੈਮੋਰੀ ਉਪਲਬਧ ਨਹੀਂ ਹੈ`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT ਤੁਹਾਡੇ ਬਾਰੇ ਅਹਿਮ ਜਾਣਕਾਰੀ ਆਪਣੇ ਆਪ ਯਾਦ ਰੱਖਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ਅੱਪ ਟੂ ਡੇਟ ਰੱਖਦਾ ਹੈ। ਇਹ ਸਾਰ ਪੰਨਾ ਯਾਦ ਰੱਖੀ ਗਈ ਜਾਣਕਾਰੀ ਦੀ ਸੰਖੇਪ ਝਲਕ ਹੈ—ਪੂਰੀ ਸੂਚੀ ਨਹੀਂ।`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`ਸਮਝ ਗਿਆ`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`ਹੋਰ ਜਾਣੋ`,\"sett",
+      "AGENTS.md": "ਿਖਾਓ`,\"composer.imagePicker.previous\":`ਪਿਛਲੇ ਟੈਂਪਲੇਟ ਦਿਖਾਓ`,\"composer.imageUploadFailed\":`ਤਸਵੀਰ ਅੱਪਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ`,\"composer.initSlashCommand.description\":`Codex ਲਈ ਹਦਾਇਤਾਂ ਨਾਲ AGENTS.md ਫ਼ਾਈਲ ਬਣਾਓ`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ਇੱਥੇ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ। ਇਸਨੂੰ ਓਵਰਰਾਈਟ ਕਰਨ ਤੋਂ ਬਚਣ ਲਈ /init ਛੱਡਿਆ ਜਾ ਰਿਹਾ ਹੈ`,\"composer.initSlashCommand.title\":`ਇਨਿਟ`,\"composer.intelligenceDropdown.loadingModel\":`ਮਾਡਲ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select"
+    }
+  },
+  {
+    "path": "/webview/assets/pa-c18521736f74.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/pca-connector-eligibility-689bd78eb1ad.js",
+    "hits": {
+      "memory_enabled": "d:u,userSettings:f}):A}}function Fe({scope:e,memoryAction:t,onMemoryUpdateError:n,onMemoryUpdateSuccess:r,trustedAccountId:i,userSettings:a}){return async()=>{let o=await Ne(e,i,t.memory_enabled,a);if(!o.didComplete)return n(),!1;let s=t.success_toast_message?.trim();return s&&o.shouldShowSuccessToast.then(e=>{e&&r(s)}),!0}}function U(){return(U=e((()=>{D(),l(),_(),x(),Oe(),V(),j(),H()})))()}var W;function G(){return(G=e((()=>{i(),f(),W=a(async()=>(await o(async()=>{let{CodexAppHomeBeaconConnectModal:e}=await import(`./codex"
+    }
+  },
+  {
+    "path": "/webview/assets/pending-onboarding-actions-be9e43942bb2.js",
+    "hits": {
+      "developer_instructions": ".title,{environmentName:T.name}),cwd:`/workspace`,workspaceRoots:[`/workspace`,`/tmp`],collaborationMode:{mode:`default`,settings:{model:a.model,reasoning_effort:a.reasoningEffort,developer_instructions:null}},serviceTier:C,serviceName:`codex_cloud`,mode:`default`,cloudThreadPrototype:!0,useAppServerPermissionDefault:!0},{readThreadCreationInputs:async(r,i)=>({...await n.readCreationInputs(r,i),readEnvironments:async()=>(J(e,t,y,x),{environments:[],usesDeferredEnvironment:!0,savedEnvironmentConfig:{environmentConfigId:T.id,o"
+    }
+  },
+  {
+    "path": "/webview/assets/personalization-settings-9b2d388873a3.js",
+    "hits": {
+      "AGENTS.md": "=>{v(null),h.get(we).success(g.formatMessage({id:`settings.personalization.instructions.save.success`,defaultMessage:`Instructions updated`,description:`Success toast after saving AGENTS.md or account custom instructions in Personalization settings`})),m?.()},onError:()=>{h.get(we).danger(g.formatMessage({id:`settings.personalization.instructions.save.error`,defaultMessage:`Unable to save instructions`,description:`Error toast after failing to save AGENTS.md or account custom instructions in Personalization settings`}),{erro"
+    }
+  },
+  {
+    "path": "/webview/assets/pl-PL-f4daa604b749.js",
+    "hits": {
+      "memory_summary": "oolAssistedSaveError\":`Nie udało się zapisać ustawienia pamięci wspomaganej narzędziami`,\"settings.memory.unavailable\":`Pamięć Codex nie jest dostępna na tym komputerze`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT automatycznie zapamiętuje ważne informacje o Tobie i je aktualizuje. Ta strona podsumowania zawiera krótki przegląd zapamiętanych informacji — nie jest to pełna lista.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Zamknij`,\"settings.memory_summary.about_memory_dialog.learn_mo",
+      "AGENTS.md": "onów`,\"composer.imagePicker.previous\":`Pokaż poprzednie szablony`,\"composer.imageUploadFailed\":`Nie udało się przesłać obrazu`,\"composer.initSlashCommand.description\":`Utwórz plik AGENTS.md z instrukcjami dla Codex`,\"composer.initSlashCommand.skippedToast\":`Plik AGENTS.md już tutaj istnieje. Pomijam /init, aby go nie nadpisać.`,\"composer.initSlashCommand.title\":`Inicjalizacja`,\"composer.intelligenceDropdown.loadingModel\":`Wczytywanie modelu…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, "
+    }
+  },
+  {
+    "path": "/webview/assets/pl-bb5a8644f4f2.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/pt-BR-38d40a76cf08.js",
+    "hits": {
+      "memory_summary": "ror\":`Não foi possível salvar a preferência de memória assistida por ferramentas`,\"settings.memory.unavailable\":`A memória do Codex não está disponível neste computador`,\"settings.memory_summary.about_memory_dialog.description\":`O ChatGPT lembra automaticamente informações importantes sobre você e as mantém atualizadas. Esta página de resumo traz uma breve visão geral do que foi lembrado, não é uma lista completa.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Entendi`,\"settings.memory_summary.about_memory_di",
+      "AGENTS.md": "los`,\"composer.imagePicker.previous\":`Mostrar modelos anteriores`,\"composer.imageUploadFailed\":`Falha ao carregar imagem`,\"composer.initSlashCommand.description\":`Criar um arquivo AGENTS.md com instruções para o Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md já existe aqui. Pulando /init para evitar sobrescrevê-lo`,\"composer.initSlashCommand.title\":`Iniciar`,\"composer.intelligenceDropdown.loadingModel\":`Carregando modelo…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, "
+    }
+  },
+  {
+    "path": "/webview/assets/pt-PT-9f39b945c1cb.js",
+    "hits": {
+      "memory_summary": "ssível guardar a preferência de memória para conversas com recurso a ferramentas`,\"settings.memory.unavailable\":`A memória do Codex não está disponível neste computador`,\"settings.memory_summary.about_memory_dialog.description\":`O ChatGPT memoriza automaticamente informações importantes sobre si e mantém-nas atualizadas. Esta página de resumo apresenta uma breve visão geral do que foi memorizado — não é uma lista completa.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Entendido`,\"settings.memory_summary.abou",
+      "AGENTS.md": "los`,\"composer.imagePicker.previous\":`Mostrar modelos anteriores`,\"composer.imageUploadFailed\":`Falha ao carregar imagem`,\"composer.initSlashCommand.description\":`Crie um ficheiro AGENTS.md com instruções para o Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md já existe aqui. A ignorar /init para evitar substituí-lo`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`A carregar o modelo…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, t"
+    }
+  },
+  {
+    "path": "/webview/assets/pt-PT-f7bda607ba12.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/pt-a127cd759710.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/r-24747feccd98.js",
+    "hits": {
+      "memory_summary": "t\\\\\\\\.default|relist\\\\\\\\.factor|relist\\\\\\\\.list|relist\\\\\\\\.matrix|remhash|remove\\\\\\\\.packages|removeSource|rep\\\\\\\\.bibentry|rep\\\\\\\\.person|rep\\\\\\\\.roman|resolvePkgType|Rprof|Rprof_memory_summary|Rprofmem|RShowDoc|RSiteSearch|rtags|rtags\\\\\\\\.file|Rtangle|RtangleFinish|RtangleRuncode|RtangleSetup|RtangleWritedoc|RweaveChunkPrefix|RweaveEvalWithOpt|RweaveLatex|RweaveLatexFinish|RweaveLatexOptions|RweaveLatexRuncode|RweaveLatexSetup|RweaveLatexWritedoc|RweaveTryStop|savehistory|select\\\\\\\\.list|sessionInfo|setBreakpoint|sethash|s"
+    }
+  },
+  {
+    "path": "/webview/assets/ro-RO-f4d024d0d472.js",
+    "hits": {
+      "memory_summary": "dSaveError\":`Nu s-a putut salva preferința privind memoria asistată de instrumente`,\"settings.memory.unavailable\":`Memoria Codex nu este disponibilă pe acest calculator`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT reține automat informații importante despre tine și le menține actualizate. Această pagină de rezumat prezintă pe scurt ceea ce a fost reținut, nu o listă completă.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Am înțeles`,\"settings.memory_summary.about_memory_dialog.learn_mo",
+      "AGENTS.md": ".imagePicker.previous\":`Afișează șabloanele anterioare`,\"composer.imageUploadFailed\":`Nu s-a reușit încărcarea imaginii`,\"composer.initSlashCommand.description\":`Creează un fișier AGENTS.md cu instrucțiuni pentru Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md există deja aici. Se omite /init pentru a evita suprascrierea`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Se încarcă modelul…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, sele"
+    }
+  },
+  {
+    "path": "/webview/assets/ro-a3f4bb143beb.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ru-2537a0b380d0.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ru-RU-5f049104b203.js",
+    "hits": {
+      "memory_summary": "сохранить настройку добавления в память данных из чатов, в которых использовались инструменты`,\"settings.memory.unavailable\":`Память Codex недоступна на этом компьютере`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT автоматически запоминает важную информацию о вас и обновляет её. На этой странице представлена краткая сводка того, что было запомнено, а не полный список.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Понятно`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`",
+      "AGENTS.md": "\"composer.imagePicker.previous\":`Показать предыдущие шаблоны`,\"composer.imageUploadFailed\":`Не удалось загрузить изображение`,\"composer.initSlashCommand.description\":`Создать файл AGENTS.md с инструкциями для Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md уже существует здесь. Пропускаем /init, чтобы не перезаписать его`,\"composer.initSlashCommand.title\":`Инициализировать`,\"composer.intelligenceDropdown.loadingModel\":`Загрузка модели…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersist"
+    }
+  },
+  {
+    "path": "/webview/assets/settings-ed138ff5e947.js",
+    "hits": {
+      "AGENTS.md": "[2]=o):o=n[2];let s,c,l;n[3]===Symbol.for(`react.memo_cache_sentinel`)?(s=(0,K.jsx)(te,{}),c=(0,K.jsx)(V,{id:`settings.codeReview.repository.instructions.fileName`,defaultMessage:`AGENTS.md`,description:`Name of the repository instruction file. Keep the exact filename AGENTS.md; do not translate it.`}),l=(0,K.jsx)(V,{id:`settings.codeReview.repository.instructions.description`,defaultMessage:`Add review guidelines to AGENTS.md in this repository`,description:`Explanation that users can customize code reviews by adding guidel"
+    }
+  },
+  {
+    "path": "/webview/assets/sk-SK-ba892fe3614a.js",
+    "hits": {
+      "memory_summary": "dSaveError\":`Nepodarilo sa uložiť nastavenie pamäte pre čety s použitím nástrojov`,\"settings.memory.unavailable\":`Pamäť nástroja Codex nie je na tomto počítači dostupná`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT si automaticky pamätá dôležité informácie o\\xA0tebe a\\xA0priebežne ich aktualizuje. Táto stránka so zhrnutím ponúka stručný prehľad zapamätaných informácií, nie ich úplný zoznam.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Rozumiem`,\"settings.memory_summary.about_memory_dia",
+      "AGENTS.md": "`,\"composer.imagePicker.previous\":`Zobraziť predchádzajúce šablóny`,\"composer.imageUploadFailed\":`Nahranie obrázka zlyhalo`,\"composer.initSlashCommand.description\":`Vytvoriť súbor AGENTS.md s pokynmi pre Codex`,\"composer.initSlashCommand.skippedToast\":`Súbor AGENTS.md tu už existuje. Preskakujem /init, aby sa neprepísal.`,\"composer.initSlashCommand.title\":`Inicializovať`,\"composer.intelligenceDropdown.loadingModel\":`Načítava sa model…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select,"
+    }
+  },
+  {
+    "path": "/webview/assets/sk-e148f65d4924.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/sl-SI-c44640802255.js",
+    "hits": {
+      "memory_summary": "ssistedSaveError\":`Nastavitve spomina za klepete z uporabo orodij ni bilo mogoče shraniti.`,\"settings.memory.unavailable\":`Spomin za Codex v tem računalniku ni na voljo`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT si samodejno zapomni pomembne informacije o vas in jih sproti posodablja. Ta stran s povzetkom je kratek pregled zapomnjenega – ne celoten seznam.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Zapri`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Več o tem`,",
+      "AGENTS.md": ",\"composer.imagePicker.previous\":`Prikaži prejšnje predloge`,\"composer.imageUploadFailed\":`Slike ni bilo mogoče naložiti`,\"composer.initSlashCommand.description\":`Ustvari datoteko AGENTS.md z navodili za Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md tukaj že obstaja. Preskakujem /init, da ga ne prepišem.`,\"composer.initSlashCommand.title\":`Zagon`,\"composer.intelligenceDropdown.loadingModel\":`Nalaganje modela …`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {Ravni"
+    }
+  },
+  {
+    "path": "/webview/assets/sl-b512487c0bf3.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/so-SO-ada587963657.js",
+    "hits": {
+      "memory_summary": "la keydin waayay dookha xusuusta laga abuuro wada-sheekaysiyada lagu isticmaalay aaladaha`,\"settings.memory.unavailable\":`Xusuusta Codex lagama heli karo kombiyuutarkan`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT si otomaatig ah ayuu u xusuustaa macluumaadka muhiimka ah ee kugu saabsan adiga, wuuna cusboonaysiiyaa. Boggan soo koobiddu waa dulmar kooban oo ku saabsan waxa la xusuustay — mana aha liis dhammaystiran.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Xir`,\"settings.memory_sum",
+      "AGENTS.md": ",\"composer.imagePicker.previous\":`Muuji template-kii hore`,\"composer.imageUploadFailed\":`Ku guul daraystay soo gelinta sawirka`,\"composer.initSlashCommand.description\":`Samee fayl AGENTS.md ah oo leh tilmaamo loogu talagalay Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md hore ayuu halkan ugu jiraa. /init waa laga booday si aan dib loogu qorin.`,\"composer.initSlashCommand.title\":`Bilow`,\"composer.intelligenceDropdown.loadingModel\":`Moodelka waa la soo muujinayaa…`,\"composer.intelligenceDropdown.lockedModel.effortT"
+    }
+  },
+  {
+    "path": "/webview/assets/so-d30d8686d858.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/sq-1f320c28fa8f.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/sq-AL-ea32fc6074ef.js",
+    "hits": {
+      "memory_summary": "k u arrit të ruhej preferenca për memorien nga bisedat ku janë përdorur mjete`,\"settings.memory.unavailable\":`Memoria e Codex nuk është e disponueshme në këtë kompjuter`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT mban mend automatikisht informacione të rëndësishme rreth teje dhe i përditëson ato. Kjo faqe përmbledhëse jep një përmbledhje të shkurtër të asaj që është mbajtur mend — jo një listë e plotë.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`E kuptova`,\"settings.memory_summary.a",
+      "AGENTS.md": "llone`,\"composer.imagePicker.previous\":`Shfaq shabllonet e mëparshme`,\"composer.imageUploadFailed\":`Imazhi nuk u ngarkua`,\"composer.initSlashCommand.description\":`Krijo një skedar AGENTS.md me udhëzime për Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ekziston tashmë këtu. Po anashkalohet /init për të shmangur mbishkrimin e tij`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Po ngarkohet modeli…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersis"
+    }
+  },
+  {
+    "path": "/webview/assets/sr-2a9bdf9a0b75.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/sr-RS-6d80d4a197fb.js",
+    "hits": {
+      "memory_summary": "eError\":`Није могуће сачувати подешавање меморије за разговоре у којима су коришћени алати`,\"settings.memory.unavailable\":`Codex меморија није доступна на овом рачунару`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT аутоматски памти важне информације о теби и редовно их ажурира. Ова страница са резимеом пружа кратак преглед запамћеног – не и потпуну листу.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Разумем`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Сазнај више`,",
+      "AGENTS.md": ",\"composer.imagePicker.previous\":`Прикажи претходне шаблоне`,\"composer.imageUploadFailed\":`Није успело отпремање слике`,\"composer.initSlashCommand.description\":`Направите датотеку AGENTS.md са упутствима за Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md већ постоји овде. Прескачем /init да га не бих преписао.`,\"composer.initSlashCommand.title\":`Иницијализуј`,\"composer.intelligenceDropdown.loadingModel\":`Учитавање модела…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, t"
+    }
+  },
+  {
+    "path": "/webview/assets/sv-201192a85b9c.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/sv-SE-423f88fe9357.js",
+    "hits": {
+      "memory_summary": "\":`Det gick inte att spara inställningen för minnen från chattar där verktyg använts`,\"settings.memory.unavailable\":`Codex-minnen är inte tillgängliga på den här datorn`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT kommer automatiskt ihåg viktig information om dig och håller den uppdaterad. Den här sammanfattningssidan ger en kort översikt över vad som har sparats i minnet – inte en fullständig lista.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Jag förstår`,\"settings.memory_summary.ab",
+      "AGENTS.md": "allar`,\"composer.imagePicker.previous\":`Visa föregående mallar`,\"composer.imageUploadFailed\":`Det gick inte att ladda upp bilden`,\"composer.initSlashCommand.description\":`Skapa en AGENTS.md-fil med instruktioner för Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md finns redan här. Hoppar över /init för att inte skriva över den`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`Läser in modell…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, se"
+    }
+  },
+  {
+    "path": "/webview/assets/sw-TZ-e622c0249022.js",
+    "hits": {
+      "memory_summary": "\":`Haikuwezekana kuhifadhi mapendeleo ya kumbukumbu zinazoundwa kwa usaidizi wa zana`,\"settings.memory.unavailable\":`Kumbukumbu ya Codex haipatikani kwenye kompyuta hii`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT hukumbuka kiotomatiki taarifa muhimu kukuhusu na kuzisasisha. Ukurasa huu wa muhtasari ni muhtasari mfupi wa yaliyokumbukwa — si orodha kamili.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Nimeelewa`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Pata maele",
+      "AGENTS.md": "i`,\"composer.imagePicker.previous\":`Onyesha violezo vilivyotangulia`,\"composer.imageUploadFailed\":`Imeshindwa kupakia picha`,\"composer.initSlashCommand.description\":`Unda faili ya AGENTS.md yenye maagizo kwa Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md tayari ipo hapa. /init imerukwa ili kuepuka kuiandika juu yake.`,\"composer.initSlashCommand.title\":`Anzisha`,\"composer.intelligenceDropdown.loadingModel\":`Inapakia mfumo…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, "
+    }
+  },
+  {
+    "path": "/webview/assets/sw-cd288cc9f135.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ta-IN-53f2aeb007b8.js",
+    "hits": {
+      "memory_summary": "s.memory.toolAssistedSaveError\":`கருவி உதவியுடனான மெமரி விருப்பத்தேர்வைச் சேமிக்க முடியவில்லை`,\"settings.memory.unavailable\":`இந்தக் கணினியில் Codex மெமரி கிடைக்கவில்லை`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT உங்களைப் பற்றிய முக்கியத் தகவல்களைத் தானாக நினைவில் வைத்து, அவற்றைப் புதுப்பித்த நிலையில் வைத்திருக்கும். இந்தச் சுருக்கப் பக்கம் நினைவில் வைக்கப்பட்டவற்றின் சுருக்கமான கண்ணோட்டம் மட்டுமே, முழுப் பட்டியல் அல்ல.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`புரிந்தது`,\"setting",
+      "AGENTS.md": "r.previous\":`முந்தைய டெம்ப்ளேட்டுகளைக் காட்டுக`,\"composer.imageUploadFailed\":`படத்தைப் பதிவேற்ற முடியவில்லை`,\"composer.initSlashCommand.description\":`Codex-க்கான வழிமுறைகளுடன் ஒரு AGENTS.md கோப்பை உருவாக்குக`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ஏற்கனவே இங்கே உள்ளது. அதை மேலெழுதாமல் இருக்க /init-ஐத் தவிர்க்கிறோம்.`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`மாடல் ஏற்றப்படுகிறது…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, selec"
+    }
+  },
+  {
+    "path": "/webview/assets/ta-b3b85cf93d9d.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/te-9d15e6bb8d6a.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/te-IN-531cf77292aa.js",
+    "hits": {
+      "memory_summary": "edSaveError\":`టూల్స్ ఉపయోగించిన చాట్‌ల నుంచి మెమరీలను సృష్టించే సెట్టింగ్‌ను సేవ్ చేయలేకపోయాం`,\"settings.memory.unavailable\":`ఈ కంప్యూటర్‌లో Codex మెమరీ అందుబాటులో లేదు`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT మీ గురించి ముఖ్యమైన సమాచారాన్ని ఆటోమేటిక్‌గా గుర్తుంచుకుని, దాన్ని ఎప్పటికప్పుడు తాజాగా ఉంచుతుంది. ఈ సారాంశ పేజీలో గుర్తుంచుకున్న సమాచారం గురించి క్లుప్త అవలోకనం ఉంటుంది — ఇది పూర్తి జాబితా కాదు.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`అర్థమైంది`,\"settings.memory_summar",
+      "AGENTS.md": "r.imagePicker.previous\":`మునుపటి టెంప్లేట్‌లను చూపు`,\"composer.imageUploadFailed\":`చిత్రాన్ని అప్‌లోడ్ చేయడం విఫలమైంది`,\"composer.initSlashCommand.description\":`Codex కోసం సూచనలతో AGENTS.md ఫైల్‌ను సృష్టించండి`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md ఇక్కడ ఇప్పటికే ఉంది. దాన్ని ఓవర్‌రైట్ చేయకుండా ఉండేందుకు /init ను దాటవేస్తోంది`,\"composer.initSlashCommand.title\":`ఇనిట్`,\"composer.intelligenceDropdown.loadingModel\":`మోడల్ లోడ్ అవుతోంది…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersis"
+    }
+  },
+  {
+    "path": "/webview/assets/th-TH-294a3e8669b7.js",
+    "hits": {
+      "memory_summary": "ssistedSaveError\":`ไม่สามารถบันทึกค่ากำหนดการสร้างหน่วยความจำที่ใช้เครื่องมือได้`,\"settings.memory.unavailable\":`หน่วยความจำ Codex ไม่พร้อมใช้งานบนคอมพิวเตอร์เครื่องนี้`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT จะจดจำข้อมูลสำคัญเกี่ยวกับคุณโดยอัตโนมัติและอัปเดตให้เป็นปัจจุบันอยู่เสมอ หน้าสรุปนี้เป็นภาพรวมคร่าวๆ ของสิ่งที่จดจำไว้ ไม่ใช่รายการทั้งหมด`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`เข้าใจแล้ว`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`ดูเพิ่มเติม`,",
+      "AGENTS.md": ":`แสดงเทมเพลตเพิ่มเติม`,\"composer.imagePicker.previous\":`แสดงเทมเพลตก่อนหน้า`,\"composer.imageUploadFailed\":`อัปโหลดภาพไม่สำเร็จ`,\"composer.initSlashCommand.description\":`สร้างไฟล์ AGENTS.md พร้อมคำแนะนำสำหรับ Codex`,\"composer.initSlashCommand.skippedToast\":`มี AGENTS.md อยู่ที่นี่แล้ว ข้าม /init เพื่อไม่ให้เขียนทับ`,\"composer.initSlashCommand.title\":`เริ่มต้น`,\"composer.intelligenceDropdown.loadingModel\":`กำลังโหลดโมเดล…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {ระดับกา"
+    }
+  },
+  {
+    "path": "/webview/assets/th-ac5e28f08a3d.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/tl-9be665cce976.js",
+    "hits": {
+      "memory_summary": "oolAssistedSaveError\":`Hindi ma-save ang preference para sa tool-assisted memory.`,\"settings.memory.unavailable\":`Hindi available ang memory ng Codex sa computer na ito`,\"settings.memory_summary.about_memory_dialog.description\":`Automatic na tinatandaan ng ChatGPT ang mahalagang impormasyon tungkol sa iyo at regular itong ina-update. Ang page ng summary na ito ay maikling pangkalahatang-ideya ng mga natandaan—hindi ito kumpletong listahan.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Got it`,\"settings.memor",
+      "AGENTS.md": "composer.imagePicker.previous\":`Ipakita ang mga nakaraang template`,\"composer.imageUploadFailed\":`Nabigong i-upload ang larawan`,\"composer.initSlashCommand.description\":`Gumawa ng AGENTS.md file na may mga tagubilin para sa Codex`,\"composer.initSlashCommand.skippedToast\":`May AGENTS.md na rito. Nilaktawan ang /init para hindi ito ma-overwrite`,\"composer.initSlashCommand.title\":`Simulan`,\"composer.intelligenceDropdown.loadingModel\":`Nilo-load ang model…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsP"
+    }
+  },
+  {
+    "path": "/webview/assets/tl-fa38ab0796a4.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/tr-937360b8162c.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/tr-TR-b8f946e55f8a.js",
+    "hits": {
+      "memory_summary": "n dene`,\"settings.memory.toolAssistedSaveError\":`Araç destekli bellek tercihi kaydedilemedi`,\"settings.memory.unavailable\":`Codex belleği bu bilgisayarda kullanılamıyor`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT, seninle ilgili önemli bilgileri otomatik olarak hatırlar ve güncel tutar. Bu özet sayfası eksiksiz bir liste değil, hatırlananların kısa bir özetidir.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Anladım`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`Daha",
+      "AGENTS.md": "mposer.imagePicker.previous\":`Önceki şablonları göster`,\"composer.imageUploadFailed\":`Görsel yüklenemedi`,\"composer.initSlashCommand.description\":`Codex için talimatlar içeren bir AGENTS.md dosyası oluştur`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md burada zaten var. Üzerine yazmamak için /init atlanıyor.`,\"composer.initSlashCommand.title\":`Başlat`,\"composer.intelligenceDropdown.loadingModel\":`Model yükleniyor…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {Kalıcı d"
+    }
+  },
+  {
+    "path": "/webview/assets/uk-UA-3fd3d68f91b1.js",
+    "hits": {
+      "memory_summary": "\":`Не вдалося зберегти налаштування пам’яті для чатів, у яких використовувалися інструменти`,\"settings.memory.unavailable\":`Пам’ять Codex недоступна на цьому комп’ютері`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT автоматично запам’ятовує важливу інформацію про вас і підтримує її в актуальному стані. На цій сторінці наведено короткий огляд того, що запам’ятав ChatGPT, — це не повний список.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Зрозуміло`,\"settings.memory_summary.about_memory_d",
+      "AGENTS.md": "`,\"composer.imagePicker.previous\":`Показати попередні шаблони`,\"composer.imageUploadFailed\":`Не вдалося передати зображення`,\"composer.initSlashCommand.description\":`Створити файл AGENTS.md з інструкціями для Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md тут уже існує. Пропускаємо /init, щоб не перезаписати його`,\"composer.initSlashCommand.title\":`Ініціалізація`,\"composer.intelligenceDropdown.loadingModel\":`Завантаження моделі…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, s"
+    }
+  },
+  {
+    "path": "/webview/assets/uk-eece3c4daa3a.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/ur-4e130fc7c834.js",
+    "hits": {
+      "memory_summary": ",\"settings.memory.toolAssistedSaveError\":`ٹول کے ذریعے میموری کی ترجیح محفوظ نہیں کی جا سکی`,\"settings.memory.unavailable\":`اس کمپیوٹر پر Codex کی میموری دستیاب نہیں ہے`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT خودکار طور پر آپ کے بارے میں اہم معلومات یاد رکھتا ہے اور انہیں تازہ ترین رکھتا ہے۔ یہ خلاصہ صفحہ یاد رکھی گئی معلومات کا مختصر جائزہ ہے—مکمل فہرست نہیں۔`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`سمجھ گیا`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`م",
+      "AGENTS.md": "poser.imagePicker.previous\":`پچھلے ٹیمپلیٹس دکھائیں`,\"composer.imageUploadFailed\":`تصویر اپ لوڈ نہیں کی جاسکی`,\"composer.initSlashCommand.description\":`Codex کے لیے ہدایات کے ساتھ AGENTS.md فائل بنائیں`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md یہاں پہلے سے موجود ہے۔ اسے اوور رائٹ کرنے سے بچنے کے لیے /init چھوڑا جا رہا ہے۔`,\"composer.initSlashCommand.title\":`Init`,\"composer.intelligenceDropdown.loadingModel\":`ماڈل لوڈ ہو رہا ہے…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, sel"
+    }
+  },
+  {
+    "path": "/webview/assets/ur-73a5a477c825.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/vi-511e4992ec66.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/vi-VN-fe48b261614f.js",
+    "hits": {
+      "memory_summary": "tings.memory.toolAssistedSaveError\":`Không thể lưu tùy chọn bộ nhớ được hỗ trợ bởi công cụ`,\"settings.memory.unavailable\":`Bộ nhớ Codex không khả dụng trên máy tính này`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT tự động ghi nhớ thông tin quan trọng về bạn và cập nhật những thông tin đó. Trang tóm tắt này cung cấp thông tin tổng quan ngắn gọn về những gì đã được ghi nhớ — không phải là danh sách đầy đủ.`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`Hiểu rồi`,\"settings.memory_summary.a",
+      "AGENTS.md": "`Hiện thêm mẫu`,\"composer.imagePicker.previous\":`Hiển thị các mẫu trước đó`,\"composer.imageUploadFailed\":`Không tải được hình ảnh`,\"composer.initSlashCommand.description\":`Tạo tệp AGENTS.md với hướng dẫn cho Codex`,\"composer.initSlashCommand.skippedToast\":`AGENTS.md đã tồn tại ở đây. Bỏ qua /init để tránh ghi đè`,\"composer.initSlashCommand.title\":`Khởi tạo`,\"composer.intelligenceDropdown.loadingModel\":`Đang tải mô hình…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {Các mức "
+    }
+  },
+  {
+    "path": "/webview/assets/voice-session-1d73af02aac2.js",
+    "hits": {
+      "system_prompt": "rverThreadId??void 0,conversationId:f,eventSource:`voice_picker`,voice:n,language_code:_,backend_reasoning_effort:C,model_speaks_first:void 0,parent_message_id:o.get(zn,f)??void 0,system_prompt_type:void 0,thinking_effort:Zc(o,f),voice_landing:void 0}})),te()}catch{o.get(Be).danger(s.formatMessage({id:`voiceFloatingOrbSettingsModal.updateError`,defaultMessage:`Could not update voice settings`,description:`Error shown when in-call voice settings cannot be saved`}),{errorAnalytics:{toastId:`voiceFloatingOrbSettingsModal.update"
+    }
+  },
+  {
+    "path": "/webview/assets/voice-session-parameters-ed535dd64914.js",
+    "hits": {
+      "system_prompt": "INSTANT_CONNECT_CACHE_MISS_REASON_INVALIDATION_`,Nn=[[`conversation_id`,`CONVERSATION_ID`],[`backend_mode`,`BACKEND_MODE`],[`chat_mode`,`CHAT_MODE`,`wm`],[`gizmo_id`,`GIZMO_ID`],[`system_prompt_type`,`SYSTEM_PROMPT_TYPE`,`vp`],[`history_and_training_disabled`,`TEMPORARY_CONVERSATION`],[`model_slug`,`MODEL_SLUG`],[`model_slug_advanced`,`MODEL_SLUG_ADVANCED`,`vp`],[`backend_reasoning_effort`,`BACKEND_REASONING_EFFORT`,`wm`],[`voice`,`VOICE`],[`language_code`,`LANGUAGE_CODE`]]})))()}async function Fn(){try{return(await navigato"
+    }
+  },
+  {
+    "path": "/webview/assets/worker-runner-a8c221efa998.js",
+    "hits": {
+      "developer_instructions": "artConversation({input:[],cwd:f,workspaceRoots:[f],workspaceKind:`project`,collaborationMode:{mode:`default`,settings:{model:u.model??``,reasoning_effort:e.turnStart?.effort??null,developer_instructions:null}},serviceTier:u.serviceTier??null,approvalsReviewer:`user`,permissionsConfig:{approvalPolicy:`never`,approvalsReviewer:`user`,activePermissionProfile:null,sandboxPolicy:e.sandboxPolicy,runtimeWorkspaceRoots:[f]},config:{...u.config,...e.sandboxPolicy.type===`workspaceWrite`?{sandbox_workspace_write:{writable_roots:e.sand"
+    }
+  },
+  {
+    "path": "/webview/assets/zh-CN-8bcb976a6283.js",
+    "hits": {
+      "memory_summary": "s.host\":`Codex 记忆已删除`,\"settings.memory.retry\":`重试`,\"settings.memory.toolAssistedSaveError\":`无法保存是否从使用过工具的聊天中创建记忆的偏好设置`,\"settings.memory.unavailable\":`这台电脑不支持 Codex 记忆功能`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT 会自动记住关于你的重要信息，并及时更新。这一摘要页面简要概述了已记住的内容，并非完整列表。`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`知道了`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`了解更多`,\"settings.memory_summary.about_memory_dialog.title\":`关于记忆`,\"settings.memory_summary.actions.about_memory\":`关",
+      "AGENTS.md": "`选择文件`,\"composer.imagePicker.next\":`显示更多模板`,\"composer.imagePicker.previous\":`显示上一组模板`,\"composer.imageUploadFailed\":`无法上传图片`,\"composer.initSlashCommand.description\":`创建包含 Codex 指令的 AGENTS.md 文件`,\"composer.initSlashCommand.skippedToast\":`此处已存在 AGENTS.md。为避免覆盖，已跳过 /init。`,\"composer.initSlashCommand.title\":`初始化`,\"composer.intelligenceDropdown.loadingModel\":`正在加载模型…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {除 Persistent 外，其他推理级别对此智能体无效} other {推理级别对此智能体无效}}。Ultra 会添加说明，要求主动使"
+    }
+  },
+  {
+    "path": "/webview/assets/zh-HK-1fbfb0fcb37a.js",
+    "hits": {
+      "memory_summary": "etSuccess.host\":`已刪除 Codex 記憶`,\"settings.memory.retry\":`重試`,\"settings.memory.toolAssistedSaveError\":`無法儲存工具輔助記憶的偏好設定`,\"settings.memory.unavailable\":`這部電腦無法使用 Codex 記憶功能`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT 會自動記住與你相關的重要資訊，並持續更新。此摘要頁面簡要概述已記住的內容，並非完整清單。`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`知道了`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`了解詳情`,\"settings.memory_summary.about_memory_dialog.title\":`關於記憶`,\"settings.memory_summary.actions.about_memory\":`關於",
+      "AGENTS.md": "`選擇檔案`,\"composer.imagePicker.next\":`顯示更多範本`,\"composer.imagePicker.previous\":`顯示上一組範本`,\"composer.imageUploadFailed\":`無法上載圖像`,\"composer.initSlashCommand.description\":`建立包含 Codex 指示的 AGENTS.md 檔案`,\"composer.initSlashCommand.skippedToast\":`此處已存在 AGENTS.md。為避免覆寫，將略過 /init`,\"composer.initSlashCommand.title\":`初始化`,\"composer.intelligenceDropdown.loadingModel\":`正在載入模型…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {除「持續」外，其他推理級別對此智能代理不起作用} other {推理級別對此智能代理不起作用}}。Ultra 會加入說明，要求主動使用子智"
+    }
+  },
+  {
+    "path": "/webview/assets/zh-HK-f7be066807fa.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/zh-Hans-d350acb4b118.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/zh-Hant-9edd15f6f297.js",
+    "hits": {
+      "memory_summary": "p_editing:nm,memory_settings_learn_more:rm,memory_settings_legacy_memory_footer:im,memory_settings_load_error_message:am,memory_settings_memory_in_search_footer:om,memory_settings_memory_summary:sm,memory_settings_nickname_placeholder:cm,memory_settings_nickname_title:lm,memory_settings_occupation_placeholder:um,memory_settings_occupation_title:dm,memory_settings_ok:fm,memory_settings_reference_chat_history:pm,memory_settings_reference_chat_history_footer:mm,memory_settings_reference_saved_memories:hm,memory_settings_retry:g"
+    }
+  },
+  {
+    "path": "/webview/assets/zh-TW-4b7c8e745bc9.js",
+    "hits": {
+      "memory_summary": "etSuccess.host\":`已刪除 Codex 記憶`,\"settings.memory.retry\":`重試`,\"settings.memory.toolAssistedSaveError\":`無法儲存工具輔助記憶的偏好設定`,\"settings.memory.unavailable\":`這台電腦無法使用 Codex 記憶功能`,\"settings.memory_summary.about_memory_dialog.description\":`ChatGPT 會自動記住關於你的重要資訊，並持續更新。此摘要頁面僅簡要概述已記住的內容，並非完整清單。`,\"settings.memory_summary.about_memory_dialog.dismiss_button\":`知道了`,\"settings.memory_summary.about_memory_dialog.learn_more_button\":`了解更多`,\"settings.memory_summary.about_memory_dialog.title\":`記憶詳情`,\"settings.memory_summary.actions.about_memory\":`記憶",
+      "AGENTS.md": "`選擇檔案`,\"composer.imagePicker.next\":`顯示更多範本`,\"composer.imagePicker.previous\":`顯示先前的範本`,\"composer.imageUploadFailed\":`無法上傳圖像`,\"composer.initSlashCommand.description\":`建立含有 Codex 指示的 AGENTS.md 檔案`,\"composer.initSlashCommand.skippedToast\":`此處已存在 AGENTS.md。略過 /init 以免覆寫。`,\"composer.initSlashCommand.title\":`初始化`,\"composer.intelligenceDropdown.loadingModel\":`正在載入模型…`,\"composer.intelligenceDropdown.lockedModel.effortTooltip.v2\":`{supportsPersistent, select, true {Persistent 以外的推理等級對此智慧體皆無效} other {推理等級對此智慧體皆無效}}。Ultra 會加入指示，要求主動使用子智"
+    }
+  }
+]

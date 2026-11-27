@@ -1,0 +1,1845 @@
+{
+  "archive": "/Applications/ChatGPT.app/Contents/Resources/app.asar",
+  "packedEntries": 21330,
+  "packedBytes": 625144538,
+  "jsEntries": 15251,
+  "unpacked": [
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/dist/native/darwin/permissions.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/prebuilds/HID-darwin-arm64/node-napi-v4.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/android-arm/node.napi.armv7.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/android-arm64/node.napi.armv8.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/darwin-x64+arm64/node.napi.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/linux-arm/node.napi.armv6.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/linux-arm/node.napi.armv7.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/linux-arm64/node.napi.armv8.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/linux-x64/node.napi.glibc.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/linux-x64/node.napi.musl.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/win32-ia32/node.napi.node",
+    "/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/prebuilds/win32-x64/node.napi.node",
+    "/node_modules/better-sqlite3/build/Release/better_sqlite3.node",
+    "/node_modules/node-pty/build/Release/pty.node",
+    "/node_modules/node-pty/build/Release/spawn-helper",
+    "/node_modules/objc-js/prebuilds/darwin-arm64/node.napi.armv8.node"
+  ],
+  "terms": [
+    "persistent_note",
+    "persistent-note",
+    "persistent notes",
+    "persistent_notes",
+    "note_id",
+    "noteId",
+    "memory_search",
+    "memory_store",
+    "orbit_memory",
+    "aeon_memory",
+    "memory/status",
+    "memoryMode/set",
+    "memories.generate_memories",
+    "memories.use_memories",
+    "persistent-folder",
+    "persistent_folder",
+    "bio.update",
+    "/memories",
+    "memory_summary.md",
+    "thread/startAeon",
+    "readSummary",
+    "consolidate",
+    "memory/write",
+    "memory/read",
+    "memory/create",
+    "memory/update",
+    "notes/create",
+    "notes/read",
+    "cobalt-731",
+    "Lantern"
+  ],
+  "hits": [
+    {
+      "path": "/.vite/build/main-JI9qDiXp.js",
+      "size": 4080713,
+      "sha256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+      "matches": [
+        {
+          "term": "memory_summary.md",
+          "count": 1,
+          "byteOffsets": [
+            2775898
+          ]
+        },
+        {
+          "term": "thread/startAeon",
+          "count": 1,
+          "byteOffsets": [
+            753004
+          ]
+        },
+        {
+          "term": "readSummary",
+          "count": 1,
+          "byteOffsets": [
+            2775738
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/.vite/build/src-CSKkIr_z.js",
+      "size": 207355,
+      "sha256": "4a939ae29c4f4010a62a7890797813363d4d2300afb43df4101872246cc7f0d6",
+      "matches": [
+        {
+          "term": "thread/startAeon",
+          "count": 6,
+          "byteOffsets": [
+            33323,
+            35579,
+            36230,
+            36543,
+            37012,
+            37364
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/.vite/build/src-CsH31EEu.js",
+      "size": 1664092,
+      "sha256": "6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db",
+      "matches": [
+        {
+          "term": "memories.generate_memories",
+          "count": 1,
+          "byteOffsets": [
+            939503
+          ]
+        },
+        {
+          "term": "memories.use_memories",
+          "count": 1,
+          "byteOffsets": [
+            939551
+          ]
+        },
+        {
+          "term": "thread/startAeon",
+          "count": 2,
+          "byteOffsets": [
+            126680,
+            940831
+          ]
+        },
+        {
+          "term": "readSummary",
+          "count": 58,
+          "byteOffsets": [
+            268526,
+            268574,
+            280266,
+            280325,
+            280461,
+            285800,
+            285963,
+            286542,
+            390259,
+            390302,
+            405177,
+            405494,
+            448859,
+            448881,
+            449735,
+            452932,
+            453220,
+            454813,
+            455703,
+            456326,
+            456722,
+            457036,
+            457194,
+            457359,
+            457527,
+            457750,
+            457794,
+            457967,
+            458134,
+            458174
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/PopcornElectronDocumentPanel-d74a1516a6f7.js",
+      "size": 354417,
+      "sha256": "6380190287073eab910c53d8917aec4dc20028f5353e82cf6ca5209e1d6b31cb",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 5,
+          "byteOffsets": [
+            30539,
+            43209,
+            54203,
+            72164,
+            72174
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/_virtual_settings-search-documents-c229b8f25f3e.js",
+      "size": 536304,
+      "sha256": "2fd72bacef280659e9bc6c4023bbd026922688fb0503ba087c1cce542bb1b33c",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            372289
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/about-you-summary-4520551c2071.js",
+      "size": 59111,
+      "sha256": "8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 8,
+          "byteOffsets": [
+            26177,
+            27397,
+            28004,
+            28472,
+            54998,
+            56353,
+            58297,
+            58397
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/am-53c8fa8dec68.js",
+      "size": 3974859,
+      "sha256": "22cc6e0d0c1f55aa491cadebb92f32805896e683f746b658077d67c289cfbec8",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3055897
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/app-initial-c95ddb62696e.js",
+      "size": 14606938,
+      "sha256": "5e79cddb885c552eddd6cf39f47c84835926908b7b90b683762cbc54c240ccff",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 5,
+          "byteOffsets": [
+            9198677,
+            9198918,
+            9200167,
+            9218865,
+            9218876
+          ]
+        },
+        {
+          "term": "memory/status",
+          "count": 2,
+          "byteOffsets": [
+            2186327,
+            7674270
+          ]
+        },
+        {
+          "term": "memoryMode/set",
+          "count": 1,
+          "byteOffsets": [
+            2187979
+          ]
+        },
+        {
+          "term": "memories.generate_memories",
+          "count": 1,
+          "byteOffsets": [
+            2817645
+          ]
+        },
+        {
+          "term": "memories.use_memories",
+          "count": 1,
+          "byteOffsets": [
+            2817693
+          ]
+        },
+        {
+          "term": "bio.update",
+          "count": 1,
+          "byteOffsets": [
+            4393814
+          ]
+        },
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            6977945
+          ]
+        },
+        {
+          "term": "thread/startAeon",
+          "count": 4,
+          "byteOffsets": [
+            2183395,
+            2188670,
+            2818980,
+            3217115
+          ]
+        },
+        {
+          "term": "readSummary",
+          "count": 80,
+          "byteOffsets": [
+            2139691,
+            2233925,
+            2233973,
+            2245672,
+            2245729,
+            2245863,
+            2250317,
+            2250480,
+            2251059,
+            2329415,
+            2329458,
+            2344765,
+            2345083,
+            2390732,
+            2390754,
+            2391610,
+            2394810,
+            2395099,
+            2396690,
+            2397582,
+            2398205,
+            2398601,
+            2398915,
+            2399073,
+            2399237,
+            2399405,
+            2399628,
+            2399672,
+            2399845,
+            2400012
+          ]
+        },
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            7674221
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/app-primary-58a09006cc0c.js",
+      "size": 2483376,
+      "sha256": "ff4e0c0ba63a7332618339e31b27b84f88722aaee6444ea8e6ed2802d0696e8d",
+      "matches": [
+        {
+          "term": "memoryMode/set",
+          "count": 1,
+          "byteOffsets": [
+            1104809
+          ]
+        },
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            1105211
+          ]
+        },
+        {
+          "term": "readSummary",
+          "count": 2,
+          "byteOffsets": [
+            1130411,
+            1132564
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ar-fe7ef44bcf0f.js",
+      "size": 3836803,
+      "sha256": "2e5168d20bf00ae11cc59874c265a1af2d27bad0f688896b371419fd845bd944",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2953062
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/automations-page-6727caba1c50.js",
+      "size": 110285,
+      "sha256": "80309edc19c591ac9c7a4107938dd31e61037b2b9735934b2d9e75f4bd7bc658",
+      "matches": [
+        {
+          "term": "Lantern",
+          "count": 2,
+          "byteOffsets": [
+            51053,
+            58334
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/bg-BG-df3aceac2d9f.js",
+      "size": 4377671,
+      "sha256": "54ee38fe157dc76b72d3fb07b3a9348afaa205c391f94b03aaca76b9e5ed26d9",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3363404
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/bn-BD-b89aa8450e00.js",
+      "size": 5165620,
+      "sha256": "51ef4a7eba8e5d057ece9d5970dbe3b2d26b62aefaeb47976232e6cbc3a1092f",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3977280
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/bs-BA-ea3799baa604.js",
+      "size": 3158035,
+      "sha256": "843efec38f67a7c348f4d48d887352e1c5b9134a8dc1103f4328cb8d8cd6026d",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2431307
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ca-ES-76c7ce54c90f.js",
+      "size": 3279530,
+      "sha256": "7d2b9d85ff555cd7c7f86c648b146c361078bdbbdd5c8bb2fb0a58589e131a89",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2525004
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/chatgpt-conversation-page-f3f8901e1139.js",
+      "size": 151867,
+      "sha256": "eef01da39c2af92336750affcd24d1579b013ce3b85113b6f770989c79cb2b4b",
+      "matches": [
+        {
+          "term": "readSummary",
+          "count": 3,
+          "byteOffsets": [
+            60726,
+            60808,
+            60972
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/chatgpt-saved-memory-state-d2dc2e694a63.js",
+      "size": 3308,
+      "sha256": "08189290e0ce1474b066331bb66119fc0ff3f8b61ca797eb89e0d002c27213c9",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 2,
+          "byteOffsets": [
+            474,
+            2825
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/chronicle-permissions-dialog-f74fe7ff499e.js",
+      "size": 31276,
+      "sha256": "2d32a6c05322e38963c26dca9fbf59898efdade5111d81eb4be463462efe31ad",
+      "matches": [
+        {
+          "term": "memories.generate_memories",
+          "count": 1,
+          "byteOffsets": [
+            7687
+          ]
+        },
+        {
+          "term": "memories.use_memories",
+          "count": 1,
+          "byteOffsets": [
+            7746
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/chronicle-service-queries-2e6d1ec986c5.js",
+      "size": 6781,
+      "sha256": "5e6b3b151f1b6a0eb2802516a0c81a8b3f15f28daef86fff1b28dc9c8bfb1390",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            6282
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/chunk-5VM5RSS4-218cac29a96e.js",
+      "size": 538,
+      "sha256": "1b436a2270f5f340870260cb0a43d71e8775907caf983f4458aba50e9d7390ec",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            198
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/chunk-5VM5RSS4-be47a4237e96.js",
+      "size": 422,
+      "sha256": "ab5bd1413c97602a7da7e71ce00f4c6f9a1c5c83b27c62494bf1bc5ae5a879ef",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/content-9c29d7b56ad0.js",
+      "size": 52562,
+      "sha256": "c44cced674c1e20dd09fc27b5aad1b5d7803216fc776bf31fa4df729ab97f592",
+      "matches": [
+        {
+          "term": "readSummary",
+          "count": 6,
+          "byteOffsets": [
+            46797,
+            46823,
+            51420,
+            51522,
+            52428,
+            52491
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/cs-CZ-8229134e5ba2.js",
+      "size": 3241241,
+      "sha256": "e33cb863f845f7c265aea01935615bfa8ce85e7629f164bd4d00f9a6f3759d36",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2495508
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/da-DK-c0d2490249f1.js",
+      "size": 3069117,
+      "sha256": "8ba83487b15ddd44a8ee8bd66e63164e8362b1dbc11d091ef4cb5399095b59d4",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2359648
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/de-DE-4d026643adb8.js",
+      "size": 3267979,
+      "sha256": "49f5ae5f1952c7d6417a15e2116147a5311020d9474a1dc6398c5b79f587a160",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2514783
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/document-d25f6ed65880.js",
+      "size": 78433,
+      "sha256": "852e1e98c88f2895db36272426dfe65c7145bbe688ab36dae9430197ce23cba1",
+      "matches": [
+        {
+          "term": "note_id",
+          "count": 1,
+          "byteOffsets": [
+            40204
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/document-model-6c547144020a.js",
+      "size": 229554,
+      "sha256": "dda52f8618f6494bfdfc5a32eee2ad6c13d27c920a52e121380346a39c86dfef",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 2,
+          "byteOffsets": [
+            13448,
+            13458
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/docx-preview-8513c2dacad2.js",
+      "size": 170586,
+      "sha256": "7302f9d120a6b54000e511b152d04a4648e56d5d6796fb859a1b6749f529024b",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 8,
+          "byteOffsets": [
+            144558,
+            149191,
+            149582,
+            149679,
+            162010,
+            162062,
+            162161,
+            162212
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/draw-document-to-ctx-7133099889f6.js",
+      "size": 56554,
+      "sha256": "2876cc599bdad0cfc00bade52d7facf024f56c212c1f63757796fde811e22f33",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 3,
+          "byteOffsets": [
+            18846,
+            31494,
+            42514
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/el-GR-7b9348755048.js",
+      "size": 4551191,
+      "sha256": "74c1a9b4762ee5b689a97dd25151ab9b51153c54eb16b5649b377494aa76b0c1",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3496718
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/es-419-aa620a27dd7f.js",
+      "size": 3216288,
+      "sha256": "fbc39eeb992a692de37cc3c0d157639956978335f9ca12edcb9ec0f0c30ee5d8",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2473051
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/es-ES-3b41134a612b.js",
+      "size": 3228693,
+      "sha256": "117828efb47697cdd7d421bd2b84c322f7b114669f5c07b479e07cb3e30a2561",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2484678
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/et-EE-49430609c520.js",
+      "size": 3077241,
+      "sha256": "c51ad050c03e6977fca1a1b08eab0356ee6a815f7351aa3592dd36098dd4f145",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2368947
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/fa-2539ae3ba40a.js",
+      "size": 4008713,
+      "sha256": "f8f55556e3e22b658c963da9d345eb3a54a290e33fc33005738b100b487f2292",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3082366
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/fi-FI-8605a6eecd27.js",
+      "size": 3181848,
+      "sha256": "bb9424839af052626176acaf7ca40bb26ca0a59aa3000b4e1aa5102c4167d4a0",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2445858
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/fr-CA-8d2cba4afcfd.js",
+      "size": 3399695,
+      "sha256": "410ed7ab872a2d4584eaca4a6ebb8273226d8d054099e323945a7d93d7be3761",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2614967
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/fr-FR-7916989b44a3.js",
+      "size": 3371351,
+      "sha256": "8e383b06669b6f7e3c538c509fb7e128ce0713881db119b53995b47455887ec3",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2592908
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/generated-image-row-d65627991f45.js",
+      "size": 10349,
+      "sha256": "e66090438c1513b97775566e4397f2cdbe0dba88ca4df6c2a83d622187c51885",
+      "matches": [
+        {
+          "term": "readSummary",
+          "count": 1,
+          "byteOffsets": [
+            10258
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/gu-IN-9903f3eef63b.js",
+      "size": 4971954,
+      "sha256": "55c38f187413f8b19534993e4859861179a60174137d29dd6b16820d378eb2f4",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3827272
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/hi-IN-7c264b3984a8.js",
+      "size": 5075538,
+      "sha256": "042a22eb36b4ffcea96115b02d67fa888fb316471cebfae6cb9582911b85c6d3",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3907301
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/home-task-suggestions-b26676e3a263.js",
+      "size": 60509,
+      "sha256": "9d9bb145cd707cd3f91d4c028e7989fb22102971d6fd5b129ef54d9436388721",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            5096
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/hr-HR-b4d6566468c5.js",
+      "size": 3190115,
+      "sha256": "81927ad33635d574f5fabe2cf6cbd69f70bc93d315c4bb337ed64e4f1cd0eef9",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2456259
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/hu-HU-752fdfa3d12a.js",
+      "size": 3400220,
+      "sha256": "4b8e849be2dd0bcdb453e004207b112dfe3dfb77304b4fc40fcb9007fd64bdbf",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2615548
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/hy-AM-2509892aa721.js",
+      "size": 4358802,
+      "sha256": "1f2e981e722a2dfd42730ab8a8e62cce9158fa9f5f44bb860555b215bf2b7437",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3350321
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/id-ID-564fbe562a64.js",
+      "size": 3072522,
+      "sha256": "a59670887d9b1f15ce3323e1f5ac13c42bd944dd6fb16aa74cfb1eeafed7d88b",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2363730
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/is-IS-f3b504501ec6.js",
+      "size": 3193692,
+      "sha256": "c0b7a3b8edcaf64d2c467cd970a8f8b05fb1185760aad8a320137cbd6b922f14",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2456725
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/it-IT-83d894af2cf3.js",
+      "size": 3207968,
+      "sha256": "a9be0c865c05c6f38f7453ee65a908b74baf073916fb1c1a9ffb274298c9f038",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2468645
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ja-JP-c6ed19e0cb74.js",
+      "size": 3585117,
+      "sha256": "18c409e2369c7611c135784261b84b04f956b677625ab79411cabfbc608b1060",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2760484
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ka-GE-119724032624.js",
+      "size": 5532624,
+      "sha256": "35a717d777fd4c99a0861dadbfa99ad4b9f3e2a04510c9e8d015d9585db26d1f",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            4260671
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/kk-137cc3bc722f.js",
+      "size": 4300889,
+      "sha256": "ad82efa172668cecb364caef426dadcc1146c46600eb0f1538c645c5a14e0b8a",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3308600
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/kn-IN-4441ae301458.js",
+      "size": 5593638,
+      "sha256": "f25952b50b23d242d4a4a6707c5ac723f61ad8c38fb8e900cb5ff02da9ef0419",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            4298584
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ko-KR-8a007bddadf3.js",
+      "size": 3298965,
+      "sha256": "b218cde41d1fdda612fb2ad65f7907ece1ca64ef762c73aed37484c290271f91",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2543850
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/library-marquee-selection-40875d59222c.js",
+      "size": 40872,
+      "sha256": "35e8d33342fdd121b5575eaff767b1305b8a94bd65788c5eae3f2560e82955c6",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 1,
+          "byteOffsets": [
+            29631
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/local-conversation-page-8176a4b37392.js",
+      "size": 52082,
+      "sha256": "f51983e68848865fdec8c017c33adf64b96e7ba63fbf12f04ffe29294db08b7a",
+      "matches": [
+        {
+          "term": "readSummary",
+          "count": 3,
+          "byteOffsets": [
+            11595,
+            32411,
+            34770
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/local-conversation-thread-346380d3959a.js",
+      "size": 345615,
+      "sha256": "1ef6dfe6f3e7e0d0405cb77d853cb7a4ecc9d8bf5327cb639fe4c42ce20da7a8",
+      "matches": [
+        {
+          "term": "readSummary",
+          "count": 2,
+          "byteOffsets": [
+            180913,
+            339183
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/lt-d15700cb7f25.js",
+      "size": 3277526,
+      "sha256": "f25fe84e598a5d22f33dfdb56c7505119f15188ff746cf41fb9ef984546b999e",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2525353
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/lv-LV-b1fedc796c65.js",
+      "size": 3211769,
+      "sha256": "b0b1028ba7f1c4c88075e3e0f051d4ed014f54b987f5c2379cc0d656a00ad03d",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2469378
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/memory-cb5b077b85cb.js",
+      "size": 21219,
+      "sha256": "537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb",
+      "matches": [
+        {
+          "term": "persistent-folder",
+          "count": 5,
+          "byteOffsets": [
+            3681,
+            3891,
+            4615,
+            5105,
+            8770
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/memory-settings-analytics-7388ba3ea59a.js",
+      "size": 4363,
+      "sha256": "ae8c5c78e3a57b491d17a671e272f830bbfcd0c136e6b4cac4c7060690984392",
+      "matches": [
+        {
+          "term": "memories.generate_memories",
+          "count": 1,
+          "byteOffsets": [
+            709
+          ]
+        },
+        {
+          "term": "memories.use_memories",
+          "count": 1,
+          "byteOffsets": [
+            758
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/mk-MK-5e0fb24d042d.js",
+      "size": 4349308,
+      "sha256": "529b3950debee8f4b9c2aa881c7bace196a8d994d9ae6e4759302ac2e6ae1214",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3342058
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ml-8d28ef8362ba.js",
+      "size": 5849289,
+      "sha256": "6f34e3bd688f6be3436c2af7256b8a36c83eb91598ac973348d63097f8230c7c",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            4496451
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/mn-5c7d25caca1b.js",
+      "size": 4276199,
+      "sha256": "c34ed8dd833947bf125029dda17473cfdfef5cc78946851e44ecc19c32fa1419",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3292954
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/mr-IN-77ec13623e2f.js",
+      "size": 5097788,
+      "sha256": "18d0ceabab142cafe01ad52d1e41dbdc5fa985d9f9438af8fe24e4a16337cf25",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3918782
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ms-MY-c439f3d1141e.js",
+      "size": 3107795,
+      "sha256": "5b70cda13a55d013b73b7f67aa0aa405cdce2991a49986e1515302156d8f4545",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2390539
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/my-MM-9dc49906acd1.js",
+      "size": 6058576,
+      "sha256": "7eca7561d46e086ee71d953fe82d3cfc2146d4a5755c4c941bf4910705cfbb46",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            4659162
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/nb-NO-c102985cca96.js",
+      "size": 3082771,
+      "sha256": "afb9e229da9d684389a47ff6328473bded4a90ba58ab2e86db829257e0a4e682",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2370924
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/nl-NL-47d571d01262.js",
+      "size": 3176315,
+      "sha256": "5a9e9506bdec1abc202cc1d7cbee0a7632abd49ff1f30d296930002df7427d64",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2444590
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/open-local-conversation-background-agent-992bf5a6f0e3.js",
+      "size": 1509,
+      "sha256": "221beb7c3174d8761b994aec192f7d41674152385e12ef4d233bdc318fb0aae9",
+      "matches": [
+        {
+          "term": "readSummary",
+          "count": 1,
+          "byteOffsets": [
+            528
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/orbit-character-a46c99f7e8749621/runtime/THIRD_PARTY_NOTICES.txt",
+      "size": 80955,
+      "sha256": "9f0430b2ac14cfa08af4fc977de4916898663c76fad16dff151313e5d9d39f86",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            231
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/pa-a6b284370f11.js",
+      "size": 5022085,
+      "sha256": "fa741f17268e059dbb1dd3aefc346d9a80e628fbe40672aa65c653f189c92cd9",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3863019
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/pending-request-item-panel-bb58f84f2dbc.js",
+      "size": 86318,
+      "sha256": "6c39e2b70c11902a9fc1c57165bd472de8987f556ba1edda05b38cde6424350a",
+      "matches": [
+        {
+          "term": "notes/read",
+          "count": 1,
+          "byteOffsets": [
+            60597
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/personalization-settings-9af79d84575c.js",
+      "size": 121680,
+      "sha256": "281d12b1bb0b79ba84fcff3a57f851ea63019554edfd46305e6c7e4340a99406",
+      "matches": [
+        {
+          "term": "memories.generate_memories",
+          "count": 1,
+          "byteOffsets": [
+            13572
+          ]
+        },
+        {
+          "term": "memories.use_memories",
+          "count": 1,
+          "byteOffsets": [
+            13619
+          ]
+        },
+        {
+          "term": "/memories",
+          "count": 2,
+          "byteOffsets": [
+            21337,
+            108175
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/pl-PL-f4daa604b749.js",
+      "size": 3285726,
+      "sha256": "cc07e1557dcb721a0bb671a75a5a6c7e8a7ca5c67ab4301e6d3b68476e3780a5",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2529345
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/preview-5d4d51ddc724.js",
+      "size": 33175,
+      "sha256": "1c4100aefb8b8d6df4f66cab70e97bb754f132d5470d07fa10ecbea6f164b706",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 4,
+          "byteOffsets": [
+            11463,
+            30717,
+            30763,
+            30864
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/pt-BR-38d40a76cf08.js",
+      "size": 3183568,
+      "sha256": "a1bbc767c64dafbf9fe9cb15ed359dff025a45709c92d2d3b916644a856a26b0",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2448525
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/pt-PT-9f39b945c1cb.js",
+      "size": 3236930,
+      "sha256": "99426a0a8f722c1748cc9b66db77c9a932485b686f8cf81aabd8b6f09151b485",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2487487
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/query-922e392bb8f9.js",
+      "size": 12456,
+      "sha256": "916732530ea719a1a6e710db9b104e7e68de59912564976bee3fde2b41256023",
+      "matches": [
+        {
+          "term": "persistent_folder",
+          "count": 3,
+          "byteOffsets": [
+            3887,
+            7760,
+            10424
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ro-RO-f4d024d0d472.js",
+      "size": 3289407,
+      "sha256": "51937e9f620cb019b996b34b8e335edc439ffaaaa308f8f969542e4921330d6e",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2529090
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ru-RU-5f049104b203.js",
+      "size": 4371076,
+      "sha256": "0f0a8600572db78cbda6611a7c207dcaec55b8394dee76aa2541600097cba42c",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3362675
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/runtime.worker-23e049d76387.js",
+      "size": 4687307,
+      "sha256": "5bfcd5ac0265ae9ef5524b87dbd86351006202dd38fc66a401d750a65a797239",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 5,
+          "byteOffsets": [
+            4091185,
+            4103957,
+            4115196,
+            4434266,
+            4434276
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/saved-memories-4aa8e9b94c99.js",
+      "size": 31763,
+      "sha256": "361ef039e268366a8aed3ef9fcbe3e9ce4a2cdb1a3a30f360521a0591a998f7c",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 2,
+          "byteOffsets": [
+            8515,
+            9430
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/security-route-8c83728f412c.js",
+      "size": 225414,
+      "sha256": "18f3ee73e3a05ff0093c78efb53152192b19c57d2873b52a4b79deb68d31d5e1",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            82533
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/sidebar-e910ca3f0c21.js",
+      "size": 18775,
+      "sha256": "bae8f7b1ffbbb7410fdfaf35d4499c341f2c1932d1e7c4863244b1c9b6066468",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 1,
+          "byteOffsets": [
+            9999
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/sk-SK-ba892fe3614a.js",
+      "size": 3269497,
+      "sha256": "2ad04d67a7a85c9f4be58c0cb87db7c788f2cf76f40619323f169d8feae45b30",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2518247
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/sl-SI-c44640802255.js",
+      "size": 3172504,
+      "sha256": "2305d373cdceffb990b0cc01f0b209df8545ccadff4efabc351e1a79e03b846e",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2444106
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/slate-create-menu-ca49aec58941.js",
+      "size": 36356,
+      "sha256": "67a7ba66d5de1aff7690a35d441c972f503345832baa57cf3409444156621482",
+      "matches": [
+        {
+          "term": "noteId",
+          "count": 1,
+          "byteOffsets": [
+            23552
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/so-SO-ada587963657.js",
+      "size": 3300928,
+      "sha256": "c9d4145a0f2dd363daa86ae57417b516ad7db03ecfc68097ea5d17e44e69a077",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2539077
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/sq-AL-ea32fc6074ef.js",
+      "size": 3224536,
+      "sha256": "eb5905b9b83f73d449bf165830c49247daaf8b6032989b188300e76d6a9374a2",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2478260
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/sr-RS-6d80d4a197fb.js",
+      "size": 4200859,
+      "sha256": "b44f5db216fcc706c424f7847e9c4c7808acc928615edb103261c9d853f036bc",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3233027
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/src-525178dc2ac6.js",
+      "size": 37250,
+      "sha256": "9c3dc12c631fa2236a95d0b6c467a10950b30bcbff25ccd1de44034f1d423f66",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            827
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/src-9b8e5e046f4e.js",
+      "size": 37252,
+      "sha256": "68bd6479ff6fb89c87b757c9a421b1d960d590da5565c6804d0e77395e8f9fd7",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            829
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/src-c72e348ed557.js",
+      "size": 37249,
+      "sha256": "2bf51e0262b53271a1555bab7961022ef690401609a0f6b1656330a8c3a32f29",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            826
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/src-d3b7ae73e4a8.js",
+      "size": 32991,
+      "sha256": "0f3112e82ffbe4f11716d375fbb9a01df24c899d7b88e8d34372b693ffa011a4",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            16734
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/src-f8d05f8c6536.js",
+      "size": 37248,
+      "sha256": "bc9dbf5d5334d2669402b7f86bca2439c9c1a636d6709c28c07d84737449c745",
+      "matches": [
+        {
+          "term": "consolidate",
+          "count": 1,
+          "byteOffsets": [
+            825
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/sv-SE-423f88fe9357.js",
+      "size": 3133307,
+      "sha256": "b8b380fbb12ca98ee705375d9a808e44c1fe6c247336ccb089aa8a7cfd04542a",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2410987
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/sw-TZ-e622c0249022.js",
+      "size": 3137786,
+      "sha256": "cef0befeafeb3f78fa30989e0e24e48f7d7b73ed5b7feff082c7f00fd7181e00",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2410351
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ta-IN-53f2aeb007b8.js",
+      "size": 6020955,
+      "sha256": "4c8d58894b0123b9534a591fde6f3acaed1c479d6446a52f95584847a102ae8a",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            4633287
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/te-IN-531cf77292aa.js",
+      "size": 5514161,
+      "sha256": "ca9382e20ec25bd51e734ea3880e57e7bd5daac252d352636a8569f24c9bb9c6",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            4243258
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/th-TH-294a3e8669b7.js",
+      "size": 4963986,
+      "sha256": "4b0577afe187e09108d24d07c714f48183dc075c5f11ac4df4c8089ec95bac9a",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3815663
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/thread-app-shell-chrome-af7bd047c79f.js",
+      "size": 76770,
+      "sha256": "5a67332d9d91031354faee5cc1b60ff681fb257c98a09e042349679472fd9f61",
+      "matches": [
+        {
+          "term": "readSummary",
+          "count": 1,
+          "byteOffsets": [
+            68377
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/tl-9be665cce976.js",
+      "size": 3211422,
+      "sha256": "28ca2961b333c5350eaeedfef932b27201c6c784e9315783baf0c74253d8af3d",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2471629
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/tr-TR-b8f946e55f8a.js",
+      "size": 3164978,
+      "sha256": "afae574f7b79982de7bbd61fc3166974d786d5f6222a6f15907e7f2f31174a19",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2435857
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/uk-UA-3fd3d68f91b1.js",
+      "size": 4343226,
+      "sha256": "3a7c2ddb4a47d0790a9faafe33642392aa635c476705cdcb112a16d525c61878",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3343339
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/ur-4e130fc7c834.js",
+      "size": 4045636,
+      "sha256": "8005839a4783cf70541008657015289678e3a178090f3cea037e1f3d4a82d487",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            3115080
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/vi-VN-fe48b261614f.js",
+      "size": 3515079,
+      "sha256": "7c5f1ffb5fa6844901267da890d369d6438ec38113f02d072df8097c3f4c61ab",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2704686
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/workspace-agent-landing-608d1c4804c0.js",
+      "size": 21599,
+      "sha256": "34ca3ab426927709f6c5f4438ef70f8bb07701098a5438f693e53a279e0b02d9",
+      "matches": [
+        {
+          "term": "persistent_folder",
+          "count": 1,
+          "byteOffsets": [
+            14577
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/zh-CN-8bcb976a6283.js",
+      "size": 2896568,
+      "sha256": "fedbd81fcf057bf1e4dca9a6086cf74ac6a460f2d16089aa508ce071bb4b347d",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2230411
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/zh-HK-1fbfb0fcb37a.js",
+      "size": 2911351,
+      "sha256": "92b9646a6c89d49108e7259cd8e3c59deb2ced161e85b7927ec0fa52a178882e",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2240726
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/webview/assets/zh-TW-4b7c8e745bc9.js",
+      "size": 2913214,
+      "sha256": "b0e9c87a8d0a53d001913995c646a9e952846928d4c8563eb52efacd436f09d9",
+      "matches": [
+        {
+          "term": "/memories",
+          "count": 1,
+          "byteOffsets": [
+            2243879
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "path": "/webview/assets/about-you-summary-4c05779530e8.js",
+    "term": "./about-you-summary-4520551c2071.js",
+    "charOffset": 63,
+    "code": "import\"./app-shared-2eda13eb7044.js\";import{i as e,n as t}from\"./about-you-summary-4520551c2071.js\";e();export{t as MemorySummaryDialog};"
+  },
+  {
+    "path": "/webview/assets/announcement-host-27f91558993b.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 725,
+    "code": "/contracts-f473c8d038ac.js\",\"./eligibility-670d44645637.js\",\"./started-toast-6c6165a0f007.js\",\"./progress-state-5c61aace91ab.js\",\"./chatgpt-saved-memory-state-d2dc2e694a63.js\",\"./chatgpt-memory-source-feedback-dd7894a5d481.js\",\"./chatgpt-memory-citation-analytics-3b48e7fa485e.js\"])))=>i.map(i=>d[i]);\nimport{n as e}from\"./rolldown-runtime-2d059c5e81f4.js\";import{$St as t,$st as n,F3 as r,FBt "
+  },
+  {
+    "path": "/webview/assets/app-initial-c95ddb62696e.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 71822,
+    "code": "52e56f585d52.js\",\"./about-you-summary-4520551c2071.js\",\"./about-you-summary-9516d5432844.css\",\"./saved-memories-4aa8e9b94c99.js\",\"./chatgpt-saved-memory-state-d2dc2e694a63.js\",\"./chronicle-settings-page-70d13593ac59.js\",\"./chronicle-permissions-dialog-f74fe7ff499e.js\",\"./country-codes-1c845666fc28.js\",\"./chronicle-settings-page-9787caae2bc9.css\",\"./debug-settings-20206c1c7b24.js\",\"./computer"
+  },
+  {
+    "path": "/webview/assets/app-initial-c95ddb62696e.js",
+    "term": "./about-you-summary-4520551c2071.js",
+    "charOffset": 71710,
+    "code": "essages-3c283ec706ef.js\",\"./departments-6e7c5f8fb8a2.js\",\"./memory-settings-analytics-7388ba3ea59a.js\",\"./title-52e56f585d52.js\",\"./about-you-summary-4520551c2071.js\",\"./about-you-summary-9516d5432844.css\",\"./saved-memories-4aa8e9b94c99.js\",\"./chatgpt-saved-memory-state-d2dc2e694a63.js\",\"./chronicle-settings-page-70d13593ac59.js\",\"./chronicle-permissions-dialog-f74fe7ff499e.js\",\"./c"
+  },
+  {
+    "path": "/webview/assets/app-initial-c95ddb62696e.js",
+    "term": "save_memory",
+    "charOffset": 9742040,
+    "code": "s.persistEditorDrafts(),this.outbox.journalChanged(),this.publish({})},onStorageFallback:e=>{this.recordDebug(`connection`,`local_save_memory_fallback`,{reason:e})},onBlocked:e=>{this.recordDebug(`connection`,`local_save_blocked`,{reason:e}),this.canWriteLocalDraftBeforeFirstSync=!1;let t=dbc(e);this.outbox.rejectSaveWaiters(t),this.publish({errorCode:t})}}),"
+  },
+  {
+    "path": "/webview/assets/chatgpt-markdown-view-cf053c4353b9.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 4080,
+    "code": "olders-82366c022340.js\",\"./data-ce1a57c9778d.js\",\"./preferences-6d8ba46fdba7.js\",\"./chatgpt-entity-detail-panel-eb52f2fd1350.js\",\"./chatgpt-saved-memory-state-d2dc2e694a63.js\",\"./chatgpt-product-carousel-f6ddf55c2ad8.js\",\"./chatgpt-product-carousel-15b776d54cb3.js\",\"./card-carousel-scroll-306ddb40a839.js\",\"./chatgpt-product-analytics-d82bc5f8ccb0.js\",\"./chatgpt-product-metrics-8db9cdc02459.j"
+  },
+  {
+    "path": "/webview/assets/chatgpt-sources-side-panel-tab-63660d586532.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 8483,
+    "code": "ontents-modal-a22891f4113c.js\",\"./queries-c800f4f6b517.js\",\"./saved-memories-a08b12522f4a.js\",\"./saved-memories-4aa8e9b94c99.js\",\"./chatgpt-saved-memory-state-d2dc2e694a63.js\"])))=>i.map(i=>d[i]);\nimport{n as e}from\"./rolldown-runtime-2d059c5e81f4.js\";import{$J as t,$St as n,$st as r,Au as i,Bj as a,Bst as o,CH as s,DB as c,Du as l,F3 as u,FBt as d,Got as f,Gq as p,I3 as m,IW as h,Jq as g,KV"
+  },
+  {
+    "path": "/webview/assets/chatgpt-sources-side-panel-tab-63660d586532.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 11074,
+    "code": "666.js\";import{n as Tn,r as En,t as Dn}from\"./chatgpt-memory-source-feedback-dd7894a5d481.js\";import{i as On,n as kn,r as An}from\"./chatgpt-saved-memory-state-d2dc2e694a63.js\";function jn(e){if(e.kind!==`memory`||e.conversationContextType!==`past_conversation`||e.url==null)return null;try{let t=new URL(e.url,`https://chatgpt.com`),n=/(?:^|\\/)c\\/([^/?#]+)/u.exec(t.pathname)?.[1];return n==nul"
+  },
+  {
+    "path": "/webview/assets/chatgpt-sources-side-panel-tab-63660d586532.js",
+    "term": "./about-you-summary-4520551c2071.js",
+    "charOffset": 258,
+    "code": "wn-runtime-2d059c5e81f4.js\",\"./app-shared-2eda13eb7044.js\",\"./app-shared-295ec67e1c5d.css\",\"./about-you-summary-4c05779530e8.js\",\"./about-you-summary-4520551c2071.js\",\"./app-initial-c95ddb62696e.js\",\"./app-initial-9d42883ac737.css\",\"./app-primary-58a09006cc0c.js\",\"./app-primary-4d86db640757.css\",\"./chatgpt-assistant-message-content-98a6dff508ce.js\",\"./badge-e59bbd15a2d4.js\",\"./badge"
+  },
+  {
+    "path": "/webview/assets/content-85daf5aa8510.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 8263,
+    "code": "on-80e80b992ded.js\",\"./about-you-summary-9516d5432844.css\",\"./saved-memories-a08b12522f4a.js\",\"./saved-memories-4aa8e9b94c99.js\",\"./chatgpt-saved-memory-state-d2dc2e694a63.js\"])))=>i.map(i=>d[i]);\nimport{n as e}from\"./rolldown-runtime-2d059c5e81f4.js\";import{$3 as t,AX as n,B0 as r,BC as i,CE as a,DB as o,DY as s,Dv as c,EY as l,F1 as u,F3 as d,FBt as f,I1 as p,I3 as m,IH as h,J1 as g,J2 as "
+  },
+  {
+    "path": "/webview/assets/content-85daf5aa8510.js",
+    "term": "./about-you-summary-4520551c2071.js",
+    "charOffset": 196,
+    "code": "you-summary-4c05779530e8.js\",\"./app-shared-2eda13eb7044.js\",\"./rolldown-runtime-2d059c5e81f4.js\",\"./app-shared-295ec67e1c5d.css\",\"./about-you-summary-4520551c2071.js\",\"./app-initial-c95ddb62696e.js\",\"./app-initial-9d42883ac737.css\",\"./app-primary-58a09006cc0c.js\",\"./app-primary-4d86db640757.css\",\"./chatgpt-assistant-message-content-98a6dff508ce.js\",\"./badge-e59bbd15a2d4.js\",\"./badge"
+  },
+  {
+    "path": "/webview/assets/content-9c29d7b56ad0.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 3765,
+    "code": "olders-82366c022340.js\",\"./data-ce1a57c9778d.js\",\"./preferences-6d8ba46fdba7.js\",\"./chatgpt-entity-detail-panel-eb52f2fd1350.js\",\"./chatgpt-saved-memory-state-d2dc2e694a63.js\",\"./create-output-menu-a9aef87d6455.js\",\"./summary-panel-create-output-menu-5ff1208aa132.js\",\"./summary-panel-create-output-messages-e778c193cdcf.js\",\"./add-source-menu-7f553365be7e.js\",\"./connect-plugins-submenu-item-5"
+  },
+  {
+    "path": "/webview/assets/dialog-9034fef6d8cf.js",
+    "term": "./memory-cb5b077b85cb.js",
+    "charOffset": 1432,
+    "code": "t as it}from\"./files-data-a7abc29e996b.js\";import{n as at,r as ot}from\"./local-edits-816b79ad0938.js\";import{n as st,t as ct}from\"./memory-cb5b077b85cb.js\";import{n as lt,t as ut}from\"./workspace-agent-skill-icons-1a146ecc488a.js\";function dt(e){let t=(0,_t.c)(9),{location:n,readOnly:r,onChanged:i}=e,a=L(Pe),o=L(J);if(a==null||o==null)return null;let s=`${a}:${o}:${n.agen"
+  },
+  {
+    "path": "/webview/assets/memory-390589c0fd41.js",
+    "term": "./memory-cb5b077b85cb.js",
+    "charOffset": 58,
+    "code": "import\"./app-shared-2eda13eb7044.js\";import{n as e,t}from\"./memory-cb5b077b85cb.js\";e();export{t as WorkspaceAgentMemory};"
+  },
+  {
+    "path": "/webview/assets/page-f7b70edb06e7.js",
+    "term": "./memory-cb5b077b85cb.js",
+    "charOffset": 1962,
+    "code": "ker-button-9e30e9e2ebac.js\",\"./card-carousel-scroll-306ddb40a839.js\",\"./surface-fa227bfecba6.js\",\"./local-edits-816b79ad0938.js\",\"./memory-cb5b077b85cb.js\",\"./toolbar-breadcrumb-6b2e06e2eccb.js\",\"./workspace-agent-skill-icons-1a146ecc488a.js\",\"./slack-channel-settings-dialog-6befd68b366c.js\",\"./slack-channel-analytics-b9b910523efd.js\",\"./review-68fc67e4f0ab.js\",\"./loading"
+  },
+  {
+    "path": "/webview/assets/personalization-settings-9af79d84575c.js",
+    "term": "./about-you-summary-4520551c2071.js",
+    "charOffset": 3869,
+    "code": "r}from\"./title-52e56f585d52.js\";import{n as Mr,t as Nr}from\"./settings-host-dropdown-e1eed5d95498.js\";import{i as Pr,n as Fr}from\"./about-you-summary-4520551c2071.js\";import{n as Ir,t as Lr}from\"./saved-memories-4aa8e9b94c99.js\";async function Rr(){return(await A(async()=>{let{WritingStyleSettings:e}=await import(`./settings-5faf4731a0b2.js`);return{WritingStyleSettings:e}},__vite__"
+  },
+  {
+    "path": "/webview/assets/progress-state-5c61aace91ab.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 465,
+    "code": "s T,nMr as E,oun as D,sBn as te,sun as O,tyr as k,wLr as A,z3n as j}from\"./app-initial-c95ddb62696e.js\";import{i as M,t as N}from\"./chatgpt-saved-memory-state-d2dc2e694a63.js\";function P(){try{return window.sessionStorage.getItem(I)}catch{return null}}function F(e){try{e==null?window.sessionStorage.removeItem(I):window.sessionStorage.setItem(I,e)}catch{}}var I;function L(){return(L=e((()=>{I"
+  },
+  {
+    "path": "/webview/assets/saved-memories-4aa8e9b94c99.js",
+    "term": "./chatgpt-saved-memory-state-d2dc2e694a63.js",
+    "charOffset": 939,
+    "code": "om\"./app-initial-c95ddb62696e.js\";import{d_ as Le,u_ as Re}from\"./app-primary-58a09006cc0c.js\";import{a as ze,i as H,t as Be}from\"./chatgpt-saved-memory-state-d2dc2e694a63.js\";function Ve(e){let t=(0,W.c)(57),{accountId:r,onOptBackIn:i}=e,a=n(se),o=pe(),s=de(Ce),{data:c,isLoading:te}=je(),ne=we(`1862054621`),[re,ie]=(0,G.useState)(!1),l=ne&&s?.m3mEnabled===!0,u=(c?.structure===`workspace`?c."
+  },
+  {
+    "path": "/webview/assets/workspace-agent-landing-608d1c4804c0.js",
+    "term": "./memory-cb5b077b85cb.js",
+    "charOffset": 825,
+    "code": "8f06.js\",\"./workspace-agent-apps-f1f4fbdaec1f.js\",\"./query-f1551eb688ae.js\",\"./model-24ddb148b657.js\",\"./memory-390589c0fd41.js\",\"./memory-cb5b077b85cb.js\",\"./surface-fa227bfecba6.js\",\"./toolbar-breadcrumb-6b2e06e2eccb.js\",\"./apps-3abe95acf037.js\",\"./card-tile-cafee56ebc71.js\",\"./personal-apps-3ba35b19af81.js\",\"./app-connect-modal-by-id-6f3a856fd14d.js\",\"./app-connect-mod"
+  },
+  {
+    "path": "/webview/assets/workspace-agent-landing-608d1c4804c0.js",
+    "term": "./memory-390589c0fd41.js",
+    "charOffset": 798,
+    "code": "agent-detail-query-2624cb268f06.js\",\"./workspace-agent-apps-f1f4fbdaec1f.js\",\"./query-f1551eb688ae.js\",\"./model-24ddb148b657.js\",\"./memory-390589c0fd41.js\",\"./memory-cb5b077b85cb.js\",\"./surface-fa227bfecba6.js\",\"./toolbar-breadcrumb-6b2e06e2eccb.js\",\"./apps-3abe95acf037.js\",\"./card-tile-cafee56ebc71.js\",\"./personal-apps-3ba35b19af81.js\",\"./app-connect-modal-by-id-6f3a856f"
+  },
+  {
+    "path": "/webview/assets/workspace-agent-landing-608d1c4804c0.js",
+    "term": "./memory-390589c0fd41.js",
+    "charOffset": 21050,
+    "code": ",se(),Je(),Ne(),I(),Te(),De(),xe(),ke(),Me(),$=l(),k(),$e=c(async()=>(await f(async()=>{let{WorkspaceAgentMemory:e}=await import(`./memory-390589c0fd41.js`);return{WorkspaceAgentMemory:e}},__vite__mapDeps([21,2,1,3,22,4,5,23,24,14,12]),import.meta.url)).WorkspaceAgentMemory,{fallback:(0,$.jsx)(Xe,{})}),et=c(async()=>(await f(async()=>{let{WorkspaceAgentApps:e}=await impor"
+  }
+]

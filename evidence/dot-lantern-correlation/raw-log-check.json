@@ -1,0 +1,12 @@
+{
+  "files": 6,
+  "linesIn07Hour": 2608,
+  "windowLines": [
+    {
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "line": 2350,
+      "text": "2026-10-22T07:30:34.960Z info [AppServerConnection] response_routed broadcastFallback=false conversationId=null durationMs=5 errorCode=null hadInternalHandler=false hadPending=true method=configRequirements/read originWebcontentsId=1 queueWaitMs=0 requestId=2979e535-f3cb-4dfd-957f-a4ff0df35032 targetDestroyed=false"
+    }
+  ],
+  "keywordMatches": []
+}

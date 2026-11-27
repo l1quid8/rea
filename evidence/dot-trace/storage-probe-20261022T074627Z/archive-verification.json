@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Dot sends the user task to a messaging endpoint",
+    "archivePath": "/webview/assets/app-initial-f3e281fb9a71.js",
+    "sourceSha256": "a9906c234f7dfb2f59785b40f9b489d6ce509205c58ce9fd53bdfea68b1d8252",
+    "utf8ByteOffset": 10702814,
+    "code": "n=k(r.roomId,n=>_g.safePost(`/messaging/rooms/{room_id}/messages`,{...n,additionalHeaders:{...n.additionalHeaders,...u,...l.headers,...t?{\"x-openai-thread-route\":t}:{}},onResponseHeadersReceived:l.responseHeaders,onResponseHeaders:t=>{r4c(e,c,t.get(`x-openai-thread-route`))},parameters:{path:{room_id:r.roomId}},requestBody:{task_id:F4(r.messageMetadata)==null?a:void 0,app_attest_challenge:v,content:{text:r.text,attachments:r.attachmentIds?.map(e=>({type:`file`,file_id:e}))},message_metadata:y,request_id:r.requestId,page_context:r.pageComment??r.pageContext,idempotency_token:r.requestId,timezone_offset_min:new Date().getTimezoneOffset(),reply_to:r.replyToMessageId==null?void 0:{message_id:r.replyToMessageId}}}))",
+    "verifiedCurrentArchiveHash": "a9906c234f7dfb2f59785b40f9b489d6ce509205c58ce9fd53bdfea68b1d8252",
+    "hashMatches": true,
+    "exactOffsetMatches": true
+  },
+  {
+    "label": "Desktop trace activation is restricted to messaging endpoints",
+    "archivePath": "/.vite/build/main-JI9qDiXp.js",
+    "sourceSha256": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+    "utf8ByteOffset": 664692,
+    "code": "function Sy({request:e,headers:t,resolvedUrl:n,rpcRequestId:r,allowedUrl:a}){let o=i.Xn(t,yy);if(o==null)return;let s=t[o]===`1`;if(delete t[o],!s||!a)return;let c=new URL(n).pathname,l=/^\\/(?:backend-api|api)\\/messaging\\/rooms\\/[^/]+(\\/messages)?$/.exec(c);if(l==null||e.method!==`GET`&&(e.method!==`POST`||l[1]!==`/messages`))return;let u=new Headers(t),d=u.get(`traceparent`),f;if(e.method===`POST`&&c.endsWith(`/messages`)&&typeof e.body==`string`)try{f=by.safeParse(JSON.parse(e.body)).data?.request_id}catch{}return new xy(d==null?void 0:{traceparent:d,tracestate:u.get(`tracestate`)??void 0},r,f)}",
+    "verifiedCurrentArchiveHash": "b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1",
+    "hashMatches": true,
+    "exactOffsetMatches": true
+  },
+  {
+    "label": "Renderer log fields contain lengths and IDs, not memory contents",
+    "archivePath": "/webview/assets/app-initial-f3e281fb9a71.js",
+    "sourceSha256": "a9906c234f7dfb2f59785b40f9b489d6ce509205c58ce9fd53bdfea68b1d8252",
+    "utf8ByteOffset": 10680100,
+    "code": "emit(e,t,n,r,i,a,o){let s=a==null?void 0:Math.max(0,r-a),c=`instant`;a!=null&&(c=e===`client.round_trip`||e===`client.first_response`||e===`client.http_send`||e===`client.history_fetch`||e===`client.room_fetch`?`duration`:`elapsed_since_send`);let l={event:`orbit.messaging.stage`,surface:this.options.surface??`unknown`,stage:e,outcome:t,durationMs:s,measurement:c,clientTimestampMs:this.wallOrigin+r,sessionActive:o?.active??this.active,documentVisible:o?.visible??document.visibilityState===`visible`,inputTextCharacters:n.input_text_characters,replyTextCharacters:n.reply_text_characters,entryPoint:n.entry_point,responseType:n.response_type,observationInterrupted:n.observation_interrupted,measurementId:n.measurement_id,serverRequestId:n.server_request_id,roomKind:n.room_kind??this.roomKind,isRetry:n.is_retry},u=g2c(this.roomId,l.surface,{...n,trace_id:i?.traceparent.split(`-`)[1]??n.trace_id});iu.info(`Orbit messaging stage`,{safe:l,sensitive:{roomId:this.roomId,clientRequestId:n.client_request_id,messageId:n.message_id,replyToMessageId:n.reply_to_message_id,traceId:u.trace_id}}),this.options.onRecord?.(l);let d=`orbit.messaging.${e}`,f={...l,...u};performance.clearMarks(d),performance.mark(d,{startTime:r,detail:f}),a!=null&&(performance.clearMeasures(d),performance.measure(d,{start:a,end:r,detail:f})),i!=null&&R({name:d,trace:i,attributes:{stage:e,outcome:t,...u},startTimeMs:this.wallOrigin+(e===`client.round_trip`||e===`client.first_response`?a??r:r),endTimeMs:this.wallOrigin+r,failed:t===`failure`||t===`timeout`})}",
+    "verifiedCurrentArchiveHash": "a9906c234f7dfb2f59785b40f9b489d6ce509205c58ce9fd53bdfea68b1d8252",
+    "hashMatches": true,
+    "exactOffsetMatches": true
+  },
+  {
+    "label": "ChatGPT bio memory update rendering, not the storage writer",
+    "archivePath": "/webview/assets/app-initial-f3e281fb9a71.js",
+    "sourceSha256": "a9906c234f7dfb2f59785b40f9b489d6ce509205c58ce9fd53bdfea68b1d8252",
+    "utf8ByteOffset": 4393726,
+    "code": "function nYr(e,t,n){if(e.author.role!==`assistant`||e.recipient!==`bio`&&e.recipient!==`bio.update`)return null;if(n&&(e.status===`in_progress`||e.status===`finished_successfully`&&pS(e).trim().length>0)&&(t==null||t.author.role===`tool`&&t.author.name===`bio`&&t.recipient===`assistant`&&t.status===`in_progress`&&t.metadata?.memory_write_failure_reason==null&&t.metadata?.pending_memory_info==null))return{type:`chatgpt-memory-update`,isUpdating:!0,writes:[]};if(e.status!==`finished_successfully`||t?.author.role!==`tool`||t.author.name!==`bio`||t.recipient!==`assistant`||t.status!==`finished_successfully`||t.metadata?.memory_write_failure_reason!=null||!pS(t).startsWith(`Model set context`)||t.metadata?.pending_memory_info!=null&&hS(t.metadata.pending_memory_info)?.confirm_result!==!0)return null;let r=pS(e);return r.trim().length===0?null:{type:`chatgpt-memory-update`,isUpdating:!1,writes:[r]}}",
+    "verifiedCurrentArchiveHash": "a9906c234f7dfb2f59785b40f9b489d6ce509205c58ce9fd53bdfea68b1d8252",
+    "hashMatches": true,
+    "exactOffsetMatches": true
+  }
+]

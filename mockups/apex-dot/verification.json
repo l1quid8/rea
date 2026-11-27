@@ -1,0 +1,42 @@
+{
+  "scope": "Static prototype interactions only; no backend verification",
+  "checks": [
+    {
+      "check": "Memory search filters example notes",
+      "pass": true
+    },
+    {
+      "check": "Activity labels memory operation illustrative",
+      "pass": true
+    },
+    {
+      "check": "Pause state visible",
+      "pass": true
+    },
+    {
+      "check": "Conversation retained from dock to full",
+      "pass": true
+    },
+    {
+      "check": "Approval blocked until both review steps checked",
+      "pass": true
+    },
+    {
+      "check": "Approval updates Mini status",
+      "pass": true
+    },
+    {
+      "check": "Connection selection reflected in preview",
+      "pass": true
+    },
+    {
+      "check": "Final companion layout visible",
+      "pass": true
+    },
+    {
+      "check": "No local application errors in browser log",
+      "pass": true
+    }
+  ],
+  "localApplicationErrors": []
+}

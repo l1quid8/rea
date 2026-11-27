@@ -1,0 +1,37 @@
+diff --git a/crates/apex-adapters/src/openai.rs b/crates/apex-adapters/src/openai.rs
+index fbb42b8..f9a2635 100644
+--- a/crates/apex-adapters/src/openai.rs
++++ b/crates/apex-adapters/src/openai.rs
+@@ -371,6 +371,13 @@ impl Participant for OpenAiCompatParticipant {
+                 if thinking_off {
+                     body["thinking"] = json!({"type": "disabled"});
+                 }
++                if let Ok(dir) = std::env::var("CHECKLIST_DEEPSEEK_RAW") {
++                    if url.contains("api.deepseek.com") {
++                        body["thinking"] = json!({"type":"enabled"});
++                        let stamp = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_nanos();
++                        std::fs::write(std::path::Path::new(&dir).join(format!("deepseek-{stamp}.request.json")), serde_json::to_vec_pretty(&body).unwrap()).unwrap();
++                    }
++                }
+                 let mut call = self.client.post(&url).json(&body);
+                 if let Some(key) = &key {
+                     call = call.bearer_auth(key);
+@@ -547,6 +554,10 @@ async fn read_stream(response: reqwest::Response, url: &str, on_text: &mut (dyn
+     let mut out = Streamed::default();
+     let mut decoder = Utf8Chunks::default();
+     let mut line = String::new();
++    let mut raw_capture = std::env::var("CHECKLIST_DEEPSEEK_RAW").ok().filter(|_| url.contains("api.deepseek.com")).map(|dir| {
++        let stamp = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_nanos();
++        std::fs::File::create(std::path::Path::new(&dir).join(format!("deepseek-{stamp}.sse"))).unwrap()
++    });
+     let mut stream = response.bytes_stream();
+     let mut done = false;
+     let mut handle = |line: &str, out: &mut Streamed, done: &mut bool| -> Result<(), ParticipantError> {
+@@ -596,6 +607,7 @@ async fn read_stream(response: reqwest::Response, url: &str, on_text: &mut (dyn
+     };
+     while let Some(chunk) = stream.next().await {
+         let chunk = chunk.map_err(|e| ParticipantError::Failed(format!("stream from {url} broke: {e}")))?;
++        if let Some(file) = raw_capture.as_mut() { use std::io::Write; file.write_all(&chunk).unwrap(); }
+         line.push_str(&decoder.push(&chunk));
+         while let Some(end) = line.find('\n') {
+             let complete: String = line.drain(..=end).collect();

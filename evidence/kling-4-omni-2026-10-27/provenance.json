@@ -1,0 +1,256 @@
+{
+  "observed_at_utc": "2026-10-28T05:02:13.670939+00:00",
+  "scope": "Read-only observation of an existing generation; no new generation or GPU instance started by this research pass.",
+  "saved_job": {
+    "url": "https://kling.ai/app/creations/grid?project=930308675758469135&ac=1&slotId=943556721174921282&materialId=324961452318568",
+    "material_id": "324961452318568",
+    "slot_id": "943556721174921282",
+    "visible_badges": [
+      "Video",
+      "Kling 4.0",
+      "Adaptive",
+      "720p"
+    ],
+    "visible_player_duration": "00:15",
+    "matching_local_AIGC_ProduceID": "SGP_PROD_ai_web_324961452318568",
+    "linkage_evidence": "The saved page materialId equals the suffix of the local AIGC ProduceID; prompt and visible result are consistent with the target.",
+    "asset_order_observed": [
+      "source video",
+      "him_reference.jpg",
+      "her_reference.jpg"
+    ],
+    "source_video_asset_name_observed": "my_movie_3.mov",
+    "inline_prompt_reference_filenames": [
+      {
+        "cdn_encoded_path": "EMXN1y8qSwoGdXBsb2FkEg55bGFiLXN0dW50LXNncBoxYWlfcG9ydGFsLzE3OTI5ODk4NjkvbTkxWFVZeDdjeS9oaW1fcmVmZXJlbmNlLmpwZw",
+        "decoded_filename": "him_reference.jpg",
+        "original_uploaded_bytes_verified": false
+      },
+      {
+        "cdn_encoded_path": "EMXN1y8qSwoGdXBsb2FkEg55bGFiLXN0dW50LXNncBoxYWlfcG9ydGFsLzE3OTI5ODk4NzAvTVFlMDhXZUZ3aS9oZXJfcmVmZXJlbmNlLmpwZw",
+        "decoded_filename": "her_reference.jpg",
+        "original_uploaded_bytes_verified": false
+      }
+    ],
+    "prompt_file": "successful-prompt.txt",
+    "prompt_transcription_note": "Visible prose transcribed from saved job. Two inline image chips replaced with bracketed filenames decoded from their DOM-backed CDN paths. This is not the raw backend request syntax.",
+    "not_verified": [
+      "Exact original uploaded bytes, including any server preprocessing.",
+      "Historical Omni-reference/edit task flags, seed, hidden prompt enhancement and full request body.",
+      "Whether post-generation enhancement was used; full backend model revision."
+    ],
+    "asset_hash_verification_attempt": {
+      "method": "Browser pageAssets bundle of the two observed video assets",
+      "downloaded_count": 0,
+      "result": "Both browser fetches failed; remote/local byte equality remains unverified."
+    }
+  },
+  "screenshot_current_toolbar": {
+    "labels": [
+      "Video Generation",
+      "Kling 4.0",
+      "Omni reference",
+      "1080p",
+      "10s",
+      "16:9",
+      "1"
+    ],
+    "note": "These are current UI settings, not proof of the saved generation settings."
+  },
+  "local_baseline_assets": [
+    {
+      "path": "/Users/tylercaldwell/Downloads/My Movie 3.mov",
+      "sha256": "9a6e9b0643d711efa5fd8d4e3e711b3f5e1a8bd214c2c74b1be505a0987044b5",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "15.306958",
+            "nb_frames": "734735"
+          },
+          {
+            "index": 1,
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24000/1001",
+            "duration": "15.306958",
+            "nb_frames": "367"
+          },
+          {
+            "index": 2,
+            "codec_type": "data",
+            "r_frame_rate": "0/0",
+            "duration": "15.306958",
+            "nb_frames": "1"
+          },
+          {
+            "index": 3,
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "90000/1",
+            "duration": "15.306956"
+          }
+        ],
+        "format": {
+          "duration": "15.306958",
+          "size": "89227060",
+          "tags": {}
+        }
+      }
+    },
+    {
+      "path": "/Users/tylercaldwell/Downloads/kling_20261026_VIDEO_Recreate_t_3250_0.mp4",
+      "sha256": "013c84ba857f11e2fcb1a021ad6d01699183979c1c1249efbcfb1e46c60f68f8",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "duration": "15.022993",
+            "nb_frames": "649"
+          },
+          {
+            "index": 1,
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "duration": "15.041667",
+            "nb_frames": "361"
+          }
+        ],
+        "format": {
+          "duration": "15.041667",
+          "size": "7655420",
+          "tags": {
+            "AIGC": "{\"Label\":\"1\",\"ContentProducer\":\"kling\",\"ProduceID\":\"SGP_PROD_ai_web_324961452318568\",\"ReservedCode1\":null,\"ContentPropagator\":\"kling\",\"PropagateID\":\"SGP_PROD_ai_web_324961452318568\",\"ReservedCode2\":null}"
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/tylercaldwell/Downloads/him_reference.jpg",
+      "sha256": "178e27ea7813b102291f7b82772358a98e60392801d1720b529a81b7924f7a01",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "video",
+            "width": 968,
+            "height": 1548,
+            "r_frame_rate": "25/1",
+            "duration": "0.040000"
+          }
+        ],
+        "format": {
+          "duration": "0.040000",
+          "size": "121824"
+        }
+      }
+    },
+    {
+      "path": "/Users/tylercaldwell/Downloads/her_reference.jpg",
+      "sha256": "c20d2b1a63edce7be8a89087858e00f9781161f3b131bf2cd6d2176d0df7d901",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "video",
+            "width": 1002,
+            "height": 1599,
+            "r_frame_rate": "25/1",
+            "duration": "0.040000"
+          }
+        ],
+        "format": {
+          "duration": "0.040000",
+          "size": "142208"
+        }
+      }
+    },
+    {
+      "path": "/Users/tylercaldwell/Downloads/REA/pipeline/work/source_720p24.mp4",
+      "sha256": "3c41554f7c048fe48899c072a9667a95d42a92bd69a2902f47f56f608de01171",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "duration": "15.291667",
+            "nb_frames": "367"
+          },
+          {
+            "index": 1,
+            "codec_type": "data",
+            "r_frame_rate": "0/0",
+            "duration": "15.291667",
+            "nb_frames": "1"
+          }
+        ],
+        "format": {
+          "duration": "15.291667",
+          "size": "7518676",
+          "tags": {}
+        }
+      }
+    }
+  ],
+  "UniVideo_candidate": {
+    "repository": "https://github.com/KlingAIResearch/UniVideo",
+    "git_sha": "893c9da04b87fdf5099e8e0e9ef164bca6753327",
+    "commit_date": "2026-07-03T22:56:47Z",
+    "code_inspected": [
+      "univideo_inference.py",
+      "README.md",
+      "configs/univideo_qwen2p5vl7b_hidden_hunyuanvideo.yaml"
+    ],
+    "runtime_verified": false
+  },
+  "timing": {
+    "source_shot_starts_24fps": [
+      0,
+      47,
+      76,
+      124,
+      151,
+      209,
+      243,
+      276,
+      295,
+      333,
+      351
+    ],
+    "kling_shot_starts_24fps": [
+      0,
+      48,
+      78,
+      126,
+      151,
+      212,
+      246,
+      281,
+      300,
+      334,
+      354
+    ],
+    "evidence": "Current kling_offsets.csv plus independent FFmpeg scene detection by read-only audit. End frames must be bounded by the next cut in each video."
+  }
+}

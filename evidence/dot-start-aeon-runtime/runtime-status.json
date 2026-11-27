@@ -1,0 +1,64 @@
+{
+  "observationUtc": "2026-10-22T08:14:59.455529+00:00",
+  "runtimePayloadCaptured": false,
+  "payloadCaptureCount": 0,
+  "appProcesses": [
+    "63344 63262 /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl",
+    "63346 63262 /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node",
+    "63366 63346 /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
+  ],
+  "mainOrFrameworkAppProcesses": [],
+  "appListeningTcpSockets": [],
+  "logs": {
+    "root": "/Users/tylercaldwell/Library/Logs/com.openai.codex",
+    "filesScanned": 264,
+    "bytesScanned": 144881732,
+    "newestFile": "/Users/tylercaldwell/Library/Logs/com.openai.codex/2026/10/22/codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+    "newestMtimeUtc": "2026-10-22T07:55:25.463956+00:00"
+  },
+  "localTraceFiles": 0,
+  "archive": {
+    "path": "/Applications/ChatGPT.app/Contents/Resources/app.asar",
+    "sha256": "c9945f821fcbaf48424933a82860beac4dd4ad8b8a5444a75568fa6e38a1ad4b",
+    "bundleVersion": "21421",
+    "shortVersion": "26.1016.61520"
+  },
+  "credentialHandling": "No authentication files, cookies, token stores or WebSocket auth protocols were collected. No wire payload captured; no captured credentials to redact.",
+  "limitations": [
+    "No running app main process or renderer at observation time. Bundled computer-use Node helpers are distinct from the desktop app.",
+    "Historical desktop logs contain no thread/startAeon request or requested field names.",
+    "No enabled app diagnostic endpoint identified.",
+    "No TLS interception, app modification, code injection, app relaunch or new agent creation performed.",
+    "Saved-state search is a byte substring scan of selected app stores, not an exhaustive decoded database search."
+  ],
+  "fieldStatus": {
+    "baseInstructions": {
+      "status": "not_captured",
+      "reason": "No runtime thread/startAeon request captured; absence does not mean field is omitted, null, false or empty."
+    },
+    "developerInstructions": {
+      "status": "not_captured",
+      "reason": "No runtime thread/startAeon request captured; absence does not mean field is omitted, null, false or empty."
+    },
+    "memories.generate_memories": {
+      "status": "not_captured",
+      "reason": "No runtime thread/startAeon request captured; absence does not mean field is omitted, null, false or empty."
+    },
+    "memories.use_memories": {
+      "status": "not_captured",
+      "reason": "No runtime thread/startAeon request captured; absence does not mean field is omitted, null, false or empty."
+    },
+    "dynamicTools": {
+      "status": "not_captured",
+      "reason": "No runtime thread/startAeon request captured; absence does not mean field is omitted, null, false or empty."
+    },
+    "config.mcp_servers": {
+      "status": "not_captured",
+      "reason": "No runtime thread/startAeon request captured; absence does not mean field is omitted, null, false or empty."
+    },
+    "pluginsMcp": {
+      "status": "not_captured",
+      "reason": "No runtime thread/startAeon request captured; absence does not mean field is omitted, null, false or empty."
+    }
+  }
+}

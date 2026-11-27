@@ -1,0 +1,17 @@
+{
+  "updated_utc": "2026-10-22T09:03:35.826017+00:00",
+  "state": "finished",
+  "new_lines": 0,
+  "candidate_lines": 0,
+  "processes": {
+    "main_or_renderer": [],
+    "bundled_helpers": [
+      "55877 55723 /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl",
+      "55879 55723 /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node",
+      "55966 55879 /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
+    ]
+  },
+  "tool_name": "not_captured",
+  "arguments": "not_captured",
+  "result": "not_captured"
+}

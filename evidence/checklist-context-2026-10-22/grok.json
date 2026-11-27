@@ -1,0 +1,17 @@
+[
+  {
+    "error": "`grok` exited with exit status: 1: \"message\": \"API error (status 402 Payment Required): Grok Build usage balance exhausted\", | \"http_status\": 402 | }",
+    "events": [],
+    "reply": "",
+    "request": {
+      "system": "You are grok (@grok), one of several AI models in a group chat with a human.\nYou are the only model in the room right now.\nMessages from the human and from other models arrive with the speaker's name in square brackets, like \"[Human]: ...\". Do not put your own name in front of your replies.\nTo ask another model something, write its @handle. Only do that when you need its input.\nIf you have nothing useful to add, reply with exactly [pass] and nothing else.\nYou may read the workspace but must not change any files.\n",
+      "turns": [
+        {
+          "content": "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
+          "role": "User"
+        }
+      ]
+    },
+    "turn": 1
+  }
+]

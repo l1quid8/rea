@@ -1,0 +1,87 @@
+[
+  {
+    "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+    "contexts": [
+      {
+        "term": "memory/reset",
+        "offset": 2167981,
+        "context": "place`,\"mcpServer/oauth/login\":`mcp`,\"mcpServer/event/stream/start\":`mcp`,\"mcpServer/event/stream/stop\":`mcp`,\"mcpServer/resource/read\":`mcp`,\"mcpServer/tool/call\":`mcp`,\"mcpServerStatus/list\":`mcp`,\"memory/reset\":`memory`,\"memory/status\":`memory`,\"mock/experimentalMethod\":`mock`,\"model/list\":`models`,\"modelProvider/capabilities/read\":`models`,\"permissionProfile/list\":`permissions`,\"plugin/install\":`plugins`,\"plugin/installed\":`plugins`,\"plugin/list\":`plugins`,\"plugin/read\":`plugins`,\"plugin/reconcile\":`plugins`,\"plugin/search\":`plugins`,\"plugin/share/delete\":`plugins`,\"plugin/share/list\":`plugins`,\"plugin/share/save\":`plugins`,\"plugin/share/updateTargets\":`plugins`,\"plugin/skill/read\":`plug"
+      },
+      {
+        "term": "memory/status",
+        "offset": 2168005,
+        "context": "login\":`mcp`,\"mcpServer/event/stream/start\":`mcp`,\"mcpServer/event/stream/stop\":`mcp`,\"mcpServer/resource/read\":`mcp`,\"mcpServer/tool/call\":`mcp`,\"mcpServerStatus/list\":`mcp`,\"memory/reset\":`memory`,\"memory/status\":`memory`,\"mock/experimentalMethod\":`mock`,\"model/list\":`models`,\"modelProvider/capabilities/read\":`models`,\"permissionProfile/list\":`permissions`,\"plugin/install\":`plugins`,\"plugin/installed\":`plugins`,\"plugin/list\":`plugins`,\"plugin/read\":`plugins`,\"plugin/reconcile\":`plugins`,\"plugin/search\":`plugins`,\"plugin/share/delete\":`plugins`,\"plugin/share/list\":`plugins`,\"plugin/share/save\":`plugins`,\"plugin/share/updateTargets\":`plugins`,\"plugin/skill/read\":`plugins`,\"plugin/uninstall\":"
+      },
+      {
+        "term": "memory/status",
+        "offset": 7655297,
+        "context": "n;let a=lNe(i.config,`memories`)??n.featureOverrides?.memories===!0,o=kBo(i.config);if(!a||!o.generateMemories||!o.useMemories)return;let s=r.get(`min_consolidated_threads`,20),c=await t.sendRequest(`memory/status`,{minConsolidatedThreads:Number.isInteger(s)&&s>=1&&s<=4096?s:20},{timeoutMs:2e3}).catch(()=>null);if(c!=null)return{version:(c.v2Ready?ry(e,`1609929612`).get(`version`,`v1`):`v1`)===`v2`?`v2`:`v1`,dualWrite:r.get(`dual_write`,!0)}}function IBo(){return(IBo=t((()=>{Wo(),iy(),PBo()})))()}function LBo({scope:e,hostId:t,mode:n,project:r}){if(t!==`durable`||n!==`durable`||e==null)return null;let i=e.get(qza,r);return i==null?null:{displayName:i.displayName,environmentId:i.environmentId"
+      },
+      {
+        "term": "thread/memoryMode/set",
+        "offset": 2169650,
+        "context": "d`,\"thread/goal/clear\":`thread`,\"thread/goal/get\":`thread`,\"thread/goal/set\":`thread`,\"thread/inject_items\":`thread`,\"thread/items/list\":`thread`,\"thread/list\":`thread`,\"thread/loaded/list\":`thread`,\"thread/memoryMode/set\":`thread`,\"thread/metadata/update\":`thread`,\"thread/attachment/add\":`thread`,\"thread/attachment/list\":`thread`,\"thread/attachmentOwner/list\":`thread`,\"thread/attachment/remove\":`thread`,\"thread/name/set\":`thread`,\"thread/queue/add\":`thread`,\"thread/queue/delete\":`thread`,\"thread/queue/list\":`thread`,\"thread/queue/reorder\":`thread`,\"thread/queue/start\":`thread`,\"thread/queue/update\":`thread`,\"thread/read\":`thread`,\"thread/resume\":`thread`,\"thread/revert\":`thread`,\"thread/rol"
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/app-primary-9bb8fd8d770a.js",
+    "contexts": [
+      {
+        "term": "thread/memoryMode/set",
+        "offset": 1104666,
+        "context": ",V;t[14]!==n||t[15]!==N||t[16]!==r||t[17]!==C||t[18]!==s?(V=async e=>{if(n==null){s.set(yO,{...C,generateMemories:e});return}let t=N;s.set(pE,n,e),D(!0),await(async()=>{try{await qh(s,r).sendRequest(`thread/memoryMode/set`,{threadId:n,mode:e?`enabled`:`disabled`})}catch(e){let r=e;s.set(pE,n,t),Jf.error(`Failed to update thread memory mode`,{safe:{},sensitive:{error:r}})}})().finally(()=>{D(!1)})},t[14]=n,t[15]=N,t[16]=r,t[17]=C,t[18]=s,t[19]=V):V=t[19];let ee=V,H;t[20]!==a||t[21]!==c||t[22]!==O||t[23]!==o||t[24]!==s?(H=async()=>{a&&!O&&(k(!0),await(async()=>{try{let{memories:e}=await gT.safeGet(`/wham/memories/import`);if(e.length===0){s.get(Qu).info(c.formatMessage({id:`composer.memoriesSl"
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/memory-b678f2c23aa6.js",
+    "contexts": [
+      {
+        "term": "persistent-folder",
+        "offset": 3681,
+        "context": "ortSignal.any([r,c.signal]),u=e.watch(e=>{G(e,i,a,o)??c.abort()});try{let r={accountId:s.accountId,userId:s.userId},c={path:{agent_id:t,file_id:n.file_id}},u=await z.safeGet(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_url`,{parameters:c,expectedIdentity:r,signal:l});if(G(e,i,a,o)==null)return`abandoned`;if(u.needs_auth_token===!0){let t=await z.getResponse(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_raw`,{parameters:c,expectedIdentity:r,signal:l});if(!t.ok)return await t.body?.cancel(),l.throwIfAborted(),`failed`;let s=await t.blob();return l.aborted||G(e,i,a,o)==null?`abandoned`:(B(s,n.name),`downloaded`)}let d=H(u.download_url);if(d==null)r"
+      },
+      {
+        "term": "persistent-folder",
+        "offset": 3891,
+        "context": "-folder/files/{file_id}/download_url`,{parameters:c,expectedIdentity:r,signal:l});if(G(e,i,a,o)==null)return`abandoned`;if(u.needs_auth_token===!0){let t=await z.getResponse(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_raw`,{parameters:c,expectedIdentity:r,signal:l});if(!t.ok)return await t.body?.cancel(),l.throwIfAborted(),`failed`;let s=await t.blob();return l.aborted||G(e,i,a,o)==null?`abandoned`:(B(s,n.name),`downloaded`)}let d=H(u.download_url);if(d==null)return`failed`;let f=await me({conversationId:null,downloadIntent:!0,signal:l,target:{type:`download-url`,downloadUrl:P(d)??d}});return l.aborted||G(e,i,a,o)==null?`abandoned`:(B(f,n.name),`downloaded`)}catch{re"
+      },
+      {
+        "term": "persistent-folder",
+        "offset": 4615,
+        "context": "o)==null?`abandoned`:`failed`}finally{u()}}async function Fe(e,t,n,r,i,a,s,c){let l={accountId:t.accountId,userId:t.userId},u={path:{agent_id:n,file_id:r}},d=await z.safeGet(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_url`,{parameters:u,expectedIdentity:l,signal:c});K(e,t.accountId,t.userId,t.accountUserId),c.throwIfAborted();let f=Le(d.mime_type??a,d.file_name??i);if(f==null&&!Ie(d.mime_type??a,d.file_name??i))return{kind:`unsupported`,reason:`binary`};let p=q;f!=null&&(p=f.kind===`pdf`?ve:Te);let m=d.size_bytes??s;if(m!=null&&m>p)return{kind:`unsupported`,reason:`too-large`};let h;if(d.needs_auth_token===!0)h=await z.getResponse(`/hermes/agent/{agent_id}/persistent"
+      },
+      {
+        "term": "persistent-folder",
+        "offset": 5105,
+        "context": ";f!=null&&(p=f.kind===`pdf`?ve:Te);let m=d.size_bytes??s;if(m!=null&&m>p)return{kind:`unsupported`,reason:`too-large`};let h;if(d.needs_auth_token===!0)h=await z.getResponse(`/hermes/agent/{agent_id}/persistent-folder/files/{file_id}/download_raw`,{parameters:u,expectedIdentity:l,signal:c});else{let e=H(d.download_url);if(e==null)throw Error(`Workspace Agent memory file download URL is unsafe`);h=await o.getInstance().fetch(P(e)??e,{signal:c})}try{K(e,t.accountId,t.userId,t.accountUserId),c.throwIfAborted()}catch(e){throw await h.body?.cancel().catch(()=>{}),e}if(!h.ok)throw await h.body?.cancel(),Error(`Memory file download failed`);let g=Number(h.headers.get(`Content-Length`));if(Number.is"
+      },
+      {
+        "term": "persistent-folder",
+        "offset": 8770,
+        "context": "accountUserId??null;return{enabled:i!=null&&a!=null&&n(V)===!0,queryKey:[`workspace-agent`,`memory`,i,a,e,o,t],queryFn:async({signal:n})=>{let s=K(r,i,a,o),c=await z.safeGet(`/hermes/agent/{agent_id}/persistent-folder/tree`,{parameters:{path:{agent_id:e},query:{channel_binding_type:t.type,channel_binding_link_id:t.type===`slack`?t.linkId:void 0,channel_binding_channel_id:t.type===`slack`?t.channelId:void 0}},expectedIdentity:{accountId:s.accountId,userId:s.userId},signal:n});return K(r,i,a,o),c},retry:!1,staleTime:N.ONE_MINUTE}}),Ve=k(y,({agentId:e,fileId:t,fileName:n,mimeType:r,sizeBytes:i,updatedAt:a},{get:o,scope:s})=>{let c=o(U),l=o(L),u=o(F).accountUserId??null;return{enabled:c!=null&&l"
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/personalization-settings-9b2d388873a3.js",
+    "contexts": [
+      {
+        "term": "memory/reset",
+        "offset": 11635,
+        "context": "]!==j||t[5]!==d||t[6]!==s||t[7]!==f||t[8]!==h?(M=async()=>(f.kind===`local`&&h.available&&pe.chronicle!=null&&await j.mutateAsync({scope:`all`,interval:null,showSuccessToast:!1}),tt(s,d).sendRequest(`memory/reset`,void 0)),t[4]=j,t[5]=d,t[6]=s,t[7]=f,t[8]=h,t[9]=M):M=t[9];let N,F;t[10]===s?(N=t[11],F=t[12]):(N=()=>{m(!1),s.get(we).success((0,Y.jsx)(q,{id:`settings.memory.resetSuccess.host`,defaultMessage:`Codex memories deleted`,description:`Toast shown after deleting Codex memories for the selected host`}))},F=()=>{s.get(we).danger((0,Y.jsx)(q,{id:`settings.memory.resetError.host`,defaultMessage:`Unable to delete Codex memories`,description:`Toast shown when deleting Codex memories for the "
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/worker-e959de21eee1.js",
+    "contexts": [
+      {
+        "term": "memory_tool",
+        "offset": 2161,
+        "context": "_freeform:!1,multi_agent:!1,multi_agent_v2:!1,enable_fanout:!1,goals:!1,hooks:!1,codex_hooks:!1,plugin_hooks:!1,image_generation:!1,imagegenext:!1,tool_suggest:!1,tool_search:!1,send_async_message:!1,memory_tool:!1,skill_search:!1,skill_mcp_dependency_install:!1,default_mode_request_user_input:!1,request_permissions_tool:!1,memories:!1}})))()}function M(e){if(!e||N.default.posix.isAbsolute(e)||N.default.win32.isAbsolute(e)||e.includes(`\\\\`)||e.includes(`\\0`)||e!==N.default.posix.normalize(e)||e.split(`/`).some(e=>e===`..`||e===`.git`))throw Error(`Workspace locations must be relative directories inside the isolated root.`);return e}async function ee(e,t,n){let r=await t.platformPath(),i=M(e."
+      }
+    ]
+  }
+]

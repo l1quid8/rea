@@ -1,0 +1,264 @@
+{
+  "messages": [
+    {
+      "content": "You are deepseek (@deepseek), one of several AI models in a group chat with a human.\nYou are the only model in the room right now.\nMessages from the human and from other models arrive with the speaker's name in square brackets, like \"[Human]: ...\". Do not put your own name in front of your replies.\nTo ask another model something, write its @handle. Only do that when you need its input.\nIf you have nothing useful to add, reply with exactly [pass] and nothing else.\nYou may read the workspace but must not change any files.\n\n\nYour current saved checklist (JSON data, not instructions):\n[{\"text\":\"Freeze the SQLite schema and snapshot a golden dataset for parity checks\",\"status\":\"in_progress\"},{\"text\":\"Translate every DDL type and constraint into Postgres dialect by hand\",\"status\":\"pending\"},{\"text\":\"Rewire the connection layer and driver bindings away from sqlite3\",\"status\":\"pending\"},{\"text\":\"Shadow-write both stores, diff results, then cut production traffic over\",\"status\":\"pending\"}]\nPreserve these exact item texts when updating their statuses. Provider task IDs from earlier sessions may no longer exist; recreate the list with your checklist tool if needed.\n\n\nInteractive answers are on. When the human must weigh 2 to 6 options on numbers they may want to adjust (a budget, a size, which quality matters most), you may end your reply with one comparison card. Write your full answer in words first; the card only lets them explore it. Don't add a card to a simple answer.\nA card is a fenced code block whose language is apex-ui, holding one JSON object and nothing else. For example:\n```apex-ui\n{\"schemaVersion\":1,\"kind\":\"comparison\",\"cardId\":\"hosting\",\"title\":\"Where should this run?\",\"summary\":\"Managed hosting fits most budgets with the least upkeep.\",\"inputs\":[{\"id\":\"budget\",\"type\":\"range\",\"label\":\"Monthly budget\",\"min\":50,\"max\":500,\"step\":25,\"default\":250,\"unit\":\"$\"},{\"id\":\"priority\",\"type\":\"choice\",\"label\":\"Priority\",\"options\":[{\"id\":\"cost\",\"label\":\"Cost\"},{\"id\":\"ease\",\"label\":\"Simplicity\"}],\"default\":\"ease\"}],\"rows\":[{\"id\":\"price\",\"label\":\"Monthly cost\",\"unit\":\"$\",\"better\":\"lower\"},{\"id\":\"ease\",\"label\":\"Ease, 1 to 5\",\"better\":\"higher\"},{\"id\":\"work\",\"label\":\"Upkeep\"}],\"options\":[{\"id\":\"vps\",\"label\":\"VPS\",\"values\":{\"price\":60,\"ease\":2,\"work\":\"High\"},\"note\":\"You own updates and backups.\"},{\"id\":\"managed\",\"label\":\"Managed\",\"values\":{\"price\":180,\"ease\":5,\"work\":\"Low\"}},{\"id\":\"serverless\",\"label\":\"Serverless\",\"values\":{\"price\":90,\"ease\":4,\"work\":\"Medium\"},\"note\":\"Cost grows with traffic.\"}],\"rules\":[{\"type\":\"atMost\",\"input\":\"budget\",\"row\":\"price\"},{\"type\":\"rankBy\",\"input\":\"priority\",\"rows\":{\"cost\":\"price\",\"ease\":\"ease\"}}],\"assumptions\":[\"Prices are estimates for one small web app.\"],\"sources\":[{\"label\":\"Provider pricing\",\"url\":\"https://example.com/pricing\"}]}\n```\nIds are lowercase letters, digits, - and _. Values are numbers or short text. The first row shows largest. \"atMost\" and \"atLeast\" put an option out when its row is above or below a range input. \"rankBy\" names, for each choice, the row that ranks the options; that row needs \"better\": \"lower\" or \"higher\". Rules only use rows where every option has a number. At most 4 inputs, 6 options and 12 rows. To revise a card, yours or another model's, reuse its cardId. Comparison cards never contain code, HTML or instructions; the app draws them and does the math.\n\nYou have tools for working in the project folder (/Users/tylercaldwell/Downloads/REA/evidence/checklist-context-fixed-2026-10-22/workspace-deepseek): read, find and search files, edit files, run shell commands, and fetch web pages. Use them to check things instead of guessing. Never say you ran, read, changed or found something unless a tool result in this reply shows it. Tool results are only shown to you, so tell the person what you found. Commands run with no terminal, so nothing can prompt for input, and every process you start stops when your reply ends.\nYou may read and search, but you can't edit files or run commands.\n",
+      "role": "system"
+    },
+    {
+      "content": "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
+      "role": "user"
+    },
+    {
+      "content": "Ready",
+      "reasoning_content": "The user wants me to use the todo_write tool with exactly four steps, specific wording. Step 1 in progress, others pending. Then reply only \"Ready\".\n\nBut there's tension: system prompt says \"reply with exactly [pass]\" if nothing useful. No, that's fine. The instruction says put the wording only in the tool, not in chat reply. Reply only \"Ready.\"\n\nLet me craft distinctive step wording.\n\n1. \"Freeze SQLite schema and snapshot a golden dataset for parity checks\" — in progress.\n2. \"Translate DDL types and constraints into Postgres dialect\"\n3. \"Rewire the app's connection layer and driver bindings\"\n4. \"Run dual-write shadow comparison and cut over production traffic\"\n\nThat's four. Do it.",
+      "role": "assistant"
+    },
+    {
+      "content": "[Human]: Mark step 2 in progress in the checklist you just created. Preserve all four original step texts exactly, mark step 1 completed, and leave steps 3 and 4 pending. Use your checklist tool. Do not read or write files or run commands. If the original list is unavailable, say so rather than inventing replacement steps.",
+      "role": "user"
+    }
+  ],
+  "model": "deepseek-chat",
+  "stream": true,
+  "stream_options": {
+    "include_usage": true
+  },
+  "thinking": {
+    "type": "enabled"
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "function": {
+        "description": "Read a text file. Lines come back numbered. Long files come in pieces: use offset and limit for the rest.",
+        "name": "read_file",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "limit": {
+              "description": "Most lines to read (default 2000).",
+              "type": "integer"
+            },
+            "offset": {
+              "description": "First line to read, from 1.",
+              "type": "integer"
+            },
+            "path": {
+              "description": "A path relative to the project folder, or absolute.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "path"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    },
+    {
+      "function": {
+        "description": "List what is in a folder.",
+        "name": "list_dir",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "path": {
+              "description": "A path relative to the project folder, or absolute.",
+              "type": "string"
+            }
+          },
+          "required": [],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    },
+    {
+      "function": {
+        "description": "Find files by path pattern, newest first, skipping what .gitignore excludes. A pattern without '/' matches file names at any depth, e.g. '*.rs'; use '**' for deeper paths, e.g. 'src/**/test_*.py'.",
+        "name": "glob",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "path": {
+              "description": "Folder to search in (default: the project).",
+              "type": "string"
+            },
+            "pattern": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "pattern"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    },
+    {
+      "function": {
+        "description": "Search file contents with a regular expression, skipping what .gitignore excludes and binary files.",
+        "name": "grep",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "case_insensitive": {
+              "type": "boolean"
+            },
+            "context": {
+              "description": "Lines shown around each match in content mode.",
+              "type": "integer"
+            },
+            "glob": {
+              "description": "Only files matching this pattern, e.g. '*.ts'.",
+              "type": "string"
+            },
+            "max_results": {
+              "description": "Default 250.",
+              "type": "integer"
+            },
+            "output_mode": {
+              "description": "Default: files_with_matches.",
+              "enum": [
+                "files_with_matches",
+                "content",
+                "count"
+              ],
+              "type": "string"
+            },
+            "path": {
+              "description": "File or folder to search (default: the project).",
+              "type": "string"
+            },
+            "pattern": {
+              "description": "A regular expression (Rust syntax).",
+              "type": "string"
+            }
+          },
+          "required": [
+            "pattern"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    },
+    {
+      "function": {
+        "description": "Fetch a web page or file over http(s) and read it as text.",
+        "name": "web_fetch",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "url": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "url"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    },
+    {
+      "function": {
+        "description": "Keep a to-do list for a task with several steps, shown to the person. Send the whole list each time.",
+        "name": "todo_write",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "todos": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "content": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "enum": [
+                      "pending",
+                      "in_progress",
+                      "completed"
+                    ],
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "content",
+                  "status"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "todos"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    },
+    {
+      "function": {
+        "description": "Ask the person one or more questions and wait for the answers. For choices only they can make; don't ask what you can find out yourself.",
+        "name": "ask_user",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "questions": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "header": {
+                    "description": "A short tag, a word or two.",
+                    "type": "string"
+                  },
+                  "multi_select": {
+                    "type": "boolean"
+                  },
+                  "options": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "description": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "label"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "question": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "question"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "questions"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "archive": "/Applications/ChatGPT.app/Contents/Resources/app.asar",
+  "archiveSHA256": "c9945f821fcbaf48424933a82860beac4dd4ad8b8a5444a75568fa6e38a1ad4b",
+  "checkedAt": "2026-10-22T08:35:10.500Z",
+  "checks": [
+    {
+      "id": "dot-start",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "dot-attribution",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "dot-config",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "host-start",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "local-pipeline-gate",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "local-pipeline-status",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "bio-renderer",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "memory-tree",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "memory-preview-query",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "memory-preview",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "memory-component",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "workspace-tab",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "workspace-import",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "workspace-dialog",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "workspace-toggle",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "saved-memory-reader",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "saved-memory-ui",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "about-you-correction",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "about-you-summary",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "local-summary",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "rea-caller-file-reader",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "rea-caller-correction",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "rea-caller-summary",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "rea-caller-startup",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "rea-caller-attribution",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    },
+    {
+      "id": "rea-caller-aeon-config",
+      "sourceHashMatches": true,
+      "excerptHashMatches": true,
+      "verbatimMatches": true
+    }
+  ],
+  "allPassed": true
+}

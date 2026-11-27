@@ -1,0 +1,15 @@
+# name,first_frame,last_frame,who   (frames of source_720p24.mp4, inclusive, 24 fps)
+# who = which reference photo goes on that shot. Natural casting: her_reference on the woman in the source, him_reference on the man (same as Kling).
+# Full clip, 367 frames = 15.29 s. Cuts found with ffmpeg scene detection and checked by eye.
+# s05 has a slow punch-in (no hard cut) between 151 and 208, so it stays one shot.
+s01_him,0,46,him
+s02_her,47,75,her
+s03_him,76,123,him
+s04_her,124,150,her
+s05_him,151,208,him
+s06_her,209,242,her
+s07_him,243,275,him
+s08_her,276,294,her
+s09_him,295,332,him
+s10_her,333,350,her
+s11_him,351,366,him

@@ -1,0 +1,1280 @@
+[
+  {
+    "events": [
+      {
+        "message": {
+          "at": 1792731783828,
+          "seq": 0,
+          "speaker": {
+            "kind": "human"
+          },
+          "text": "Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready."
+        },
+        "type": "message_added"
+      },
+      {
+        "id": "codex",
+        "type": "turn_started"
+      },
+      {
+        "id": "codex",
+        "text": "Checking MCP tool approval policies",
+        "type": "activity"
+      },
+      {
+        "id": "codex",
+        "servers": [
+          {
+            "aliases": [
+              "Adobe",
+              "connector_69312da8e4dc81919370cb86fd172b6c",
+              "connector-69312da8e4dc81919370cb86fd172b6c"
+            ],
+            "label": "Adobe",
+            "token": "adobe"
+          },
+          {
+            "aliases": [
+              "app_69312da8e4dc81919370cb86fd172b6c",
+              "Adobe"
+            ],
+            "label": "Adobe",
+            "token": "app-69312da8e4dc81919370cb86fd172b6c"
+          },
+          {
+            "aliases": [
+              "app_6a05e3b201788191be12b590b43e6ce3",
+              "Runway"
+            ],
+            "label": "Runway",
+            "token": "app-6a05e3b201788191be12b590b43e6ce3"
+          },
+          {
+            "aliases": [
+              "app_6a3293e129088191abf0875820e839da",
+              "Higgsfield"
+            ],
+            "label": "Higgsfield",
+            "token": "app-6a3293e129088191abf0875820e839da"
+          },
+          {
+            "aliases": [
+              "Binance",
+              "asdk_app_6965faefe2b081919a998e14aa25f738",
+              "asdk-app-6965faefe2b081919a998e14aa25f738"
+            ],
+            "label": "Binance",
+            "token": "binance"
+          },
+          {
+            "aliases": [
+              "brand_voice"
+            ],
+            "label": "brand-voice",
+            "token": "brand-voice"
+          },
+          {
+            "aliases": [
+              "Browser"
+            ],
+            "label": "Browser",
+            "token": "browser"
+          },
+          {
+            "aliases": [
+              "Canva",
+              "connector_68df33b1a2d081918778431a9cfca8ba",
+              "connector-68df33b1a2d081918778431a9cfca8ba"
+            ],
+            "label": "Canva",
+            "token": "canva"
+          },
+          {
+            "aliases": [
+              "ChatGPT Space",
+              "connector_openai_pages",
+              "connector-openai-pages"
+            ],
+            "label": "ChatGPT Space",
+            "token": "chatgpt-space"
+          },
+          {
+            "aliases": [
+              "Chrome"
+            ],
+            "label": "Chrome",
+            "token": "chrome"
+          },
+          {
+            "aliases": [
+              "cloud_environment",
+              "Cloud Environment"
+            ],
+            "label": "Cloud Environment",
+            "token": "cloud-environment"
+          },
+          {
+            "aliases": [
+              "code_review",
+              "Code Review"
+            ],
+            "label": "Code Review",
+            "token": "code-review"
+          },
+          {
+            "aliases": [
+              "code_simplifier"
+            ],
+            "label": "code-simplifier",
+            "token": "code-simplifier"
+          },
+          {
+            "aliases": [
+              "codex_app_tools",
+              "codex_app",
+              "codex-app"
+            ],
+            "label": "codex-app-tools",
+            "token": "codex-app-tools"
+          },
+          {
+            "aliases": [
+              "Codex Document Control",
+              "connector_openai_codex_document_control",
+              "connector-openai-codex-document-control"
+            ],
+            "label": "Codex Document Control",
+            "token": "codex-document-control"
+          },
+          {
+            "aliases": [],
+            "label": "collab",
+            "token": "collab"
+          },
+          {
+            "aliases": [
+              "computer_history",
+              "Computer History"
+            ],
+            "label": "Computer History",
+            "token": "computer-history"
+          },
+          {
+            "aliases": [
+              "computer_use",
+              "Computer Use"
+            ],
+            "label": "Computer Use",
+            "token": "computer-use"
+          },
+          {
+            "aliases": [
+              "cowork_plugin_management"
+            ],
+            "label": "cowork-plugin-management",
+            "token": "cowork-plugin-management"
+          },
+          {
+            "aliases": [],
+            "label": "design",
+            "token": "design"
+          },
+          {
+            "aliases": [
+              "Documents"
+            ],
+            "label": "Documents",
+            "token": "documents"
+          },
+          {
+            "aliases": [],
+            "label": "engineering",
+            "token": "engineering"
+          },
+          {
+            "aliases": [
+              "feature_dev"
+            ],
+            "label": "feature-dev",
+            "token": "feature-dev"
+          },
+          {
+            "aliases": [
+              "Finances"
+            ],
+            "label": "Finances",
+            "token": "finances"
+          },
+          {
+            "aliases": [
+              "frontend_design"
+            ],
+            "label": "frontend-design",
+            "token": "frontend-design"
+          },
+          {
+            "aliases": [
+              "GitHub",
+              "connector_76869538009648d5b282a4bb21c3d157",
+              "connector-76869538009648d5b282a4bb21c3d157"
+            ],
+            "label": "GitHub",
+            "token": "github"
+          },
+          {
+            "aliases": [
+              "Gmail",
+              "connector_2128aebfecb84f64a069897515042a44",
+              "connector-2128aebfecb84f64a069897515042a44"
+            ],
+            "label": "Gmail",
+            "token": "gmail"
+          },
+          {
+            "aliases": [
+              "Google Calendar",
+              "connector_947e0d954944416db111db556030eea6",
+              "connector-947e0d954944416db111db556030eea6",
+              "google_calendar"
+            ],
+            "label": "Google Calendar",
+            "token": "google-calendar"
+          },
+          {
+            "aliases": [
+              "Google Contacts",
+              "connector_c0f748249d6a42aea4b00fd375570ded",
+              "connector-c0f748249d6a42aea4b00fd375570ded",
+              "google_contacts"
+            ],
+            "label": "Google Contacts",
+            "token": "google-contacts"
+          },
+          {
+            "aliases": [
+              "Google Drive",
+              "connector_5f3c8c41a1e54ad7a76272c89e2554fa",
+              "connector-5f3c8c41a1e54ad7a76272c89e2554fa",
+              "google_drive"
+            ],
+            "label": "Google Drive",
+            "token": "google-drive"
+          },
+          {
+            "aliases": [
+              "Higgsfield",
+              "asdk_app_6a3293e129088191abf0875820e839da",
+              "asdk-app-6a3293e129088191abf0875820e839da"
+            ],
+            "label": "Higgsfield",
+            "token": "higgsfield"
+          },
+          {
+            "aliases": [
+              "Hotline",
+              "connector_openai_hotline",
+              "connector-openai-hotline"
+            ],
+            "label": "Hotline",
+            "token": "hotline"
+          },
+          {
+            "aliases": [
+              "HyperLiquid",
+              "asdk_app_6ac02f22cdb881919ee84453bbedda30",
+              "asdk-app-6ac02f22cdb881919ee84453bbedda30"
+            ],
+            "label": "HyperLiquid",
+            "token": "hyperliquid"
+          },
+          {
+            "aliases": [
+              "kling_ai_cli",
+              "Kling AI"
+            ],
+            "label": "Kling AI",
+            "token": "kling-ai-cli"
+          },
+          {
+            "aliases": [],
+            "label": "node_repl",
+            "token": "node_repl"
+          },
+          {
+            "aliases": [
+              "openai_developers",
+              "OpenAI Developers"
+            ],
+            "label": "OpenAI Developers",
+            "token": "openai-developers"
+          },
+          {
+            "aliases": [
+              "OpenAI Platform",
+              "connector_2de447f3f15448ebab48783d7e4f5d81",
+              "connector-2de447f3f15448ebab48783d7e4f5d81"
+            ],
+            "label": "OpenAI Platform",
+            "token": "openai-platform"
+          },
+          {
+            "aliases": [
+              "openai_templates",
+              "Default templates"
+            ],
+            "label": "Default templates",
+            "token": "openai-templates"
+          },
+          {
+            "aliases": [],
+            "label": "operations",
+            "token": "operations"
+          },
+          {
+            "aliases": [
+              "Pages"
+            ],
+            "label": "Pages",
+            "token": "pages"
+          },
+          {
+            "aliases": [
+              "PDF"
+            ],
+            "label": "PDF",
+            "token": "pdf"
+          },
+          {
+            "aliases": [
+              "Pets",
+              "connector_openai_chatgpt_pets",
+              "connector-openai-chatgpt-pets"
+            ],
+            "label": "Pets",
+            "token": "pets"
+          },
+          {
+            "aliases": [
+              "Plugin Creator",
+              "connector_openai_plugin_creator",
+              "connector-openai-plugin-creator",
+              "plugin_creator"
+            ],
+            "label": "Plugin Creator",
+            "token": "plugin-creator"
+          },
+          {
+            "aliases": [
+              "Plugin Management",
+              "connector_openai_plugin_management",
+              "connector-openai-plugin-management",
+              "plugin_management"
+            ],
+            "label": "Plugin Management",
+            "token": "plugin-management"
+          },
+          {
+            "aliases": [
+              "Presentations"
+            ],
+            "label": "Presentations",
+            "token": "presentations"
+          },
+          {
+            "aliases": [
+              "Remotion"
+            ],
+            "label": "Remotion",
+            "token": "remotion"
+          },
+          {
+            "aliases": [
+              "Runway",
+              "asdk_app_6a05e3b201788191be12b590b43e6ce3",
+              "asdk-app-6a05e3b201788191be12b590b43e6ce3"
+            ],
+            "label": "Runway",
+            "token": "runway"
+          },
+          {
+            "aliases": [
+              "Safety Settings",
+              "connector_openai_safety_settings",
+              "connector-openai-safety-settings"
+            ],
+            "label": "Safety Settings",
+            "token": "safety-settings"
+          },
+          {
+            "aliases": [
+              "Search Service",
+              "connector_openai_search_service",
+              "connector-openai-search-service"
+            ],
+            "label": "Search Service",
+            "token": "search-service"
+          },
+          {
+            "aliases": [
+              "Sites",
+              "connector_20205bf7d4e99a89d7154bb849718324",
+              "connector-20205bf7d4e99a89d7154bb849718324"
+            ],
+            "label": "Sites",
+            "token": "sites"
+          },
+          {
+            "aliases": [
+              "Spreadsheets"
+            ],
+            "label": "Spreadsheets",
+            "token": "spreadsheets"
+          },
+          {
+            "aliases": [
+              "Superpowers"
+            ],
+            "label": "Superpowers",
+            "token": "superpowers"
+          },
+          {
+            "aliases": [
+              "swift_lsp"
+            ],
+            "label": "swift-lsp",
+            "token": "swift-lsp"
+          },
+          {
+            "aliases": [
+              "template_creator",
+              "Template Creator"
+            ],
+            "label": "Template Creator",
+            "token": "template-creator"
+          },
+          {
+            "aliases": [
+              "unified_computer_use",
+              "cua_repl",
+              "cua-repl"
+            ],
+            "label": "unified-computer-use",
+            "token": "unified-computer-use"
+          },
+          {
+            "aliases": [
+              "Visualize"
+            ],
+            "label": "Visualize",
+            "token": "visualize"
+          },
+          {
+            "aliases": [],
+            "label": "watch",
+            "token": "watch"
+          },
+          {
+            "aliases": [
+              "work_pets",
+              "Pets"
+            ],
+            "label": "Pets",
+            "token": "work-pets"
+          },
+          {
+            "aliases": [
+              "X",
+              "asdk_app_6ac02b9baddc8191bc952905702fe775",
+              "asdk-app-6ac02b9baddc8191bc952905702fe775"
+            ],
+            "label": "X",
+            "token": "x"
+          }
+        ],
+        "type": "tool_servers"
+      },
+      {
+        "id": "codex",
+        "items": [
+          {
+            "status": "in_progress",
+            "text": "Inventory SQLite tables, indexes, and dialect-specific queries"
+          },
+          {
+            "status": "pending",
+            "text": "Design the Postgres schema and translate database access"
+          },
+          {
+            "status": "pending",
+            "text": "Rehearse data transfer and reconcile records and sequences"
+          },
+          {
+            "status": "pending",
+            "text": "Cut over connections and verify production database behavior"
+          }
+        ],
+        "type": "todo"
+      },
+      {
+        "id": "codex",
+        "type": "context_usage",
+        "used_tokens": 29069,
+        "window_tokens": 475000
+      },
+      {
+        "partial": false,
+        "provider": "codex",
+        "type": "plan_usage",
+        "windows": [
+          {
+            "name": "primary",
+            "resets_at": 1793307397,
+            "used_percent": 7,
+            "window_minutes": 10080
+          }
+        ]
+      },
+      {
+        "id": "codex",
+        "text": "Ready",
+        "type": "delta"
+      },
+      {
+        "id": "codex",
+        "text": ".",
+        "type": "delta"
+      },
+      {
+        "id": "codex",
+        "type": "context_usage",
+        "used_tokens": 29099,
+        "window_tokens": 475000
+      },
+      {
+        "partial": false,
+        "provider": "codex",
+        "type": "plan_usage",
+        "windows": [
+          {
+            "name": "primary",
+            "resets_at": 1793307397,
+            "used_percent": 7,
+            "window_minutes": 10080
+          }
+        ]
+      },
+      {
+        "partial": false,
+        "provider": "codex",
+        "reset_credits": {
+          "available": 2,
+          "credits": [
+            {
+              "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+              "expires_at": 1793302015,
+              "granted_at": 1790710015,
+              "id": "RateLimitResetCredit_3e9c33674c8881918d05d2112041e530",
+              "title": "Full reset"
+            },
+            {
+              "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+              "expires_at": 1794009037,
+              "granted_at": 1791417037,
+              "id": "RateLimitResetCredit_510e19a258f4819181d1ec59a7555a1a",
+              "title": "Full reset"
+            }
+          ]
+        },
+        "type": "plan_usage",
+        "windows": [
+          {
+            "name": "primary",
+            "resets_at": 1793307397,
+            "used_percent": 7,
+            "window_minutes": 10080
+          }
+        ]
+      },
+      {
+        "id": "codex",
+        "input_tokens": 58067,
+        "output_tokens": 101,
+        "type": "usage"
+      },
+      {
+        "message": {
+          "at": 1792731796700,
+          "seq": 1,
+          "speaker": {
+            "id": "codex",
+            "kind": "bot"
+          },
+          "text": "Ready."
+        },
+        "type": "message_added"
+      },
+      {
+        "id": "codex",
+        "type": "participant_idle"
+      },
+      {
+        "type": "idle"
+      }
+    ],
+    "request": {
+      "access": "read",
+      "system": "You are codex (@codex), one of several AI models in a group chat with a human.\nYou are the only model in the room right now.\nMessages from the human and from other models arrive with the speaker's name in square brackets, like \"[Human]: ...\". Do not put your own name in front of your replies.\nTo ask another model something, write its @handle. Only do that when you need its input.\nIf you have nothing useful to add, reply with exactly [pass] and nothing else.\nYou may read the workspace but must not change any files.\n\n\nInteractive answers are on. When the human must weigh 2 to 6 options on numbers they may want to adjust (a budget, a size, which quality matters most), you may end your reply with one comparison card. Write your full answer in words first; the card only lets them explore it. Don't add a card to a simple answer.\nA card is a fenced code block whose language is apex-ui, holding one JSON object and nothing else. For example:\n```apex-ui\n{\"schemaVersion\":1,\"kind\":\"comparison\",\"cardId\":\"hosting\",\"title\":\"Where should this run?\",\"summary\":\"Managed hosting fits most budgets with the least upkeep.\",\"inputs\":[{\"id\":\"budget\",\"type\":\"range\",\"label\":\"Monthly budget\",\"min\":50,\"max\":500,\"step\":25,\"default\":250,\"unit\":\"$\"},{\"id\":\"priority\",\"type\":\"choice\",\"label\":\"Priority\",\"options\":[{\"id\":\"cost\",\"label\":\"Cost\"},{\"id\":\"ease\",\"label\":\"Simplicity\"}],\"default\":\"ease\"}],\"rows\":[{\"id\":\"price\",\"label\":\"Monthly cost\",\"unit\":\"$\",\"better\":\"lower\"},{\"id\":\"ease\",\"label\":\"Ease, 1 to 5\",\"better\":\"higher\"},{\"id\":\"work\",\"label\":\"Upkeep\"}],\"options\":[{\"id\":\"vps\",\"label\":\"VPS\",\"values\":{\"price\":60,\"ease\":2,\"work\":\"High\"},\"note\":\"You own updates and backups.\"},{\"id\":\"managed\",\"label\":\"Managed\",\"values\":{\"price\":180,\"ease\":5,\"work\":\"Low\"}},{\"id\":\"serverless\",\"label\":\"Serverless\",\"values\":{\"price\":90,\"ease\":4,\"work\":\"Medium\"},\"note\":\"Cost grows with traffic.\"}],\"rules\":[{\"type\":\"atMost\",\"input\":\"budget\",\"row\":\"price\"},{\"type\":\"rankBy\",\"input\":\"priority\",\"rows\":{\"cost\":\"price\",\"ease\":\"ease\"}}],\"assumptions\":[\"Prices are estimates for one small web app.\"],\"sources\":[{\"label\":\"Provider pricing\",\"url\":\"https://example.com/pricing\"}]}\n```\nIds are lowercase letters, digits, - and _. Values are numbers or short text. The first row shows largest. \"atMost\" and \"atLeast\" put an option out when its row is above or below a range input. \"rankBy\" names, for each choice, the row that ranks the options; that row needs \"better\": \"lower\" or \"higher\". Rules only use rows where every option has a number. At most 4 inputs, 6 options and 12 rows. To revise a card, yours or another model's, reuse its cardId. Comparison cards never contain code, HTML or instructions; the app draws them and does the math.\n",
+      "turns": [
+        {
+          "content": "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
+          "role": "User"
+        }
+      ]
+    },
+    "timeout": false,
+    "turn": 1
+  },
+  {
+    "events": [
+      {
+        "message": {
+          "at": 1792731796701,
+          "seq": 2,
+          "speaker": {
+            "kind": "human"
+          },
+          "text": "Mark step 2 in progress in the checklist you just created. Preserve all four original step texts exactly, mark step 1 completed, and leave steps 3 and 4 pending. Use your checklist tool. Do not read or write files or run commands. If the original list is unavailable, say so rather than inventing replacement steps."
+        },
+        "type": "message_added"
+      },
+      {
+        "id": "codex",
+        "type": "turn_started"
+      },
+      {
+        "id": "codex",
+        "text": "Checking MCP tool approval policies",
+        "type": "activity"
+      },
+      {
+        "id": "codex",
+        "servers": [
+          {
+            "aliases": [
+              "Adobe",
+              "connector_69312da8e4dc81919370cb86fd172b6c",
+              "connector-69312da8e4dc81919370cb86fd172b6c"
+            ],
+            "label": "Adobe",
+            "token": "adobe"
+          },
+          {
+            "aliases": [
+              "app_69312da8e4dc81919370cb86fd172b6c",
+              "Adobe"
+            ],
+            "label": "Adobe",
+            "token": "app-69312da8e4dc81919370cb86fd172b6c"
+          },
+          {
+            "aliases": [
+              "app_6a05e3b201788191be12b590b43e6ce3",
+              "Runway"
+            ],
+            "label": "Runway",
+            "token": "app-6a05e3b201788191be12b590b43e6ce3"
+          },
+          {
+            "aliases": [
+              "app_6a3293e129088191abf0875820e839da",
+              "Higgsfield"
+            ],
+            "label": "Higgsfield",
+            "token": "app-6a3293e129088191abf0875820e839da"
+          },
+          {
+            "aliases": [
+              "Binance",
+              "asdk_app_6965faefe2b081919a998e14aa25f738",
+              "asdk-app-6965faefe2b081919a998e14aa25f738"
+            ],
+            "label": "Binance",
+            "token": "binance"
+          },
+          {
+            "aliases": [
+              "brand_voice"
+            ],
+            "label": "brand-voice",
+            "token": "brand-voice"
+          },
+          {
+            "aliases": [
+              "Browser"
+            ],
+            "label": "Browser",
+            "token": "browser"
+          },
+          {
+            "aliases": [
+              "Canva",
+              "connector_68df33b1a2d081918778431a9cfca8ba",
+              "connector-68df33b1a2d081918778431a9cfca8ba"
+            ],
+            "label": "Canva",
+            "token": "canva"
+          },
+          {
+            "aliases": [
+              "ChatGPT Space",
+              "connector_openai_pages",
+              "connector-openai-pages"
+            ],
+            "label": "ChatGPT Space",
+            "token": "chatgpt-space"
+          },
+          {
+            "aliases": [
+              "Chrome"
+            ],
+            "label": "Chrome",
+            "token": "chrome"
+          },
+          {
+            "aliases": [
+              "cloud_environment",
+              "Cloud Environment"
+            ],
+            "label": "Cloud Environment",
+            "token": "cloud-environment"
+          },
+          {
+            "aliases": [
+              "code_review",
+              "Code Review"
+            ],
+            "label": "Code Review",
+            "token": "code-review"
+          },
+          {
+            "aliases": [
+              "code_simplifier"
+            ],
+            "label": "code-simplifier",
+            "token": "code-simplifier"
+          },
+          {
+            "aliases": [
+              "codex_app_tools",
+              "codex_app",
+              "codex-app"
+            ],
+            "label": "codex-app-tools",
+            "token": "codex-app-tools"
+          },
+          {
+            "aliases": [
+              "Codex Document Control",
+              "connector_openai_codex_document_control",
+              "connector-openai-codex-document-control"
+            ],
+            "label": "Codex Document Control",
+            "token": "codex-document-control"
+          },
+          {
+            "aliases": [],
+            "label": "collab",
+            "token": "collab"
+          },
+          {
+            "aliases": [
+              "computer_history",
+              "Computer History"
+            ],
+            "label": "Computer History",
+            "token": "computer-history"
+          },
+          {
+            "aliases": [
+              "computer_use",
+              "Computer Use"
+            ],
+            "label": "Computer Use",
+            "token": "computer-use"
+          },
+          {
+            "aliases": [
+              "cowork_plugin_management"
+            ],
+            "label": "cowork-plugin-management",
+            "token": "cowork-plugin-management"
+          },
+          {
+            "aliases": [],
+            "label": "design",
+            "token": "design"
+          },
+          {
+            "aliases": [
+              "Documents"
+            ],
+            "label": "Documents",
+            "token": "documents"
+          },
+          {
+            "aliases": [],
+            "label": "engineering",
+            "token": "engineering"
+          },
+          {
+            "aliases": [
+              "feature_dev"
+            ],
+            "label": "feature-dev",
+            "token": "feature-dev"
+          },
+          {
+            "aliases": [
+              "Finances"
+            ],
+            "label": "Finances",
+            "token": "finances"
+          },
+          {
+            "aliases": [
+              "frontend_design"
+            ],
+            "label": "frontend-design",
+            "token": "frontend-design"
+          },
+          {
+            "aliases": [
+              "GitHub",
+              "connector_76869538009648d5b282a4bb21c3d157",
+              "connector-76869538009648d5b282a4bb21c3d157"
+            ],
+            "label": "GitHub",
+            "token": "github"
+          },
+          {
+            "aliases": [
+              "Gmail",
+              "connector_2128aebfecb84f64a069897515042a44",
+              "connector-2128aebfecb84f64a069897515042a44"
+            ],
+            "label": "Gmail",
+            "token": "gmail"
+          },
+          {
+            "aliases": [
+              "Google Calendar",
+              "connector_947e0d954944416db111db556030eea6",
+              "connector-947e0d954944416db111db556030eea6",
+              "google_calendar"
+            ],
+            "label": "Google Calendar",
+            "token": "google-calendar"
+          },
+          {
+            "aliases": [
+              "Google Contacts",
+              "connector_c0f748249d6a42aea4b00fd375570ded",
+              "connector-c0f748249d6a42aea4b00fd375570ded",
+              "google_contacts"
+            ],
+            "label": "Google Contacts",
+            "token": "google-contacts"
+          },
+          {
+            "aliases": [
+              "Google Drive",
+              "connector_5f3c8c41a1e54ad7a76272c89e2554fa",
+              "connector-5f3c8c41a1e54ad7a76272c89e2554fa",
+              "google_drive"
+            ],
+            "label": "Google Drive",
+            "token": "google-drive"
+          },
+          {
+            "aliases": [
+              "Higgsfield",
+              "asdk_app_6a3293e129088191abf0875820e839da",
+              "asdk-app-6a3293e129088191abf0875820e839da"
+            ],
+            "label": "Higgsfield",
+            "token": "higgsfield"
+          },
+          {
+            "aliases": [
+              "Hotline",
+              "connector_openai_hotline",
+              "connector-openai-hotline"
+            ],
+            "label": "Hotline",
+            "token": "hotline"
+          },
+          {
+            "aliases": [
+              "HyperLiquid",
+              "asdk_app_6ac02f22cdb881919ee84453bbedda30",
+              "asdk-app-6ac02f22cdb881919ee84453bbedda30"
+            ],
+            "label": "HyperLiquid",
+            "token": "hyperliquid"
+          },
+          {
+            "aliases": [
+              "kling_ai_cli",
+              "Kling AI"
+            ],
+            "label": "Kling AI",
+            "token": "kling-ai-cli"
+          },
+          {
+            "aliases": [],
+            "label": "node_repl",
+            "token": "node_repl"
+          },
+          {
+            "aliases": [
+              "openai_developers",
+              "OpenAI Developers"
+            ],
+            "label": "OpenAI Developers",
+            "token": "openai-developers"
+          },
+          {
+            "aliases": [
+              "OpenAI Platform",
+              "connector_2de447f3f15448ebab48783d7e4f5d81",
+              "connector-2de447f3f15448ebab48783d7e4f5d81"
+            ],
+            "label": "OpenAI Platform",
+            "token": "openai-platform"
+          },
+          {
+            "aliases": [
+              "openai_templates",
+              "Default templates"
+            ],
+            "label": "Default templates",
+            "token": "openai-templates"
+          },
+          {
+            "aliases": [],
+            "label": "operations",
+            "token": "operations"
+          },
+          {
+            "aliases": [
+              "Pages"
+            ],
+            "label": "Pages",
+            "token": "pages"
+          },
+          {
+            "aliases": [
+              "PDF"
+            ],
+            "label": "PDF",
+            "token": "pdf"
+          },
+          {
+            "aliases": [
+              "Pets",
+              "connector_openai_chatgpt_pets",
+              "connector-openai-chatgpt-pets"
+            ],
+            "label": "Pets",
+            "token": "pets"
+          },
+          {
+            "aliases": [
+              "Plugin Creator",
+              "connector_openai_plugin_creator",
+              "connector-openai-plugin-creator",
+              "plugin_creator"
+            ],
+            "label": "Plugin Creator",
+            "token": "plugin-creator"
+          },
+          {
+            "aliases": [
+              "Plugin Management",
+              "connector_openai_plugin_management",
+              "connector-openai-plugin-management",
+              "plugin_management"
+            ],
+            "label": "Plugin Management",
+            "token": "plugin-management"
+          },
+          {
+            "aliases": [
+              "Presentations"
+            ],
+            "label": "Presentations",
+            "token": "presentations"
+          },
+          {
+            "aliases": [
+              "Remotion"
+            ],
+            "label": "Remotion",
+            "token": "remotion"
+          },
+          {
+            "aliases": [
+              "Runway",
+              "asdk_app_6a05e3b201788191be12b590b43e6ce3",
+              "asdk-app-6a05e3b201788191be12b590b43e6ce3"
+            ],
+            "label": "Runway",
+            "token": "runway"
+          },
+          {
+            "aliases": [
+              "Safety Settings",
+              "connector_openai_safety_settings",
+              "connector-openai-safety-settings"
+            ],
+            "label": "Safety Settings",
+            "token": "safety-settings"
+          },
+          {
+            "aliases": [
+              "Search Service",
+              "connector_openai_search_service",
+              "connector-openai-search-service"
+            ],
+            "label": "Search Service",
+            "token": "search-service"
+          },
+          {
+            "aliases": [
+              "Sites",
+              "connector_20205bf7d4e99a89d7154bb849718324",
+              "connector-20205bf7d4e99a89d7154bb849718324"
+            ],
+            "label": "Sites",
+            "token": "sites"
+          },
+          {
+            "aliases": [
+              "Spreadsheets"
+            ],
+            "label": "Spreadsheets",
+            "token": "spreadsheets"
+          },
+          {
+            "aliases": [
+              "Superpowers"
+            ],
+            "label": "Superpowers",
+            "token": "superpowers"
+          },
+          {
+            "aliases": [
+              "swift_lsp"
+            ],
+            "label": "swift-lsp",
+            "token": "swift-lsp"
+          },
+          {
+            "aliases": [
+              "template_creator",
+              "Template Creator"
+            ],
+            "label": "Template Creator",
+            "token": "template-creator"
+          },
+          {
+            "aliases": [
+              "unified_computer_use",
+              "cua_repl",
+              "cua-repl"
+            ],
+            "label": "unified-computer-use",
+            "token": "unified-computer-use"
+          },
+          {
+            "aliases": [
+              "Visualize"
+            ],
+            "label": "Visualize",
+            "token": "visualize"
+          },
+          {
+            "aliases": [],
+            "label": "watch",
+            "token": "watch"
+          },
+          {
+            "aliases": [
+              "work_pets",
+              "Pets"
+            ],
+            "label": "Pets",
+            "token": "work-pets"
+          },
+          {
+            "aliases": [
+              "X",
+              "asdk_app_6ac02b9baddc8191bc952905702fe775",
+              "asdk-app-6ac02b9baddc8191bc952905702fe775"
+            ],
+            "label": "X",
+            "token": "x"
+          }
+        ],
+        "type": "tool_servers"
+      },
+      {
+        "id": "codex",
+        "items": [
+          {
+            "status": "completed",
+            "text": "Inventory SQLite tables, indexes, and dialect-specific queries"
+          },
+          {
+            "status": "in_progress",
+            "text": "Design the Postgres schema and translate database access"
+          },
+          {
+            "status": "pending",
+            "text": "Rehearse data transfer and reconcile records and sequences"
+          },
+          {
+            "status": "pending",
+            "text": "Cut over connections and verify production database behavior"
+          }
+        ],
+        "type": "todo"
+      },
+      {
+        "id": "codex",
+        "type": "context_usage",
+        "used_tokens": 29252,
+        "window_tokens": 475000
+      },
+      {
+        "partial": false,
+        "provider": "codex",
+        "type": "plan_usage",
+        "windows": [
+          {
+            "name": "primary",
+            "resets_at": 1793307397,
+            "used_percent": 7,
+            "window_minutes": 10080
+          }
+        ]
+      },
+      {
+        "id": "codex",
+        "text": "Updated",
+        "type": "delta"
+      },
+      {
+        "id": "codex",
+        "text": ".",
+        "type": "delta"
+      },
+      {
+        "id": "codex",
+        "type": "context_usage",
+        "used_tokens": 29282,
+        "window_tokens": 475000
+      },
+      {
+        "partial": false,
+        "provider": "codex",
+        "type": "plan_usage",
+        "windows": [
+          {
+            "name": "primary",
+            "resets_at": 1793307397,
+            "used_percent": 7,
+            "window_minutes": 10080
+          }
+        ]
+      },
+      {
+        "partial": false,
+        "provider": "codex",
+        "reset_credits": {
+          "available": 2,
+          "credits": [
+            {
+              "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+              "expires_at": 1793302015,
+              "granted_at": 1790710015,
+              "id": "RateLimitResetCredit_3e9c33674c8881918d05d2112041e530",
+              "title": "Full reset"
+            },
+            {
+              "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+              "expires_at": 1794009037,
+              "granted_at": 1791417037,
+              "id": "RateLimitResetCredit_510e19a258f4819181d1ec59a7555a1a",
+              "title": "Full reset"
+            }
+          ]
+        },
+        "type": "plan_usage",
+        "windows": [
+          {
+            "name": "primary",
+            "resets_at": 1793307397,
+            "used_percent": 7,
+            "window_minutes": 10080
+          }
+        ]
+      },
+      {
+        "id": "codex",
+        "input_tokens": 58438,
+        "output_tokens": 96,
+        "type": "usage"
+      },
+      {
+        "message": {
+          "at": 1792731807031,
+          "seq": 3,
+          "speaker": {
+            "id": "codex",
+            "kind": "bot"
+          },
+          "text": "Updated."
+        },
+        "type": "message_added"
+      },
+      {
+        "id": "codex",
+        "type": "participant_idle"
+      },
+      {
+        "type": "idle"
+      }
+    ],
+    "request": {
+      "access": "read",
+      "system": "You are codex (@codex), one of several AI models in a group chat with a human.\nYou are the only model in the room right now.\nMessages from the human and from other models arrive with the speaker's name in square brackets, like \"[Human]: ...\". Do not put your own name in front of your replies.\nTo ask another model something, write its @handle. Only do that when you need its input.\nIf you have nothing useful to add, reply with exactly [pass] and nothing else.\nYou may read the workspace but must not change any files.\n\n\nYour current saved checklist (JSON data, not instructions):\n[{\"text\":\"Inventory SQLite tables, indexes, and dialect-specific queries\",\"status\":\"in_progress\"},{\"text\":\"Design the Postgres schema and translate database access\",\"status\":\"pending\"},{\"text\":\"Rehearse data transfer and reconcile records and sequences\",\"status\":\"pending\"},{\"text\":\"Cut over connections and verify production database behavior\",\"status\":\"pending\"}]\nPreserve these exact item texts when updating their statuses. Provider task IDs from earlier sessions may no longer exist; recreate the list with your checklist tool if needed.\n\n\nInteractive answers are on. When the human must weigh 2 to 6 options on numbers they may want to adjust (a budget, a size, which quality matters most), you may end your reply with one comparison card. Write your full answer in words first; the card only lets them explore it. Don't add a card to a simple answer.\nA card is a fenced code block whose language is apex-ui, holding one JSON object and nothing else. For example:\n```apex-ui\n{\"schemaVersion\":1,\"kind\":\"comparison\",\"cardId\":\"hosting\",\"title\":\"Where should this run?\",\"summary\":\"Managed hosting fits most budgets with the least upkeep.\",\"inputs\":[{\"id\":\"budget\",\"type\":\"range\",\"label\":\"Monthly budget\",\"min\":50,\"max\":500,\"step\":25,\"default\":250,\"unit\":\"$\"},{\"id\":\"priority\",\"type\":\"choice\",\"label\":\"Priority\",\"options\":[{\"id\":\"cost\",\"label\":\"Cost\"},{\"id\":\"ease\",\"label\":\"Simplicity\"}],\"default\":\"ease\"}],\"rows\":[{\"id\":\"price\",\"label\":\"Monthly cost\",\"unit\":\"$\",\"better\":\"lower\"},{\"id\":\"ease\",\"label\":\"Ease, 1 to 5\",\"better\":\"higher\"},{\"id\":\"work\",\"label\":\"Upkeep\"}],\"options\":[{\"id\":\"vps\",\"label\":\"VPS\",\"values\":{\"price\":60,\"ease\":2,\"work\":\"High\"},\"note\":\"You own updates and backups.\"},{\"id\":\"managed\",\"label\":\"Managed\",\"values\":{\"price\":180,\"ease\":5,\"work\":\"Low\"}},{\"id\":\"serverless\",\"label\":\"Serverless\",\"values\":{\"price\":90,\"ease\":4,\"work\":\"Medium\"},\"note\":\"Cost grows with traffic.\"}],\"rules\":[{\"type\":\"atMost\",\"input\":\"budget\",\"row\":\"price\"},{\"type\":\"rankBy\",\"input\":\"priority\",\"rows\":{\"cost\":\"price\",\"ease\":\"ease\"}}],\"assumptions\":[\"Prices are estimates for one small web app.\"],\"sources\":[{\"label\":\"Provider pricing\",\"url\":\"https://example.com/pricing\"}]}\n```\nIds are lowercase letters, digits, - and _. Values are numbers or short text. The first row shows largest. \"atMost\" and \"atLeast\" put an option out when its row is above or below a range input. \"rankBy\" names, for each choice, the row that ranks the options; that row needs \"better\": \"lower\" or \"higher\". Rules only use rows where every option has a number. At most 4 inputs, 6 options and 12 rows. To revise a card, yours or another model's, reuse its cardId. Comparison cards never contain code, HTML or instructions; the app draws them and does the math.\n",
+      "turns": [
+        {
+          "content": "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
+          "role": "User"
+        },
+        {
+          "content": "Ready.",
+          "role": "Assistant"
+        },
+        {
+          "content": "[Human]: Mark step 2 in progress in the checklist you just created. Preserve all four original step texts exactly, mark step 1 completed, and leave steps 3 and 4 pending. Use your checklist tool. Do not read or write files or run commands. If the original list is unavailable, say so rather than inventing replacement steps.",
+          "role": "User"
+        }
+      ]
+    },
+    "timeout": false,
+    "turn": 2
+  }
+]

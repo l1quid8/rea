@@ -1,0 +1,6 @@
+# name,first_frame,last_frame,who   (frames of source_720p24.mp4, inclusive, 24 fps)
+# who = which reference photo goes on that shot. Natural casting: her_reference on the woman in the source, him_reference on the man (same as Kling).
+# 3.2 s test window = frames 23-99: him -> her -> him, so both identities and two cuts get tested.
+s01_him,23,46,him
+s02_her,47,75,her
+s03_him,76,99,him

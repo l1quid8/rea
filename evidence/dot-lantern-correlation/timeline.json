@@ -1,0 +1,675 @@
+{
+  "reportedWriteTime": "2026-10-22T07:18:52.870981+00:00",
+  "status": "user-relayed Dot claim, not independently observed metadata",
+  "events": [
+    {
+      "captureLine": 22,
+      "deltaSecondsFromReportedWrite": -22.561981,
+      "time": "2026-10-22T07:18:30.309Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "inputTextCharacters": "588",
+        "outcome": "started",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.http_send"
+      }
+    },
+    {
+      "captureLine": 23,
+      "deltaSecondsFromReportedWrite": -22.561981,
+      "time": "2026-10-22T07:18:30.309Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "inputTextCharacters": "588",
+        "outcome": "started",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.send"
+      }
+    },
+    {
+      "captureLine": 45,
+      "deltaSecondsFromReportedWrite": -21.935981,
+      "time": "2026-10-22T07:18:30.935Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit",
+        "calpico"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "inputTextCharacters": "588",
+        "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_1b2cc7ec05e0819184f90ca2ed77430a",
+        "outcome": "success",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.http_send"
+      }
+    },
+    {
+      "captureLine": 108,
+      "deltaSecondsFromReportedWrite": -14.945981,
+      "time": "2026-10-22T07:18:37.925Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "outcome": "success",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.history_fetch"
+      }
+    },
+    {
+      "captureLine": 111,
+      "deltaSecondsFromReportedWrite": 8.056019,
+      "time": "2026-10-22T07:19:00.927Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit",
+        "calpico"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "inputTextCharacters": "18",
+        "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_b84c2efbe0388191b31d0e73784c1f91",
+        "outcome": "timeout",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.first_response"
+      }
+    },
+    {
+      "captureLine": 112,
+      "deltaSecondsFromReportedWrite": 8.056019,
+      "time": "2026-10-22T07:19:00.927Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit",
+        "calpico"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "inputTextCharacters": "18",
+        "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_b84c2efbe0388191b31d0e73784c1f91",
+        "outcome": "timeout",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.round_trip"
+      }
+    },
+    {
+      "captureLine": 136,
+      "deltaSecondsFromReportedWrite": 86.302019,
+      "time": "2026-10-22T07:20:19.173Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit",
+        "calpico"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_bca1a388364c8191b9f23b93aeb660a0",
+        "outcome": "unmatched",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.pubsub_received"
+      }
+    },
+    {
+      "captureLine": 137,
+      "deltaSecondsFromReportedWrite": 86.303019,
+      "time": "2026-10-22T07:20:19.174Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "outcome": "started",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.history_fetch"
+      }
+    },
+    {
+      "captureLine": 138,
+      "deltaSecondsFromReportedWrite": 86.303019,
+      "time": "2026-10-22T07:20:19.174Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "9e954d9a-aec3-4fa2-95af-d1531d89bb2b",
+        "outcome": "started",
+        "stage": "host.request"
+      }
+    },
+    {
+      "captureLine": 139,
+      "deltaSecondsFromReportedWrite": 86.303019,
+      "time": "2026-10-22T07:20:19.174Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "9e954d9a-aec3-4fa2-95af-d1531d89bb2b",
+        "outcome": "started",
+        "stage": "host.auth"
+      }
+    },
+    {
+      "captureLine": 140,
+      "deltaSecondsFromReportedWrite": 86.304019,
+      "time": "2026-10-22T07:20:19.175Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "9e954d9a-aec3-4fa2-95af-d1531d89bb2b",
+        "outcome": "success",
+        "stage": "host.auth"
+      }
+    },
+    {
+      "captureLine": 141,
+      "deltaSecondsFromReportedWrite": 86.304019,
+      "time": "2026-10-22T07:20:19.175Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "9e954d9a-aec3-4fa2-95af-d1531d89bb2b",
+        "outcome": "started",
+        "stage": "host.network"
+      }
+    },
+    {
+      "captureLine": 142,
+      "deltaSecondsFromReportedWrite": 86.305019,
+      "time": "2026-10-22T07:20:19.176Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "outcome": "started",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.room_fetch"
+      }
+    },
+    {
+      "captureLine": 143,
+      "deltaSecondsFromReportedWrite": 86.305019,
+      "time": "2026-10-22T07:20:19.176Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "d27c4c61-548a-44d8-a569-a92fc299893c",
+        "outcome": "started",
+        "stage": "host.request"
+      }
+    },
+    {
+      "captureLine": 144,
+      "deltaSecondsFromReportedWrite": 86.305019,
+      "time": "2026-10-22T07:20:19.176Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "d27c4c61-548a-44d8-a569-a92fc299893c",
+        "outcome": "started",
+        "stage": "host.auth"
+      }
+    },
+    {
+      "captureLine": 145,
+      "deltaSecondsFromReportedWrite": 86.305019,
+      "time": "2026-10-22T07:20:19.176Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "d27c4c61-548a-44d8-a569-a92fc299893c",
+        "outcome": "success",
+        "stage": "host.auth"
+      }
+    },
+    {
+      "captureLine": 146,
+      "deltaSecondsFromReportedWrite": 86.306019,
+      "time": "2026-10-22T07:20:19.177Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "d27c4c61-548a-44d8-a569-a92fc299893c",
+        "outcome": "started",
+        "stage": "host.network"
+      }
+    },
+    {
+      "captureLine": 147,
+      "deltaSecondsFromReportedWrite": 86.668019,
+      "time": "2026-10-22T07:20:19.539Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "d27c4c61-548a-44d8-a569-a92fc299893c",
+        "httpStatus": "200",
+        "outcome": "success",
+        "stage": "host.response_headers"
+      }
+    },
+    {
+      "captureLine": 148,
+      "deltaSecondsFromReportedWrite": 86.669019,
+      "time": "2026-10-22T07:20:19.540Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "d27c4c61-548a-44d8-a569-a92fc299893c",
+        "outcome": "success",
+        "stage": "host.network"
+      }
+    },
+    {
+      "captureLine": 149,
+      "deltaSecondsFromReportedWrite": 86.669019,
+      "time": "2026-10-22T07:20:19.540Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "d27c4c61-548a-44d8-a569-a92fc299893c",
+        "outcome": "success",
+        "stage": "host.request"
+      }
+    },
+    {
+      "captureLine": 150,
+      "deltaSecondsFromReportedWrite": 86.671019,
+      "time": "2026-10-22T07:20:19.542Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "outcome": "success",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.room_fetch"
+      }
+    },
+    {
+      "captureLine": 151,
+      "deltaSecondsFromReportedWrite": 86.671019,
+      "time": "2026-10-22T07:20:19.542Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "outcome": "started",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.history_fetch"
+      }
+    },
+    {
+      "captureLine": 152,
+      "deltaSecondsFromReportedWrite": 86.672019,
+      "time": "2026-10-22T07:20:19.543Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "c6e19a72-b5db-49e6-bc54-a216671f9651",
+        "outcome": "started",
+        "stage": "host.request"
+      }
+    },
+    {
+      "captureLine": 153,
+      "deltaSecondsFromReportedWrite": 86.672019,
+      "time": "2026-10-22T07:20:19.543Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "c6e19a72-b5db-49e6-bc54-a216671f9651",
+        "outcome": "started",
+        "stage": "host.auth"
+      }
+    },
+    {
+      "captureLine": 154,
+      "deltaSecondsFromReportedWrite": 86.672019,
+      "time": "2026-10-22T07:20:19.543Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "c6e19a72-b5db-49e6-bc54-a216671f9651",
+        "outcome": "success",
+        "stage": "host.auth"
+      }
+    },
+    {
+      "captureLine": 155,
+      "deltaSecondsFromReportedWrite": 86.672019,
+      "time": "2026-10-22T07:20:19.543Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "c6e19a72-b5db-49e6-bc54-a216671f9651",
+        "outcome": "started",
+        "stage": "host.network"
+      }
+    },
+    {
+      "captureLine": 156,
+      "deltaSecondsFromReportedWrite": 86.677019,
+      "time": "2026-10-22T07:20:19.548Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "9e954d9a-aec3-4fa2-95af-d1531d89bb2b",
+        "httpStatus": "200",
+        "outcome": "success",
+        "stage": "host.response_headers"
+      }
+    },
+    {
+      "captureLine": 157,
+      "deltaSecondsFromReportedWrite": 86.677019,
+      "time": "2026-10-22T07:20:19.548Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "9e954d9a-aec3-4fa2-95af-d1531d89bb2b",
+        "outcome": "success",
+        "stage": "host.network"
+      }
+    },
+    {
+      "captureLine": 158,
+      "deltaSecondsFromReportedWrite": 86.677019,
+      "time": "2026-10-22T07:20:19.548Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "9e954d9a-aec3-4fa2-95af-d1531d89bb2b",
+        "outcome": "success",
+        "stage": "host.request"
+      }
+    },
+    {
+      "captureLine": 159,
+      "deltaSecondsFromReportedWrite": 86.681019,
+      "time": "2026-10-22T07:20:19.552Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "outcome": "success",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.history_fetch"
+      }
+    },
+    {
+      "captureLine": 160,
+      "deltaSecondsFromReportedWrite": 86.963019,
+      "time": "2026-10-22T07:20:19.834Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "c6e19a72-b5db-49e6-bc54-a216671f9651",
+        "httpStatus": "200",
+        "outcome": "success",
+        "stage": "host.response_headers"
+      }
+    },
+    {
+      "captureLine": 161,
+      "deltaSecondsFromReportedWrite": 86.963019,
+      "time": "2026-10-22T07:20:19.834Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "c6e19a72-b5db-49e6-bc54-a216671f9651",
+        "outcome": "success",
+        "stage": "host.network"
+      }
+    },
+    {
+      "captureLine": 162,
+      "deltaSecondsFromReportedWrite": 86.963019,
+      "time": "2026-10-22T07:20:19.834Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "orbit-messaging",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "httpRpcRequestId": "c6e19a72-b5db-49e6-bc54-a216671f9651",
+        "outcome": "success",
+        "stage": "host.request"
+      }
+    },
+    {
+      "captureLine": 163,
+      "deltaSecondsFromReportedWrite": 86.974019,
+      "time": "2026-10-22T07:20:19.845Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "outcome": "success",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.history_fetch"
+      }
+    },
+    {
+      "captureLine": 522,
+      "deltaSecondsFromReportedWrite": 677.500019,
+      "time": "2026-10-22T07:30:10.371Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "inputTextCharacters": "375",
+        "outcome": "started",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.http_send"
+      }
+    },
+    {
+      "captureLine": 530,
+      "deltaSecondsFromReportedWrite": 678.025019,
+      "time": "2026-10-22T07:30:10.896Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit",
+        "calpico"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "inputTextCharacters": "375",
+        "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_cb55859e0d088191ab196fefc871d3a2",
+        "outcome": "success",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.pubsub_received"
+      }
+    },
+    {
+      "captureLine": 545,
+      "deltaSecondsFromReportedWrite": 678.209019,
+      "time": "2026-10-22T07:30:11.080Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit",
+        "calpico"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "inputTextCharacters": "375",
+        "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_cb55859e0d088191ab196fefc871d3a2",
+        "outcome": "success",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.http_send"
+      }
+    },
+    {
+      "captureLine": 581,
+      "deltaSecondsFromReportedWrite": 685.692019,
+      "time": "2026-10-22T07:30:18.563Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit",
+        "calpico"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_86a8fc60aba48191ba588f5315364807",
+        "outcome": "unmatched",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.pubsub_received"
+      }
+    },
+    {
+      "captureLine": 609,
+      "deltaSecondsFromReportedWrite": 711.920019,
+      "time": "2026-10-22T07:30:44.791Z",
+      "file": "codex-desktop-746d6bbf-0efa-4d6b-8b10-aa503c35c02a-19609-t0-i1-071258-0.log",
+      "component": "electron-message-handler",
+      "categories": [
+        "orbit",
+        "calpico"
+      ],
+      "fields": {
+        "event": "orbit.messaging.stage",
+        "messageId": "655d6b03cbf881979d90bf46c812b4a8~655d6b03cbf881979d90bf46c812b4a8~CalpicoMessage~Sentinel_7e1a8cf6f46c8191a7a04b29348425bf",
+        "outcome": "unmatched",
+        "roomId": "655d6b03cbf881979d90bf46c812b4a8",
+        "roomKind": "dot",
+        "stage": "client.pubsub_received"
+      }
+    }
+  ]
+}

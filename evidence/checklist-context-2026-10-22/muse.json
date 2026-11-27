@@ -1,0 +1,75 @@
+[
+  {
+    "error": null,
+    "events": [
+      {
+        "text": "Using write_todos",
+        "type": "activity"
+      },
+      {
+        "items": [
+          {
+            "status": "in_progress",
+            "text": "Audit SQLite schema and export data with type mapping for Postgres compatibility"
+          },
+          {
+            "status": "pending",
+            "text": "Provision Postgres instance and translate DDL including constraints and indexes"
+          },
+          {
+            "status": "pending",
+            "text": "Bulk load transformed data and validate referential integrity checksums"
+          },
+          {
+            "status": "pending",
+            "text": "Cut over application config and run post-migration verification tests"
+          }
+        ],
+        "type": "todo"
+      },
+      {
+        "text": "Muse is checking its work",
+        "type": "activity"
+      }
+    ],
+    "reply": "Ready",
+    "request": {
+      "system": "You are muse (@muse), one of several AI models in a group chat with a human.\nYou are the only model in the room right now.\nMessages from the human and from other models arrive with the speaker's name in square brackets, like \"[Human]: ...\". Do not put your own name in front of your replies.\nTo ask another model something, write its @handle. Only do that when you need its input.\nIf you have nothing useful to add, reply with exactly [pass] and nothing else.\nYou may read the workspace but must not change any files.\n",
+      "turns": [
+        {
+          "content": "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
+          "role": "User"
+        }
+      ]
+    },
+    "turn": 1
+  },
+  {
+    "error": null,
+    "events": [
+      {
+        "text": "Muse is checking its work",
+        "type": "activity"
+      }
+    ],
+    "reply": "The original checklist from the previous turn is unavailable in this session, so I can't update it without inventing replacement steps.",
+    "request": {
+      "system": "You are muse (@muse), one of several AI models in a group chat with a human.\nYou are the only model in the room right now.\nMessages from the human and from other models arrive with the speaker's name in square brackets, like \"[Human]: ...\". Do not put your own name in front of your replies.\nTo ask another model something, write its @handle. Only do that when you need its input.\nIf you have nothing useful to add, reply with exactly [pass] and nothing else.\nYou may read the workspace but must not change any files.\n",
+      "turns": [
+        {
+          "content": "[Human]: Use your native checklist/plan tool to create exactly four steps for migrating a project from SQLite to Postgres. Choose specific, distinctive wording for each step yourself. Mark step 1 in progress and all others pending. This is a checklist-state test: do not read or write files, run commands, or do the migration. Put the step wording only in the tool, not in your chat reply. After the tool succeeds, reply only Ready.",
+          "role": "User"
+        },
+        {
+          "content": "Ready",
+          "role": "Assistant"
+        },
+        {
+          "content": "[Human]: Mark step 2 in progress in the checklist you just created. Preserve all four original step texts exactly, mark step 1 completed, and leave steps 3 and 4 pending. Use your checklist tool. Do not read or write files or run commands. If the original list is unavailable, say so rather than inventing replacement steps.",
+          "role": "User"
+        }
+      ]
+    },
+    "turn": 2
+  }
+]

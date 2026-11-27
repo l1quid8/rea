@@ -1,0 +1,270 @@
+[
+  {
+    "kind": "function",
+    "identity": {
+      "artifact_sha256": "8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a",
+      "module_path": "webview/assets/about-you-summary-4520551c2071.js",
+      "source_range": {
+        "start": {
+          "line": 2,
+          "column": 49337
+        },
+        "end": {
+          "line": 2,
+          "column": 49864
+        }
+      },
+      "role_key": "callable:callable:function:58194:58721"
+    },
+    "function_node_id": null,
+    "application_node_ids": [
+      "jag_node_205be49164cfe47ac28e1864061b3cb65d4b1347ed7493ceee88a95c31181cb9"
+    ],
+    "label": "Zn",
+    "properties": {
+      "name": "Zn"
+    },
+    "evidence": {
+      "context_id": "jsrg_evidence_3ead9e4e769e10ede335b8416455d2b220c39253461acdbf50ad6ec31b41fe9e",
+      "location": {
+        "available": true,
+        "value": {
+          "kind": "source-range",
+          "source": "webview/assets/about-you-summary-4520551c2071.js",
+          "start": {
+            "line": 2,
+            "column": 49337
+          },
+          "end": {
+            "line": 2,
+            "column": 49864
+          }
+        }
+      }
+    },
+    "node_id": "jsrg_node_1444e1c8a24d3ba154cabbf842418bd56d6d4fded80153e7ceaac7113f0b527b"
+  },
+  {
+    "kind": "function",
+    "identity": {
+      "artifact_sha256": "08189290e0ce1474b066331bb66119fc0ff3f8b61ca797eb89e0d002c27213c9",
+      "module_path": "webview/assets/chatgpt-saved-memory-state-d2dc2e694a63.js",
+      "source_range": {
+        "start": {
+          "line": 1,
+          "column": 792
+        },
+        "end": {
+          "line": 1,
+          "column": 2677
+        }
+      },
+      "role_key": "callable:callable:function:792:2677"
+    },
+    "function_node_id": null,
+    "application_node_ids": [
+      "jag_node_8b5d6823442f967fe545690051f65d77be3a2212f881fc364ed10f8106bf1f37"
+    ],
+    "label": "O",
+    "properties": {
+      "name": "O"
+    },
+    "evidence": {
+      "context_id": "jsrg_evidence_2f58a72e57d1ce2471d55249bdcebb8a27befc0da26898c0e67c41eb0bbb2b79",
+      "location": {
+        "available": true,
+        "value": {
+          "kind": "source-range",
+          "source": "webview/assets/chatgpt-saved-memory-state-d2dc2e694a63.js",
+          "start": {
+            "line": 1,
+            "column": 792
+          },
+          "end": {
+            "line": 1,
+            "column": 2677
+          }
+        }
+      }
+    },
+    "node_id": "jsrg_node_2f158cd194eacec4c89bb93122fd31e63a9c7685909a4e066c95c1dbe175ab2c"
+  },
+  {
+    "kind": "function",
+    "identity": {
+      "artifact_sha256": "8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a",
+      "module_path": "webview/assets/about-you-summary-4520551c2071.js",
+      "source_range": {
+        "start": {
+          "line": 2,
+          "column": 45824
+        },
+        "end": {
+          "line": 2,
+          "column": 47459
+        }
+      },
+      "role_key": "callable:callable:function:54681:56316"
+    },
+    "function_node_id": null,
+    "application_node_ids": [
+      "jag_node_f20ddda0e0d34ee953dd744c855ae9e44c658edf81c1b2e65f0a11275063bb59"
+    ],
+    "label": "Jn",
+    "properties": {
+      "name": "Jn"
+    },
+    "evidence": {
+      "context_id": "jsrg_evidence_3ead9e4e769e10ede335b8416455d2b220c39253461acdbf50ad6ec31b41fe9e",
+      "location": {
+        "available": true,
+        "value": {
+          "kind": "source-range",
+          "source": "webview/assets/about-you-summary-4520551c2071.js",
+          "start": {
+            "line": 2,
+            "column": 45824
+          },
+          "end": {
+            "line": 2,
+            "column": 47459
+          }
+        }
+      }
+    },
+    "node_id": "jsrg_node_38789c449646494e074448e06efcd148df15e5441c13ba1fc3d7586c2754211c"
+  },
+  {
+    "kind": "function",
+    "identity": {
+      "artifact_sha256": "08189290e0ce1474b066331bb66119fc0ff3f8b61ca797eb89e0d002c27213c9",
+      "module_path": "webview/assets/chatgpt-saved-memory-state-d2dc2e694a63.js",
+      "source_range": {
+        "start": {
+          "line": 1,
+          "column": 696
+        },
+        "end": {
+          "line": 1,
+          "column": 792
+        }
+      },
+      "role_key": "callable:callable:function:696:792"
+    },
+    "function_node_id": null,
+    "application_node_ids": [
+      "jag_node_31fdabc5ae7a2962f6f453b461697cb71df1d929fe668dbed2c33ed8c6e2e342"
+    ],
+    "label": "D",
+    "properties": {
+      "name": "D"
+    },
+    "evidence": {
+      "context_id": "jsrg_evidence_2f58a72e57d1ce2471d55249bdcebb8a27befc0da26898c0e67c41eb0bbb2b79",
+      "location": {
+        "available": true,
+        "value": {
+          "kind": "source-range",
+          "source": "webview/assets/chatgpt-saved-memory-state-d2dc2e694a63.js",
+          "start": {
+            "line": 1,
+            "column": 696
+          },
+          "end": {
+            "line": 1,
+            "column": 792
+          }
+        }
+      }
+    },
+    "node_id": "jsrg_node_5adf1d8bceb64a0bd721936290158925188f1246cfe64a2b3fdbaf9823c681a5"
+  },
+  {
+    "kind": "function",
+    "identity": {
+      "artifact_sha256": "537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb",
+      "module_path": "webview/assets/memory-cb5b077b85cb.js",
+      "source_range": {
+        "start": {
+          "line": 2,
+          "column": 7177
+        },
+        "end": {
+          "line": 2,
+          "column": 11219
+        }
+      },
+      "role_key": "callable:callable:function:9517:13559"
+    },
+    "function_node_id": null,
+    "application_node_ids": [
+      "jag_node_a6caf6368a5829bc8c15377b40bb995d5d789c61c7852cf5e8a69e2f2203f139"
+    ],
+    "label": "Ue",
+    "properties": {
+      "name": "Ue"
+    },
+    "evidence": {
+      "context_id": "jsrg_evidence_0d86ebeb16646c92cb269c26ac63d7eb060083b52c752d14e111935bdf155359",
+      "location": {
+        "available": true,
+        "value": {
+          "kind": "source-range",
+          "source": "webview/assets/memory-cb5b077b85cb.js",
+          "start": {
+            "line": 2,
+            "column": 7177
+          },
+          "end": {
+            "line": 2,
+            "column": 11219
+          }
+        }
+      }
+    },
+    "node_id": "jsrg_node_a76b25f7c892fc3fc8138bfc7f58a370e0ba87214793c789bff10e8e787b3524"
+  },
+  {
+    "kind": "function",
+    "identity": {
+      "artifact_sha256": "537e7f79aa6b46a42876b7876cd3751ecea6eec156b5a7289b7f4f07ea09bebb",
+      "module_path": "webview/assets/memory-cb5b077b85cb.js",
+      "source_range": {
+        "start": {
+          "line": 2,
+          "column": 2118
+        },
+        "end": {
+          "line": 2,
+          "column": 3611
+        }
+      },
+      "role_key": "callable:callable:function:4458:5951"
+    },
+    "function_node_id": null,
+    "application_node_ids": [],
+    "label": "Fe",
+    "properties": {
+      "name": "Fe"
+    },
+    "evidence": {
+      "context_id": "jsrg_evidence_0d86ebeb16646c92cb269c26ac63d7eb060083b52c752d14e111935bdf155359",
+      "location": {
+        "available": true,
+        "value": {
+          "kind": "source-range",
+          "source": "webview/assets/memory-cb5b077b85cb.js",
+          "start": {
+            "line": 2,
+            "column": 2118
+          },
+          "end": {
+            "line": 2,
+            "column": 3611
+          }
+        }
+      }
+    },
+    "node_id": "jsrg_node_bec7cdb3a25328f66d3ee1f81f65ef939b3c011fa3ded6c731ece80e9081a55b"
+  }
+]

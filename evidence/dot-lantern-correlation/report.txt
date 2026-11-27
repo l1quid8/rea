@@ -1,0 +1,112 @@
+Lantern note: timestamp correlation and storage-code evidence
+
+Finding
+The available desktop evidence does not identify what wrote the Lantern note.
+2026-10-22T07:18:52.870981Z remains a timestamp reported by Null, relayed by
+the user. No inspected log contains that timestamp or an observable Lantern
+memory operation. The observed message transport is not a storage audit trail.
+
+Time correlation (UTC; subtract seven hours for PDT)
+07:18:30.309  A 588-character message starts sending to roomKind=dot.
+              Capture lines 22-23; raw main log lines 1116-1117.
+07:18:30.935  The send completes successfully. Capture line 45.
+07:18:37.925  Message-history fetch succeeds. Capture line 108.
+07:18:52.870981  Claimed modification time. NO matched log event.
+07:19:00.927  Response/round-trip timeout for an earlier 18-character message,
+              NOT the 588-character probe. Capture lines 111-112.
+07:20:19.173  Incoming unmatched pubsub message in the same room, then history
+              fetches. Capture line 136. Its text and author are not exposed;
+              it cannot independently authenticate the user's pasted reply.
+07:30:10.371  A later 375-character message starts sending. Capture line 522.
+07:30:18.563  Incoming unmatched pubsub message. Capture line 581.
+07:30:28      Approximate retrieval time claimed by Null. NO matched log event.
+07:30:34.960  Raw log shows configRequirements/read, not note retrieval.
+
+The claimed write is 22.561981 seconds after the probe starts sending.
+That ordering is compatible with a write during the task but establishes
+neither the existence of the write nor which process/tool/store performed it.
+
+What the code proves
+1. Dot's user message is POSTed to /messaging/rooms/{room_id}/messages.
+   requestBody includes content.text, request_id and idempotency_token.
+   See code-excerpts.txt, first excerpt. This is the task-delivery operation.
+2. The main-process Orbit trace hook accepts only GET room/messages requests
+   and POST messages requests, matched by this exact regular expression:
+   /^\/(?:backend-api|api)\/messaging\/rooms\/[^/]+(\/messages)?$/
+   See function Sy in the second excerpt. Those host.network events describe
+   messaging HTTP requests; they do not expose remote agent tool execution.
+3. The renderer logger's explicit fields contain message lengths, stages,
+   room/message/request identifiers, and timing/visibility data. There is no
+   note text, note record ID, memory operation or storage timestamp field in
+   that emitted record. See third excerpt.
+4. Shared ChatGPT rendering recognizes assistant messages addressed to bio
+   or bio.update. Its completed-memory-update branch requires a successful
+   tool reply from bio, no memory_write_failure_reason, and content beginning
+   'Model set context'; it then renders writes:[r]. See function nYr in the
+   fourth excerpt. This is a concrete memory-update DISPLAY path, not the
+   implementation of the storage writer. No captured bio event ties it to
+   Lantern or Dot.
+5. Other memory readers exist, but their scopes differ:
+   - ChatGPT saved-memory capacity: GET /memories with
+     include_memory_entries:false (does not retrieve note entries).
+   - ChatGPT About You: /memories/about_you/summary/stream, with fallback to
+     POST /memories/about_you/summary. Separate correction UI exists in source.
+   - Local Codex: read codexHome()/memories/memory_summary.md, used by a
+     realtime voice summary path. It is not evidence of Dot's note reader.
+   - Workspace Agents: GET /hermes/agent/{agent_id}/persistent-folder/tree,
+     then per-file download_url or download_raw. The module exports
+     WorkspaceAgentMemory and labels its UI 'Workspace Agent'. It has files'
+     updated_at metadata. There is no demonstrated connection to this Dot.
+
+Proof versus inference
+PROVED: message delivery, room identifier, character count, timestamp ordering,
+        logging scope, and the bundled shared memory code described above.
+REPORTED ONLY: the Lantern note's storage write/read, text in storage, precise
+               modification timestamp, and approximate later retrieval time.
+INFERENCE: if Null actually wrote a note, remote runtime execution/storage is
+           consistent with the messaging client architecture and missing local
+           tool records. It is not a recovered backend implementation.
+UNKNOWN: writer tool/process, storage path/service/record ID, a successful write
+         result, actual retrieval result, and how a future turn consumes it.
+A file, memory API, private database or conversation-based explanation cannot
+be distinguished by these observations.
+
+Scope and limits
+- Read all six desktop log files under Library/Logs/com.openai.codex/2026/10/22,
+  including 2,608 records in the 07 UTC hour at inspection time. Checked the
+  reported write/read windows and searched the 07:18-07:33 experiment window
+  for Lantern, cobalt-731, 870981, memory/note, skill, tool-call and write-file
+  indicators. No keyword matches in that experiment window. The later raw
+  configRequirements/read event is saved in raw-log-check.json.
+- Re-read the 660-record saved capture. Timeline references refer to original
+  events.jsonl lines, not to a reformatted or reconstructed source.
+- The full archive has 21,346 entries. Checked all 21,330 packed file bodies
+  (625,144,158 bytes) for the exact markers in UTF-8 and UTF-16LE: no hits.
+  Sixteen unpacked entries were excluded. Also scanned 16,363 text files for
+  memory/storage/transport names, plus a second scan across all packed .js.
+  An absent user fact in a static application archive is expected and does
+  not disprove remote storage; these scans locate code, not server records.
+- Literal names such as persistent_note, agentMemory and orbit_memory were
+  not found in the JavaScript scans. Dynamic or differently named paths can
+  exist. These searches do not prove that no Dot memory mechanism exists.
+- Checked live Codex Default Local Storage, Session Storage, IndexedDB and
+  Sentry files for exact Lantern/timestamp markers; no hits. Local Traces
+  was empty. This is a byte-marker check, not a decoded database audit.
+- Checked .codex/memories for Lantern markers and .codex/memories and sessions
+  for files modified within 30 seconds of the claimed write: no matches.
+  Current mtime is not a historical file-write audit and can be overwritten.
+- No app modification, debugger attachment, authenticated backend requests,
+  memory writes or message sends were performed for this investigation.
+
+Artifacts
+archive-exact-markers.json: archive SHA256, byte counts and exact marker scan.
+archive-scan.json / targeted-scan.json / storage-candidates.json: code hits.
+code-excerpts.txt / code-excerpts.json: exact verbatim source excerpts, archive
+paths, source SHA256 and UTF-8 byte offsets. Raw source is in source/.
+timeline.json: selected original captured events and timestamp deltas.
+raw-log-check.json: raw log search counts and selected events.
+local-storage-check.json / codex-local-check.json: bounded local checks.
+
+To attribute the writer conclusively requires an observable tool execution
+or storage audit record containing a note ID/path and write result, tied to
+this Dot task. The desktop messaging records do not supply that evidence.

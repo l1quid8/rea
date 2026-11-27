@@ -1,0 +1,548 @@
+[
+  {
+    "path": "/webview/assets/app-initial-f3e281fb9a71.js",
+    "hits": [
+      {
+        "term": "memory_id",
+        "count": 4,
+        "contexts": [
+          {
+            "offset": 4287110,
+            "context": "r(ykr(e)),r=JWr(e),i=VWr(sS(e.reason))??t;if(r===`user_instructions`?i=n??t:r===`past_conversation`&&(i=t),i==null)return null;let a=sS(e.citation_uuid),o=sS(e.memory_id)?.trim()||null,s=typeof e.pub_date==`number`?e.pub_date*1e3:void 0,c=MM(e),l=VWr(sS(e.attribution)),u=WWr(e);return{attribution:l,citationUuid:a,conversationContextType:r,sidebarCitation:r===`user_memory`||r===`general_memory`?{conversation_context_type:r,title:t??``,snippet:n,reason:VWr(sS(e.reason)),memory_id:o}:void 0,feedback:BWr(e.feedback),key:a==null?UWr({attribution:l,conversationContextType:r,label:i,sourceSlot:u,snippet:n,url:c}):`memory:citation:${a}`,kind:`memory`,label:i,m"
+          },
+          {
+            "offset": 4287423,
+            "context": "a,conversationContextType:r,sidebarCitation:r===`user_memory`||r===`general_memory`?{conversation_context_type:r,title:t??``,snippet:n,reason:VWr(sS(e.reason)),memory_id:o}:void 0,feedback:BWr(e.feedback),key:a==null?UWr({attribution:l,conversationContextType:r,label:i,sourceSlot:u,snippet:n,url:c}):`memory:citation:${a}`,kind:`memory`,label:i,memoryId:o,...s==null?{}:{publishedAt:s},snippet:r===`past_conversation`&&n!==i?n:null,url:c}}function BWr(e){return e===`positive`||e===`negative`?e:null}function VWr(e){if(e==null)return null;let t=e.replace(rGr,` `).replace(sGr,` `).trim();return t.length===0?null:t}function HWr(e){if(e==null)return null;let t"
+          },
+          {
+            "offset": 7905753,
+            "context": "ies(){return this.safeGet(`/aip/ledger/financial_memories`)}deleteFinancialMemory(e,t){return this.safeDelete(`/aip/ledger/financial_memories/{ledger_financial_memory_id}`,{parameters:{path:{ledger_financial_memory_id:e},query:t==null?{}:{expected_revision:t}}})}startOAuthFlow(e,t){return this.safePost(`/aip/ledger/oauth/start`,{requestBody:e,signal:t})}getOAuthState(e,t){return this.safeGet(`/aip/ledger/oauth/state/{oauth_state_id}`,{parameters:{path:{oauth_state_id:e}},signal:t})}markOAuthFlowInitializing(e){return this.safePatch(`/aip/ledger/oauth/state/{oauth_state_id}`,{parameters:{path:{oauth_state_id:e}},requestBody:{status:`initializing`}})}sub"
+          },
+          {
+            "offset": 7905801,
+            "context": "_memories`)}deleteFinancialMemory(e,t){return this.safeDelete(`/aip/ledger/financial_memories/{ledger_financial_memory_id}`,{parameters:{path:{ledger_financial_memory_id:e},query:t==null?{}:{expected_revision:t}}})}startOAuthFlow(e,t){return this.safePost(`/aip/ledger/oauth/start`,{requestBody:e,signal:t})}getOAuthState(e,t){return this.safeGet(`/aip/ledger/oauth/state/{oauth_state_id}`,{parameters:{path:{oauth_state_id:e}},signal:t})}markOAuthFlowInitializing(e){return this.safePatch(`/aip/ledger/oauth/state/{oauth_state_id}`,{parameters:{path:{oauth_state_id:e}},requestBody:{status:`initializing`}})}submitPlaidPublicToken(e){return this.safePost(`/ai"
+          }
+        ]
+      },
+      {
+        "term": "user_memory",
+        "count": 6,
+        "contexts": [
+          {
+            "offset": 2001064,
+            "context": "schedule?.hasValue??!1,studyHoursSchedule:f.settings?.study_hours_schedule?.schedule,sunshineEnabled:f.settings?.sunshine===!0,userMemoryV2Migrated:f.settings?.user_memory_v2_migrated,taskSuggestionsEnabled:f.settings?.task_suggestions_enabled!==!1,trainingAllowed:f.settings?.training_allowed===!0,tppLastUsedModelConfig:e.get(fWt,i)===o?f.settings?.tpp_last_used_model_config:c.getData()?.tppLastUsedModelConfig,tppDefaultModelConfig:f.settings?.tpp_default_model_config,workQuickSendByDefault:f.settings?.tpp_work_mode_quick_send_by_default,trustedContactsOptedOutAt:f.settings?.trusted_contacts_opted_out_at,ultraEffortEnabled:f.settings?.model_picker_pers"
+          },
+          {
+            "offset": 2011738,
+            "context": "_hours_schedule:ws().transform(e=>({hasValue:e!=null,schedule:YUt.refine(e=>qUt(e)==null).nullish().catch(null).parse(e)})).optional(),sunshine:zi().optional(),user_memory_v2_migrated:zi().optional(),task_suggestions_enabled:zi().optional(),training_allowed:zi().optional(),tpp_last_used_model_config:lWt.optional().catch(void 0),tpp_default_model_config:uWt.optional().catch(void 0),tpp_work_mode_quick_send_by_default:zi().optional(),trusted_contacts_opted_out_at:zi().optional(),voice_main_language:Y().optional(),voice_enabled:zi().optional(),voice_mode:Y().optional(),voice_mode_rollout_version:Yi().optional(),voice_name:Y().optional(),wingman_thinking_e"
+          },
+          {
+            "offset": 4133138,
+            "context": "on_questionnaire_feedback:rN(`submit_personalized_information_questionnaire_feedback`,{answer:Ca([`yes`,`no`]),citation_uuid:Y(),conversation_context_type:Ca([`user_memory`,`general_memory`,`past_conversation`]),conversation_id:Y(),details_max_length:Yi().nullable().transform(e=>e??void 0).optional(),details_placeholder:Y(),details_submit_button_text:Y(),message_id:Y(),question_id:Is(`citation_relevance`),questionnaire_id:Is(`personalized_citation_relevance`),success_toast_message:Y(),surface:Is(`personalization_questionnaire`)}),system_hint:rN(`system_hint`,{composer_text:aN,hint:Y(),new_chat:oN,trigger_turn:oN}),update_model_picker:rN(`update_model_p"
+          },
+          {
+            "offset": 4287312,
+            "context": "te==`number`?e.pub_date*1e3:void 0,c=MM(e),l=VWr(sS(e.attribution)),u=WWr(e);return{attribution:l,citationUuid:a,conversationContextType:r,sidebarCitation:r===`user_memory`||r===`general_memory`?{conversation_context_type:r,title:t??``,snippet:n,reason:VWr(sS(e.reason)),memory_id:o}:void 0,feedback:BWr(e.feedback),key:a==null?UWr({attribution:l,conversationContextType:r,label:i,sourceSlot:u,snippet:n,url:c}):`memory:citation:${a}`,kind:`memory`,label:i,memoryId:o,...s==null?{}:{publishedAt:s},snippet:r===`past_conversation`&&n!==i?n:null,url:c}}function BWr(e){return e===`positive`||e===`negative`?e:null}function VWr(e){if(e==null)return null;let t=e.r"
+          },
+          {
+            "offset": 4289101,
+            "context": "return`past_conversation`;let n=sS(e.category)?.toLowerCase()===`memory`,r=e.retrieval_origin===`pca`&&sS(e.source_type)?.toLowerCase()===`memory`;return n||r?`user_memory`:null}function YWr(e,t){return e.retrieval_origin!==`pca`||sS(e.source_type)?.toLowerCase()===`gmail_dream`?!1:t.has(`convos`)&&XWr(e)||t.has(`files`)&&IWr(e)?!0:t.has(`gmail`)&&sS(e.attribution)?.toLowerCase()===`gmail`}function XWr(e){let t=sS(e.category)?.toLowerCase();return t==null?e.type===`conversation_context_citation`&&qWr(e.conversation_context_type)!=null||sS(e.attribution)?.toLowerCase()===`past chat`:t===`memory`}var ZWr,QWr,$Wr,eGr,tGr,nGr,rGr,iGr,aGr,oGr,sGr,cGr;functi"
+          }
+        ]
+      },
+      {
+        "term": "bio.update",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 4375092,
+            "context": "{return(tYr=t((()=>{_S(),eYr=`ChatGPTAgentToolRateLimitException`})))()}function nYr(e,t,n){if(e.author.role!==`assistant`||e.recipient!==`bio`&&e.recipient!==`bio.update`)return null;if(n&&(e.status===`in_progress`||e.status===`finished_successfully`&&pS(e).trim().length>0)&&(t==null||t.author.role===`tool`&&t.author.name===`bio`&&t.recipient===`assistant`&&t.status===`in_progress`&&t.metadata?.memory_write_failure_reason==null&&t.metadata?.pending_memory_info==null))return{type:`chatgpt-memory-update`,isUpdating:!0,writes:[]};if(e.status!==`finished_successfully`||t?.author.role!==`tool`||t.author.name!==`bio`||t.recipient!==`assistant`||t.status!==`"
+          }
+        ]
+      },
+      {
+        "term": "/tbo/",
+        "count": 23,
+        "contexts": [
+          {
+            "offset": 3134671,
+            "context": "ent:r});return n}async function ajn(e,t){return(await ojn(e,t,!1)).map(({thread_id:e})=>e)}async function ojn(e,t,n){let r=[],i=null;do{let a=await _g.safeGet(`/tbo/{tbo_id}/threads`,{parameters:{path:{tbo_id:e},query:{cursor:i,limit:100,include_hidden:n}},signal:t});r.push(...a.items),i=a.cursor??null}while(i!=null);return r}async function gw(e,t,n){try{return await _g.safeGet(`/tbo/by-thread/{thread_id}`,{parameters:{path:{thread_id:e}},additionalHeaders:n==null?void 0:{[Oa]:n},signal:t})}catch(e){if(e instanceof nc&&e.status===404)return null;throw e}}async function sjn(e,t){await _g.safeDelete(`/tbo/{tbo_id}`,{parameters:{path:{tbo_id:e}},additiona"
+          },
+          {
+            "offset": 3134893,
+            "context": "sor:i,limit:100,include_hidden:n}},signal:t});r.push(...a.items),i=a.cursor??null}while(i!=null);return r}async function gw(e,t,n){try{return await _g.safeGet(`/tbo/by-thread/{thread_id}`,{parameters:{path:{thread_id:e}},additionalHeaders:n==null?void 0:{[Oa]:n},signal:t})}catch(e){if(e instanceof nc&&e.status===404)return null;throw e}}async function sjn(e,t){await _g.safeDelete(`/tbo/{tbo_id}`,{parameters:{path:{tbo_id:e}},additionalHeaders:t==null?void 0:{\"ChatGPT-Account-Id\":t},expectedErrorStatuses:[503]})}function cjn(e,t){return performance.now(),_g.safeGet(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},signal:t}).finally(()=>{})}fun"
+          },
+          {
+            "offset": 3135117,
+            "context": "itionalHeaders:n==null?void 0:{[Oa]:n},signal:t})}catch(e){if(e instanceof nc&&e.status===404)return null;throw e}}async function sjn(e,t){await _g.safeDelete(`/tbo/{tbo_id}`,{parameters:{path:{tbo_id:e}},additionalHeaders:t==null?void 0:{\"ChatGPT-Account-Id\":t},expectedErrorStatuses:[503]})}function cjn(e,t){return performance.now(),_g.safeGet(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},signal:t}).finally(()=>{})}function ljn(e,t){return _g.safePut(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},requestBody:{tbo_id:t}})}function ujn(e,t){return _g.safeDelete(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},parameter"
+          },
+          {
+            "offset": 3135305,
+            "context": "path:{tbo_id:e}},additionalHeaders:t==null?void 0:{\"ChatGPT-Account-Id\":t},expectedErrorStatuses:[503]})}function cjn(e,t){return performance.now(),_g.safeGet(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},signal:t}).finally(()=>{})}function ljn(e,t){return _g.safePut(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},requestBody:{tbo_id:t}})}function ujn(e,t){return _g.safeDelete(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},parameters:{query:{generation:t}}})}function _w(){return(_w=t((()=>{w_(),fl(),XC(),pa(),Zi()})))()}function djn(e){let t=_jn(e.get);return t==null?null:{key:t,entries:Dg(t,{})}}function fjn(e,t,n,r"
+          },
+          {
+            "offset": 3135427,
+            "context": "{return performance.now(),_g.safeGet(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},signal:t}).finally(()=>{})}function ljn(e,t){return _g.safePut(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},requestBody:{tbo_id:t}})}function ujn(e,t){return _g.safeDelete(`/tbo/primary`,{additionalHeaders:{\"ChatGPT-Account-Id\":e},parameters:{query:{generation:t}}})}function _w(){return(_w=t((()=>{w_(),fl(),XC(),pa(),Zi()})))()}function djn(e){let t=_jn(e.get);return t==null?null:{key:t,entries:Dg(t,{})}}function fjn(e,t,n,r){let i=djn(e);return i?.entries[t.id]?.status===`deleted`&&!hjn(t,r,i)?{...t,status:`deleting`}:t.status!==`deleting`&&n!"
+          }
+        ]
+      },
+      {
+        "term": "/celsius/",
+        "count": 7,
+        "contexts": [
+          {
+            "offset": 1964988,
+            "context": "et{Request:e}=await K(async()=>{let{Request:e}=await import(`./chatgpt-request-f7d5db9baae1.js`);return{Request:e}},[],import.meta.url);return(await e.safeGet(`/celsius/ws/user`,{})).websocket_url}),r=n=>{t.queryClient.invalidateQueries({queryKey:[`automation-plan-file`,t.get(eg)]}),t.queryClient.invalidateQueries({queryKey:[`automation-plan-type`,t.get(eg)]}),t.queryClient.invalidateQueries({queryKey:[`cloud-automations`,`detail`,e,...n==null?[]:[n]]})},i=n.onMessage(e=>{let t=oHt.safeParse(e);t.success&&r(t.data.payload.automation_id)}),a=n.onSubscribed(()=>r()),o=n.onPotentialMissedMessages(()=>r());return n.subscribe(),()=>{i(),a(),o(),n.unsubscrib"
+          },
+          {
+            "offset": 3156859,
+            "context": "eReceived:o,includeExternal:s,topicId:c,beforeSubscribe:l}){let u=g_(c??(s===`all`?`calpico-chatgpt-messaging-all`:`calpico-chatgpt-messaging`),()=>_g.safeGet(`/celsius/ws/user`,{additionalHeaders:{[Oa]:e}}).then(e=>e.websocket_url),JSON.stringify([e,t])),d=Fjn.get(u)??{consumers:0};Fjn.set(u,d),d.consumers++;let f=!0,p=()=>{f&&n({type:`resync`})},m=u.onMessage(e=>{if(!f)return;let t=zjn.safeParse(e);if(!t.success)return;let r=t.data;switch(r.type){case`calpico-room-read-receipt`:i?.(r.payload);break;case`calpico-is-responding-heartbeat`:n({type:`typing`,roomId:r.payload.room_id,accountUserId:r.payload.source.account_user_id,typing:r.payload.typing,rec"
+          },
+          {
+            "offset": 4432954,
+            "context": "nTimeoutMs??6e4:n?.get(`websocket_initial_idle_timeout_ms`,5e3),idleTimeoutMs:n?.get(`websocket_idle_timeout_ms`,3e4),onTransportClose:P,getUrl:()=>_g.safeGet(`/celsius/ws/user`,{}).then(e=>e.websocket_url),onComplete:e=>{O=null,z.clearRecovery(),T&&_g.cancelStream(b()),L(e)},onError:e=>{O=null,T&&_g.cancelStream(b()),I.hasFailed||(v?.(e),F(e))},onEvent:z.handleEvent,onRecoverableError:e=>{O=null,I.hasFailed||(T?(_g.cancelStream(b()),A=!0,(p??u)?.(e),N()):z.handleError(e,!0))},onStreamData:_,parseEventData:e.parseEventData,requestId:b,summaryOptions:r?.(),topicId:t})};return{startFromTopic:B,onTransportClose:P,attachRequestId:()=>{j||(this.completionCa"
+          },
+          {
+            "offset": 4470456,
+            "context": "meout(()=>void E(),Math.min(12e4,1e3*2**Math.min(m++,7))*(.5+Math.random()*.5)))}finally{h===n&&(h=void 0)}}let D=g_(`codex-work-usage-push-v1`,()=>_g.safeGet(`/celsius/ws/user`,{additionalHeaders:{[Oa]:a}}).then(e=>e.websocket_url),JSON.stringify([a,o])),O=D.onMessage(t=>{if(u||!d)return;let n=l1r.safeParse(t);if(!n.success){S(),pP(e,`fallback`,`push`,void 0,`invalid`),E();return}let r=n.data.payload;if(!w(r.usage)){S(),pP(e,`fallback`,`push`,void 0,`identity`);return}if(r.generated_at_ms==null||r.generated_at_ms<=p){pP(e,`duplicate_snapshot`,`push`);return}p=r.generated_at_ms,T(r.usage,r.stream_id,!0);let i=Date.now();for(let[t,n,a]of[[`snapshot_age_"
+          },
+          {
+            "offset": 5657018,
+            "context": "turn-complete`])}),j3i=oc(J,null,{onMount:(e,t)=>t.watch(({get:e})=>{iu.info(`chatgpt_conversation_updates_subscription_mounted`);let n=e(eg),r=()=>_g.safeGet(`/celsius/ws/user`,{}).then(e=>e.websocket_url),i=g_(`conversations`,r),a=[i,g_(`alder-conversations`,r)],o=new AbortController,s=$4i(t,o.signal,b3i),c=m3i(t,o.signal),l,u=()=>{let e=Js?.localThreadCatalog;e!=null&&(l?.(),l=t.watch(({get:t})=>{let n=t(dV);n!=null&&e.invalidateSource(n).catch(()=>{})}))},d=new Set,f=!1,p=(0,C3i.default)(()=>{f&&d.size===0&&(f=!1,u(),hya(t))},100),m=i.onPotentialMissedMessages(()=>{for(let e of t.queryClient.getQueryCache().findAll({queryKey:[`chatgpt-conversation`"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/bridge-c5829dce7a24.js",
+    "hits": [
+      {
+        "term": "/celsius/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 9088,
+            "context": "ght=0;disposed=!1;metrics;userId;constructor(e,t){this.scope=e,this.accountId=t,this.userId=e.get(C),this.metrics=new nt(Se(e));let n=Ue(`pages`,()=>P.safeGet(`/celsius/ws/user`,{additionalHeaders:{[m]:t}}).then(e=>e.websocket_url),t),r=e=>{this.metrics.recordReconcile(e),this.refreshAll=!0,this.schedule()};this.cleanup=[n.onMessage(e=>this.handleMessage(e)),n.onSubscribed(()=>r(`subscribed`)),n.onPotentialMissedMessages(()=>r(`potential_missed_messages`)),()=>n.unsubscribe()],n.subscribe()}dispose(){this.disposed=!0,this.abortController.abort(),this.timer!=null&&clearTimeout(this.timer);for(let e of this.cleanup)e()}handleMessage(e){let t=ot.safeParse"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/bridge-ce04e8ec2fe0.js",
+    "hits": [
+      {
+        "term": "/celsius/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 1218,
+            "context": "ryKey:[`slack-orbit`,i,a]};r.queryClient.cancelQueries(e).then(()=>r.queryClient.invalidateQueries(e))},500,{leading:!1}),p=F(`resource-updates`,()=>D.safeGet(`/celsius/ws/user`,{additionalHeaders:{[l]:i}}).then(R),JSON.stringify([i,a])),m=p.onMessage(e=>{h(r,i,a,e),w(r,i,a,e);let t=H.safeParse(e);t.success&&(t.data.payload.resource_type===`team-tasks`?(c.add(t.data.payload.resource_id),u()):d())}),_=p.onSubscribed(f),v=p.onPotentialMissedMessages(f);p.subscribe();let y=E({accountId:i,userId:a,onUpdate:e=>{(e.type===`leave`||e.type===`resync`)&&s(),e.type===`room`&&e.aeonId!=null&&x(r,i,a,e.aeonId)}});return()=>{o=!0,s.cancel(),y(),d.cancel(),u.cancel("
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/chatgpt-memory-citation-analytics-4f4ad9260b3d.js",
+    "hits": [
+      {
+        "term": "user_memory",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 2035,
+            "context": "ncementKey:i}),t===`shown`&&_(e,p,{eventId:`${i}_tooltip_shown`,type:n.UPSELL_OR_MODAL_TYPE_NUX_TOOLTIP})}function C(e){switch(e?.conversationContextType){case`user_memory`:return a.CHATGPT_WEB_MEMORY_CITATION_SOURCE_TYPE_SAVED_MEMORY;case`general_memory`:return a.CHATGPT_WEB_MEMORY_CITATION_SOURCE_TYPE_GENERAL_MEMORY;case`past_conversation`:return a.CHATGPT_WEB_MEMORY_CITATION_SOURCE_TYPE_PAST_CONVERSATION;case`user_instructions`:return a.CHATGPT_WEB_MEMORY_CITATION_SOURCE_TYPE_CUSTOM_INSTRUCTIONS;case null:case void 0:return a.CHATGPT_WEB_MEMORY_CITATION_SOURCE_TYPE_UNSPECIFIED}}function w(){return(w=e((()=>{s(),g(),h(),r(),v(),m()})))()}export{x as "
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/chatgpt-saved-memory-state-fa3731d858dd.js",
+    "hits": [
+      {
+        "term": "memory_id",
+        "count": 2,
+        "contexts": [
+          {
+            "offset": 485,
+            "context": "tial-f3e281fb9a71.js\";import{n as w,t as T}from\"./chatgpt-memory-source-feedback-657832afbf0b.js\";async function E(e,t){try{if(!(await b.safeDelete(`/memories/{memory_id}`,{additionalHeaders:{\"ChatGPT-Account-ID\":t},parameters:{path:{memory_id:e.trim()}}})).success)throw Error(`Memory deletion failed`);return`deleted`}catch(e){if(!D(e))throw e;return`already_deleted`}}function D(e){return e instanceof u&&(e.status===404||v(e)?.toLowerCase()===`memory_not_found`)}async function O(e,{accountId:t,conversationId:n,messageId:r,source:i,onDeleteFailed:a}){let o=i.memoryId;if(!(o==null||e.get(_)!==t||e.get(A,t).includes(o))){e.set(A,t,e=>[...e,o]);try{let a=a"
+          },
+          {
+            "offset": 559,
+            "context": "edback-657832afbf0b.js\";async function E(e,t){try{if(!(await b.safeDelete(`/memories/{memory_id}`,{additionalHeaders:{\"ChatGPT-Account-ID\":t},parameters:{path:{memory_id:e.trim()}}})).success)throw Error(`Memory deletion failed`);return`deleted`}catch(e){if(!D(e))throw e;return`already_deleted`}}function D(e){return e instanceof u&&(e.status===404||v(e)?.toLowerCase()===`memory_not_found`)}async function O(e,{accountId:t,conversationId:n,messageId:r,source:i,onDeleteFailed:a}){let o=i.memoryId;if(!(o==null||e.get(_)!==t||e.get(A,t).includes(o))){e.set(A,t,e=>[...e,o]);try{let a=await E(o,t);await e.query.cancel(k,t),e.query.setData(k,t,e=>e==null?e:{.."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/chatgpt-sources-side-panel-tab-33d94d63c623.js",
+    "hits": [
+      {
+        "term": "user_memory",
+        "count": 9,
+        "contexts": [
+          {
+            "offset": 12846,
+            "context": "O=E,k=_e(Dn,O),A=k==null?a.feedback:k.feedback,j=k?.pending===!0,[M,ee]=(0,Bn.useState)(!1),[N,P]=(0,Bn.useState)(null),F=S!=null&&a.conversationContextType===`user_memory`&&a.memoryId!=null,[I,te]=(0,Bn.useState)(null),[R,ne]=(0,Bn.useState)(!1),z;r[6]===a?z=r[7]:(z=jn(a),r[6]=a,r[7]=z);let B=z,ie=S!=null&&B!=null,V=C&&w!=null&&a.citationUuid!=null,ae=S!=null&&g&&v,H=ae&&v&&a.conversationContextType===`user_memory`,U=ae&&a.conversationContextType===`user_instructions`,W;r[8]!==S||r[9]!==y||r[10]!==a.sidebarCitation?(W=S!=null&&a.sidebarCitation!=null&&y.get(`sidebar_explain_enabled`,!1),r[8]=S,r[9]=y,r[10]=a.sidebarCitation,r[11]=W):W=r[11];let se=W,G"
+          },
+          {
+            "offset": 13093,
+            "context": "z;r[6]===a?z=r[7]:(z=jn(a),r[6]=a,r[7]=z);let B=z,ie=S!=null&&B!=null,V=C&&w!=null&&a.citationUuid!=null,ae=S!=null&&g&&v,H=ae&&v&&a.conversationContextType===`user_memory`,U=ae&&a.conversationContextType===`user_instructions`,W;r[8]!==S||r[9]!==y||r[10]!==a.sidebarCitation?(W=S!=null&&a.sidebarCitation!=null&&y.get(`sidebar_explain_enabled`,!1),r[8]=S,r[9]=y,r[10]=a.sidebarCitation,r[11]=W):W=r[11];let se=W,G;r[12]!==a.label||r[13]!==a.snippet?(G=a.label.trim()||a.snippet?.trim(),r[12]=a.label,r[13]=a.snippet,r[14]=G):G=r[14];let K=G,de;r[15]!==a.citationUuid||r[16]!==a.conversationContextType||r[17]!==a.messageId||r[18]!==K||r[19]!==l.messageId?(de=K"
+          },
+          {
+            "offset": 13625,
+            "context": ";let K=G,de;r[15]!==a.citationUuid||r[16]!==a.conversationContextType||r[17]!==a.messageId||r[18]!==K||r[19]!==l.messageId?(de=K&&(a.conversationContextType===`user_memory`||a.conversationContextType===`general_memory`)?{citation:a.citationUuid==null?void 0:{citationUuid:a.citationUuid,messageId:a.messageId??l.messageId},targetText:K}:null,r[15]=a.citationUuid,r[16]=a.conversationContextType,r[17]=a.messageId,r[18]=K,r[19]=l.messageId,r[20]=de):de=r[20];let q=de;if(!V&&!ie&&!F&&q==null&&!H&&!U&&!se)return null;let fe=D;A===`positive`?fe=ue:A===`negative`&&(fe=ce);let pe;r[21]!==f||r[22]!==a||r[23]!==o||r[24]!==O||r[25]!==l?(pe=e=>{En(f,{target:O,source"
+          },
+          {
+            "offset": 27368,
+            "context": "eleted:a,meta:o,onOpen:s,presentation:c,requiresConfirmation:l,source:u}=e,d=a!==void 0&&a,f=c===void 0?`side-panel`:c,p=le(Ye),m=(u.conversationContextType===`user_memory`||u.conversationContextType===`general_memory`)&&u.memoryId!=null?u.memoryId:null,h;t[0]!==p||t[1]!==m?(h={accountId:p,memoryId:m},t[0]=p,t[1]=m,t[2]=h):h=t[2];let g=_e(kn,h),_=d||g,v=u.conversationContextType===`past_conversation`;if(f===`summary`){let e;return t[3]!==r||t[4]!==i||t[5]!==_||t[6]!==s||t[7]!==l||t[8]!==u.conversationContextType||t[9]!==u.label?(e=_?null:(0,Z.jsx)(`li`,{children:(0,Z.jsx)(ln.SourceRow,{href:r,icon:i,label:u.label,multiline:u.conversationContextType===`"
+          },
+          {
+            "offset": 38257,
+            "context": "sationContextType===`general_memory`?e=`general_memory:${n.label.trim().toLowerCase()}:${n.attribution?.trim().toLowerCase()??``}`:n.conversationContextType===`user_memory`&&n.memoryId!=null?e=`user_memory:${n.memoryId}`:n.conversationContextType===`past_conversation`&&(e=`past_conversation:${jn(n)??n.key}`)),t.has(e)||t.set(e,n)}return[...t.values()]}function dr(e){let t=(0,wr.c)(86),{excludedLibraryFileIds:r,conversationId:i,loadSupplementalConversationContextSources:a,presentation:o,renderSlots:s,shouldBlockExternalEgress:c,sourceAccountId:l,sources:u,turn:d,summaryTurns:f}=e,p=a!==void 0&&a,m=o===void 0?`side-panel`:o,h=n(M),g=ye(),_=cn(),v=le(Ye),"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/composer-controls-f7152b8b89d2.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 219439,
+            "context": "!wn(c,n)||c.id!==t.profile.id)throw Error(`Your dot’s resume target is no longer current`);try{a=`resume_request`,await Gi(n,async()=>{let s=await di.safePost(`/tbo/{tbo_id}/runtime/resume`,{parameters:{path:{tbo_id:t.profile.id}},requestBody:{clear_safety_flag:!0},additionalHeaders:{[q]:r},expectedIdentity:{accountId:r,userId:i}});if(a=`resume_response`,o=s.status,ff(e,r,i),s.status===`unconfirmed`||s.thread_id!==n)throw Error(`Your dot’s continuation could not be confirmed`)})}finally{if(e.get(Pa)===r&&e.get(Pt)===i){await s.invalidate({refetchType:`none`}),ff(e,r,i);try{await s.fetch()}catch(e){Tt.warning(`orbit_safety_resume_profile_refresh_failed`"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/control-34e18cfa7987.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 1372,
+            "context": "n()=>clearTimeout(e)},C=[v],n[0]=v,n[1]=x,n[2]=C),(0,Z.useEffect)(x,C);let E;n[3]!==i||n[4]!==r?(E={mutationFn:e=>{let{meetingUrl:t,key:n}=e;return B.safePost(`/tbo/{tbo_id}/meeting-sessions`,{parameters:{path:{tbo_id:r},header:{\"Idempotency-Key\":n}},requestBody:{meeting_url:t},additionalHeaders:{[u]:i,\"Idempotency-Key\":n}})},retry:!1},n[3]=i,n[4]=r,n[5]=E):E=n[5];let{mutate:k,isPending:j}=P(E),F=f!=null,I;n[6]===Symbol.for(`react.memo_cache_sentinel`)?(I=async function(){let e={url:``};p(e);try{let t=Y(await T.clipboard.readText());t!=null&&p(n=>n===e?{url:t}:n)}catch{}},n[6]=I):I=n[6];let L=I,R=F?`editor`:`button-${b}`,V,H,U;n[7]===Symbol.for(`react."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/desktop-connection-a541116ece0a.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 4,
+        "contexts": [
+          {
+            "offset": 3184,
+            "context": "slated.`},{dot:`dot`}));await e.queryClient.cancelQueries({queryKey:o});try{await D(t,async()=>{let c=g(t);return await a.measure(`request`,()=>r?C.safePost(i?`/tbo/{tbo_id}/computers/{environment_id}/connect`:`/tbo/{tbo_id}/computers/{environment_id}/connect-and-replace`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1}):C.safePost(`/tbo/{tbo_id}/computers/{environment_id}/disconnect`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1})),await e.queryClient.cancelQueries({queryKey:o}),e.queryClient.setQueriesData({queryKey:o},e=>e==null?e:{...e,computers:e.computers.map(e=>e.k"
+          },
+          {
+            "offset": 3235,
+            "context": "ueries({queryKey:o});try{await D(t,async()=>{let c=g(t);return await a.measure(`request`,()=>r?C.safePost(i?`/tbo/{tbo_id}/computers/{environment_id}/connect`:`/tbo/{tbo_id}/computers/{environment_id}/connect-and-replace`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1}):C.safePost(`/tbo/{tbo_id}/computers/{environment_id}/disconnect`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1})),await e.queryClient.cancelQueries({queryKey:o}),e.queryClient.setQueriesData({queryKey:o},e=>e==null?e:{...e,computers:e.computers.map(e=>e.kind===`user`?e.environment_id===n?{...e,is_attached"
+          },
+          {
+            "offset": 3399,
+            "context": "/{tbo_id}/computers/{environment_id}/connect-and-replace`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1}):C.safePost(`/tbo/{tbo_id}/computers/{environment_id}/disconnect`,{parameters:{path:{tbo_id:s.id,environment_id:n},query:{expected_thread_id:t}},retry:!1})),await e.queryClient.cancelQueries({queryKey:o}),e.queryClient.setQueriesData({queryKey:o},e=>e==null?e:{...e,computers:e.computers.map(e=>e.kind===`user`?e.environment_id===n?{...e,is_attached:r}:r&&!i?{...e,is_attached:!1}:e:e)}),c&&await a.measure(`reconcile`,()=>p(e,t),e=>e==null?`unconfirmed`:`success`)!==!1?null:void 0})}catch(t){throw await e.query"
+          },
+          {
+            "offset": 4453,
+            "context": "ueryKey:o,queryFn:async({signal:t})=>{let r=await n.query.getOrFetch(m,e);if(!_(r,e))return null;let i=await new I(n,`list`,e).measure(`request`,()=>C.safeGet(`/tbo/{tbo_id}/computers`,{parameters:{path:{tbo_id:r.id},query:{expected_thread_id:e}},signal:t}));return!t.aborted&&i.thread_id===e&&F(n,i,n.queryClient.getQueryData(o)),i.thread_id===e?i:null},staleTime:0,refetchOnMount:!0}}),U=c(r,({conversationId:e,selection:t},{get:n})=>{let{data:r,isError:i,isPending:a}=n(S),{data:o,isError:s,isLoading:c}=n(H,e),l=o?.computers.filter(e=>e.kind===`user`&&e.environment_id!=null),u=l?.find(e=>e.environment_id===r?.environmentId),d=t===`local`?u:l?.find(e=>e.i"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/last-frame-60b22575f7e6.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 809,
+            "context": "unt`);let a=await n.query.getOrFetch(f,e);if(t.throwIfAborted(),a==null)return{environmentId:null,status:`unknown`,capabilities:[]};try{return await p.safeGet(`/tbo/{tbo_id}/environment/status`,{additionalHeaders:{\"ChatGPT-Account-ID\":r},parameters:{path:{tbo_id:a.id},query:{thread_id:e}},signal:t})}catch(e){if(e instanceof c&&e.status===404)return{environmentId:null,status:`unknown`,capabilities:[]};throw e}},gcTime:0,retry:!1,staleTime:0,refetchInterval:e=>e.state.data?.capabilities.some(e=>e.type===`remote_desktop`&&e.status===`starting`)?1e3:5e3}})})))()}async function S(e,t,n,r,i){let{videoWidth:a,videoHeight:o}=r,s=r.srcObject,c=performance.now()"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/mark-session-create-1c6d8f4f0eff.js",
+    "hits": [
+      {
+        "term": "/celsius/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 26784,
+            "context": "get(t);if(n!=null)for(let e of n.conversationIds)i.get(e)===n&&i.delete(e)}}function f(){if(a!=null)return;let e=t.get(ve),r=He(`conversations`,()=>Ae.safeGet(`/celsius/ws/user`,{}).then(e=>e.websocket_url));a=r.onMessage(e=>{let r=$n.safeParse(e);if(!r.success)return;let a=r.data.payload,o=n.get(a.voice_session_id);if(o==null)return;o.conversationIds.add(a.conversation_id);for(let e of o.conversationIds)je(e)&&t.get(j,e)!==a.conversation_id&&J(t,e,a.conversation_id);let s={payload:a,conversationIds:o.conversationIds,previousParentMessageId:o.previousParentMessageId,expiresAtMs:Date.now()+6e4};for(let e of s.conversationIds)i.set(e,s);l(o,s)}),o=r.reta"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/notifications-runtime-eb8940ee241f.js",
+    "hits": [
+      {
+        "term": "/celsius/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 910,
+            "context": "y(t,n),o=a.notifications(),s={userId:t,accountId:n},c=e.query.snapshot(p),l=new Set,u=new Map,f=new Set,h=new Map,g=!1,b,x=_(`app_notifications`,()=>m.safeGet(`/celsius/ws/user`,{additionalHeaders:{\"ChatGPT-Account-ID\":n},signal:r.signal}).then(e=>e.websocket_url),JSON.stringify([`parental-controls`,t,n]));function w(){let e=[],t=new Set,n;for(;;){let r=n==null?o:a.notifications(n),s=i.getQueryData(r.queryKey);if(s==null)return e;e.push(...s.items);let c=s.cursor??void 0;if(c==null||t.has(c))return e;t.add(c),n=c}}function O(){if(r.signal.aborted)return;let t=w();for(let n of t)if(k(n)&&!u.has(n.id)){let t;t=n.reacted_to_at!=null||C(e,s,n.id)?`shown`:n"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/page-1d12339f2e49.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 2,
+        "contexts": [
+          {
+            "offset": 42613,
+            "context": "e),c={hostId:n,title:e.get(ht).formatMessage(hn),prompt:``,hideUserMessage:!0,status:`creating`,submittedAtMs:Date.now()};if(zn(e,t,c),r)try{await Yn.safePost(`/tbo/deletion-recovery`,{expectedIdentity:{accountId:a,userId:o},retry:`never`,signal:AbortSignal.timeout(3e4)})}catch(n){return i.finish(`failure`,`create_rejected`),zn(e,t,{...c,status:`failed`}),{status:`rejected`,error:n}}let l,u,d=i.stage(`client.create`),f=Date.now()+12e4,p=e.query.snapshot(Gt),m=!1;try{if(e.get(J)!==a||e.get(K)!==o)throw Error(e.get(ht).formatMessage({id:`orbit.creation.accountChanged.productName`,defaultMessage:`Your account changed while creating your {dot}`,description"
+          },
+          {
+            "offset": 44952,
+            "context": "tt.warning(`Orbit creation could not be confirmed`,{safe:{},sensitive:{error:n}}),{status:`unknown`})}if(l.messaging_room_id==null)try{let e=await Yn.safePost(`/tbo/{tbo_id}/messaging-room`,{parameters:{path:{tbo_id:l.id}},expectedIdentity:{accountId:a,userId:o},retry:`never`});if(e.messaging_room_id==null)throw Error(`Orbit messaging room is unavailable`);l={...l,...e,root_thread_id:u},i.identify({roomId:e.messaging_room_id})}catch(n){return i.finish(`unknown`,`create_unknown`),zn(e,t,{...c,status:`outcome-unknown`,requestId:t}),dn(e.queryClient,[`primary-aeon`,a,o]),e.query.snapshot(ut).invalidate(),p.invalidate(),tt.warning(`Orbit messaging room cou"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/page-2a42bcf1dea0.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 656,
+            "context": "serId:r,signal:i}){let a=()=>{if(i.throwIfAborted(),e.get(O)!==n||e.get(x)!==r)throw Error(`Account changed`)};a();let{detailed_explanation:o}=await w.safeGet(`/tbo/{tbo_id}/misalignment-review`,{parameters:{path:{tbo_id:t}},additionalHeaders:{[l]:n},expectedIdentity:{accountId:n,userId:r},signal:i});return a(),o?.trim()?o:null}function N(){return(N=e((()=>{y(),E(),T()})))()}function P(){let e=(0,z.c)(4),[t]=f(),n=g(O),r=g(x),i;if(e[0]!==n||e[1]!==t||e[2]!==r){let a=V.safeParse({orbit_id:t.get(`orbit_id`)});i=a.success&&n!=null&&r!=null?(0,B.jsx)(F,{accountId:n,userId:r,orbitId:a.data.orbit_id},JSON.stringify([n,r,a.data])):(0,B.jsx)(L,{children:(0,B.j"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/page-68788051df5f.js",
+    "hits": [
+      {
+        "term": "/celsius/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 24389,
+            "context": ").summaries),Cn=re(T,e=>({activities:new Map,summaries:new Map}),(e,{get:t,scope:n,set:r})=>{t(mt);let i=new Map,a=new Map,o=Qt(`conversations`,()=>_t.safeGet(`/celsius/ws/user`,{}).then(e=>e.websocket_url)),s=(0,vn.default)(()=>{n.query.invalidate(J,e.accountId),n.query.invalidate(q,{accountId:e.accountId,surface:`lighthouse-items`})},100,{maxWait:1e3}),c=(0,vn.default)(()=>Ht(n),100,{maxWait:1e3}),l=()=>{c(),s()},u=o.onMessage((t,o)=>{let c=bn.safeParse(t);if(c.success){let{conversation_id:t,summary_update:n}=c.data.payload;if(n.workspace_id!==e.workspaceId)return;let o=a.get(t);if(n.metadata.updated_at<=(o?.metadata.updated_at??0))return;a=new Map(a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/panel-a17f720b1d30.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 3767,
+            "context": "u=f(w),{data:d,dataUpdatedAt:p,isError:g,refetch:v}=m(te,i),y=m(b,i)?.data,x;t[0]!==n||t[1]!==i?(x=e=>{let{aeonId:t,authenticatedUserId:r}=e;return E.safePost(`/tbo/{tbo_id}/environment/recreate`,{additionalHeaders:{\"ChatGPT-Account-ID\":n},expectedIdentity:{accountId:n,userId:r},parameters:{path:{tbo_id:t},query:{thread_id:i}},retry:!1})},t[0]=n,t[1]=i,t[2]=x):x=t[2];let C;t[3]===v?C=t[4]:(C=()=>v(),t[3]=v,t[4]=C);let T;t[5]!==x||t[6]!==C?(T={mutationFn:x,onSettled:C,retry:!1},t[5]=x,t[6]=C,t[7]=T):T=t[7];let{mutate:D,isPending:O}=_(T),k;t[8]===d?.capabilities?k=t[9]:(k=d?.capabilities.find(se),t[8]=d?.capabilities,t[9]=k);let A=k,j;t[10]!==n||t[11]!=="
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/room-view-eaedc2a9dc3f.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 16356,
+            "context": "null?i==null||!be(t,i):t.id!==a||t.status!==`active`)||!Ge(t,c.get(Je,Le))||t.messaging_room_id!=null){we(e=>e?.key===n?null:e);return}let o=await ze.safePost(`/tbo/{tbo_id}/messaging-room`,{parameters:{path:{tbo_id:t.id}},additionalHeaders:{[ne]:m},expectedIdentity:{accountId:m,userId:h}});if(o.id!==t.id||o.messaging_room_id==null)throw Error(`Dot messaging room is unavailable`);await r.cancel(),r.setData(o),we(e=>e?.key===n?null:e)}).catch(()=>{we(e=>e?.key===n?{key:n,status:`failed`}:e)}),Se.current===n&&(Se.current=null)},r[20]=m,r[21]=ve,r[22]=i,r[23]=a,r[24]=j,r[25]=P,r[26]=F,r[27]=c,r[28]=h,r[29]=Te):Te=r[29];let L=x(Te),Oe,ke;r[30]!==A||r[31]!="
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/save-character-897304a800aa.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 3,
+        "contexts": [
+          {
+            "offset": 105000,
+            "context": "=`donut`,u.eyes=`oval`,u.color=u.color===`authored`?`gray`:u.color);let d={additionalHeaders:{\"ChatGPT-Account-Id\":i},signal:o,retry:!1},f=e,m=await O.safeGet(`/tbo/{tbo_id}`,{...d,parameters:{path:{tbo_id:e.id}}});if(o.throwIfAborted(),this.uncertain&&J(m,this.uncertain)){let e;if(e=l==null?t==null?this.uncertain.avatar_type==null:(0,Y.default)(this.uncertain.avatar_manifest,this.uploaded)&&(0,Y.default)(this.uploaded?.appearance,u):this.uploadedPet?.petId===l.id&&(0,Y.default)(this.uncertain.avatar_manifest,{pet_id:l.id,snapshot:this.uploadedPet.snapshot}),e&&this.uncertain.display_name===c)return this.uncertain=void 0,this.preloadImage(m,o),m;f=m}if"
+          },
+          {
+            "offset": 106941,
+            "context": ");h.avatar_type=`rendered-interactive`,h.avatar_manifest=this.uploaded}if(h.avatar_type==null&&c==null)return m;this.uncertain=h;let g;try{g=await O.safePatch(`/tbo/{tbo_id}`,{...d,parameters:{path:{tbo_id:e.id}},requestBody:h})}catch(t){if(o.throwIfAborted(),p(t))throw this.uncertain=void 0,t;if(g=await O.safeGet(`/tbo/{tbo_id}`,{...d,parameters:{path:{tbo_id:e.id}}}),!J(g,h))throw t}if(o.throwIfAborted(),!J(g,h))throw Error(`Character save was not confirmed`);return this.uncertain=void 0,this.preloadImage(g,o),{...g,messaging_room_id:g.messaging_room_id??m.messaging_room_id,messaging_room_preview:g.messaging_room_preview??m.messaging_room_preview}}pr"
+          },
+          {
+            "offset": 107098,
+            "context": "h(`/tbo/{tbo_id}`,{...d,parameters:{path:{tbo_id:e.id}},requestBody:h})}catch(t){if(o.throwIfAborted(),p(t))throw this.uncertain=void 0,t;if(g=await O.safeGet(`/tbo/{tbo_id}`,{...d,parameters:{path:{tbo_id:e.id}}}),!J(g,h))throw t}if(o.throwIfAborted(),!J(g,h))throw Error(`Character save was not confirmed`);return this.uncertain=void 0,this.preloadImage(g,o),{...g,messaging_room_id:g.messaging_room_id??m.messaging_room_id,messaging_room_preview:g.messaging_room_preview??m.messaging_room_preview}}preloadImage(e,t){v(this.queryClient,e,t).catch(e=>{t.aborted||c.warning(`Failed to preload a saved character image`,{safe:{},sensitive:{error:e}})})}}})))()}a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/saved-memories-385516c3c951.js",
+    "hits": [
+      {
+        "term": "memory_id",
+        "count": 4,
+        "contexts": [
+          {
+            "offset": 8522,
+            "context": "ttings/clear_account_user_memory`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},requestBody:T?{delete_history:L}:{}});return}if(!(await Ae.safeDelete(`/memories/{memory_id}`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},parameters:{path:{memory_id:e}},isExpectedError:ze}).catch(et)).success)throw Error(`Memory deletion failed`)},r[4]=o,r[5]=L,r[6]=T,r[7]=B):B=r[7];let V;r[8]!==u||r[9]!==l?(V=(e,t)=>{Te(null),l.get(he).success(t===`all`?u.formatMessage({id:`settings.chatGpt.personalization.memories.deleteAll.success`,defaultMessage:`Memory cleared`,description:`Success toast after deleting all saved ChatGPT memories`}):u.formatMessage({id:`settings.chatGpt."
+          },
+          {
+            "offset": 8596,
+            "context": ":o},requestBody:T?{delete_history:L}:{}});return}if(!(await Ae.safeDelete(`/memories/{memory_id}`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},parameters:{path:{memory_id:e}},isExpectedError:ze}).catch(et)).success)throw Error(`Memory deletion failed`)},r[4]=o,r[5]=L,r[6]=T,r[7]=B):B=r[7];let V;r[8]!==u||r[9]!==l?(V=(e,t)=>{Te(null),l.get(he).success(t===`all`?u.formatMessage({id:`settings.chatGpt.personalization.memories.deleteAll.success`,defaultMessage:`Memory cleared`,description:`Success toast after deleting all saved ChatGPT memories`}):u.formatMessage({id:`settings.chatGpt.personalization.memories.delete.success`,defaultMessage:`Memory deleted`,d"
+          },
+          {
+            "offset": 9437,
+            "context": "z},r[11]=z,r[12]=B,r[13]=V,r[14]=Le):Le=r[14];let{mutate:Re,isPending:H,isError:He}=Se(Le),U;r[15]===o?U=r[16]:(U=async e=>{if(!(await Ae.safePatch(`/memories/{memory_id}/status`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},parameters:{path:{memory_id:e}},requestBody:{status:`warm`}})).success)throw Error(`Memory status update failed`)},r[15]=o,r[16]=U);let W;r[17]!==u||r[18]!==l?(W=()=>{l.get(he).success(u.formatMessage({id:`settings.chatGpt.personalization.memories.prioritize.success`,defaultMessage:`Memory prioritized`,description:`Success toast in the ChatGPT saved memories manager after a deprioritized memory is restored to normal priority.`}))},r["
+          },
+          {
+            "offset": 9518,
+            "context": "e}=Se(Le),U;r[15]===o?U=r[16]:(U=async e=>{if(!(await Ae.safePatch(`/memories/{memory_id}/status`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},parameters:{path:{memory_id:e}},requestBody:{status:`warm`}})).success)throw Error(`Memory status update failed`)},r[15]=o,r[16]=U);let W;r[17]!==u||r[18]!==l?(W=()=>{l.get(he).success(u.formatMessage({id:`settings.chatGpt.personalization.memories.prioritize.success`,defaultMessage:`Memory prioritized`,description:`Success toast in the ChatGPT saved memories manager after a deprioritized memory is restored to normal priority.`}))},r[17]=u,r[18]=l,r[19]=W):W=r[19];let G;r[20]!==u||r[21]!==l?(G=()=>{l.get(he).dange"
+          }
+        ]
+      },
+      {
+        "term": "user_memory",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 8383,
+            "context": "es`]})])},r[0]=o,r[1]=D,r[2]=l,r[3]=Fe):Fe=r[3];let z=Fe,B;r[4]!==o||r[5]!==L||r[6]!==T?(B=async e=>{if(e===`all`){await Ae.safeDelete(`/settings/clear_account_user_memory`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},requestBody:T?{delete_history:L}:{}});return}if(!(await Ae.safeDelete(`/memories/{memory_id}`,{additionalHeaders:{\"ChatGPT-Account-ID\":o},parameters:{path:{memory_id:e}},isExpectedError:ze}).catch(et)).success)throw Error(`Memory deletion failed`)},r[4]=o,r[5]=L,r[6]=T,r[7]=B):B=r[7];let V;r[8]!==u||r[9]!==l?(V=(e,t)=>{Te(null),l.get(he).success(t===`all`?u.formatMessage({id:`settings.chatGpt.personalization.memories.deleteAll.success`,def"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/side-panel-3b170287d24e.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 2,
+        "contexts": [
+          {
+            "offset": 19508,
+            "context": "r(),_=void 0),x();try{let t=new Map;if(s.throwIfAborted(),c.has(n))throw Error(`Activity cursor did not advance`);c.add(n),O=n;let f=Xa.parse(await xr.safeGet(`/tbo/{tbo_id}/activity`,{additionalHeaders:{[Te]:i},expectedIdentity:{accountId:i,userId:a},parameters:{path:{tbo_id:e.tboId},query:{cursor:n,limit:5}},signal:s,retry:!1,isExpectedError:e=>e instanceof dt,assertRequestCurrent:o}));if(!r())return;s.throwIfAborted();for(let e of f.data){let n=t.get(e.thread_id);(n==null||e.updated_at>=n.updated_at)&&t.set(e.thread_id,e)}let _=new Map(d?.map(e=>[e.thread_id,e])),y=d?.some(e=>!!e.title?.trim());for(let[e,r]of t){let t=_.get(e);if(!j.has(e)&&(n==null"
+          },
+          {
+            "offset": 20676,
+            "context": "lter(e=>e.is_user_visible===!0).map(e=>e.thread_id)),r()&&v.size>0&&(P(),ee())});t.signal.addEventListener(`abort`,R,{once:!0});try{let n=await xr.getResponse(`/tbo/{tbo_id}/activity/stream`,{additionalHeaders:{[Te]:i},expectedIdentity:{accountId:i,userId:a},parameters:{path:{tbo_id:e.tboId}},signal:t.signal,retry:!1,assertRequestCurrent:o});if(!r()){await n.body?.cancel();return}if(!n.body||!n.headers.get(`content-type`)?.includes(`text/event-stream`))throw await n.body?.cancel(),Error(`Activity response was not a stream`);k=`snapshot`;for await(let e of c(n.body,t.signal)){if(!r())return;if(e.event===`snapshot`)k=`snapshot`,Za.parse(e.data),w=!0,clea"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/state-5063f79b2eeb.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 5,
+        "contexts": [
+          {
+            "offset": 372,
+            "context": "\";import{BRr as m,D_r as h,iRr as g,j_r as _,lBr as v,tyr as y,uBr as b,wLr as x,zRr as S}from\"./app-initial-f3e281fb9a71.js\";function C(e,t){return g.safeGet(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},signal:t})}function w(e,t){return g.safeGet(`/tbo/{tbo_id}/channels/email/options`,{parameters:{path:{tbo_id:e}},signal:t})}function T(e,t){return g.safePost(`/tbo/{tbo_id}/channels/email/claim`,{parameters:{path:{tbo_id:e}},requestBody:t})}function E(e,t){return g.safePut(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},requestBody:t})}function D(e){return g.safeDelete(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_i"
+          },
+          {
+            "offset": 477,
+            "context": "ial-f3e281fb9a71.js\";function C(e,t){return g.safeGet(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},signal:t})}function w(e,t){return g.safeGet(`/tbo/{tbo_id}/channels/email/options`,{parameters:{path:{tbo_id:e}},signal:t})}function T(e,t){return g.safePost(`/tbo/{tbo_id}/channels/email/claim`,{parameters:{path:{tbo_id:e}},requestBody:t})}function E(e,t){return g.safePut(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},requestBody:t})}function D(e){return g.safeDelete(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}}})}function O(e){if(!(e instanceof l))return{code:`unavailable`};let t=k.safeParse(e.errorCode??a(e."
+          },
+          {
+            "offset": 591,
+            "context": ",signal:t})}function w(e,t){return g.safeGet(`/tbo/{tbo_id}/channels/email/options`,{parameters:{path:{tbo_id:e}},signal:t})}function T(e,t){return g.safePost(`/tbo/{tbo_id}/channels/email/claim`,{parameters:{path:{tbo_id:e}},requestBody:t})}function E(e,t){return g.safePut(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},requestBody:t})}function D(e){return g.safeDelete(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}}})}function O(e){if(!(e instanceof l))return{code:`unavailable`};let t=k.safeParse(e.errorCode??a(e.message));return t.success?{code:t.data}:[401,403,404].includes(e.status)?{code:`access_denied`}:e.status===409?{c"
+          },
+          {
+            "offset": 707,
+            "context": "gnal:t})}function T(e,t){return g.safePost(`/tbo/{tbo_id}/channels/email/claim`,{parameters:{path:{tbo_id:e}},requestBody:t})}function E(e,t){return g.safePut(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},requestBody:t})}function D(e){return g.safeDelete(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}}})}function O(e){if(!(e instanceof l))return{code:`unavailable`};let t=k.safeParse(e.errorCode??a(e.message));return t.success?{code:t.data}:[401,403,404].includes(e.status)?{code:`access_denied`}:e.status===409?{code:`conflict`}:{code:e.status===422?`invalid_address`:`unavailable`}}var k;function A(){return(A=e((()=>{d(),r(),y("
+          },
+          {
+            "offset": 818,
+            "context": "equestBody:t})}function E(e,t){return g.safePut(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}},requestBody:t})}function D(e){return g.safeDelete(`/tbo/{tbo_id}/channels/email`,{parameters:{path:{tbo_id:e}}})}function O(e){if(!(e instanceof l))return{code:`unavailable`};let t=k.safeParse(e.errorCode??a(e.message));return t.success?{code:t.data}:[401,403,404].includes(e.status)?{code:`access_denied`}:e.status===409?{code:`conflict`}:{code:e.status===422?`invalid_address`:`unavailable`}}var k;function A(){return(A=e((()=>{d(),r(),y(),i(),k=s([`ineligible`,`workspace_disabled`,`invalid_address`,`disallowed_address`,`address_unavailable`,`quot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/state-cc8b0b648faf.js",
+    "hits": [
+      {
+        "term": "/tbo/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 697,
+            "context": "utomations`,`aeon`,r,i,e],queryFn:async({signal:t})=>{let i=n.query.getData(f,e)??await g(e,t);if(i==null)return null;let a=[],o=null;do{let e=await _.safeGet(`/tbo/{tbo_id}/automations`,{parameters:{path:{tbo_id:i.id},query:{cursor:o,limit:100}},signal:t});t.throwIfAborted();for(let t of e.items)a.push(t.id),n.queryClient.setQueryData(p(t.id,r).queryKey,e=>e!=null&&h(e.automation.updated_at,t.updated_at)>0?e:{automation:t,teamId:t.team_id??void 0});o=e.cursor??null}while(o!=null);return a},retry:!1,refetchOnMount:!0,staleTime:l.ONE_MINUTE}}),D=c(i,(e,{get:t})=>{let n=t(E,e),r=n.data?.map(e=>t(C,e));return{items:r?.flatMap(({data:e})=>e!=null&&y(e.auto"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/voice-session-1d73af02aac2.js",
+    "hits": [
+      {
+        "term": "/celsius/",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 35125,
+            "context": "es(),...a.values()])clearTimeout(e);i.clear(),n.clear(),r.clear(),a.clear()}function p(){if(o!=null)return;let e=t.get(Pn),u=bi(`conversations`,()=>Cr.safeGet(`/celsius/ws/user`,{}).then(e=>e.websocket_url));o=u.onMessage(o=>{let s=t.get(Pn);if(e.userId!==s.userId||e.accountId!==s.accountId||e.authenticatedAccountId!==s.authenticatedAccountId||e.authMethod!==s.authMethod){f();return}let c=fl.safeParse(o);if(!c.success)return;let u=c.data.payload;if(a.has(u.voice_session_id))return;let p=J(t).getState(),m=p.voiceSessionId===u.voice_session_id?p.conversationId??u.conversation_id:u.conversation_id,h=t.get(Hr,m),g=h==null?void 0:Fn({mapping:h,current_node:"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/webview/assets/worker-e959de21eee1.js",
+    "hits": [
+      {
+        "term": "memory_tool",
+        "count": 1,
+        "contexts": [
+          {
+            "offset": 2161,
+            "context": "v2:!1,enable_fanout:!1,goals:!1,hooks:!1,codex_hooks:!1,plugin_hooks:!1,image_generation:!1,imagegenext:!1,tool_suggest:!1,tool_search:!1,send_async_message:!1,memory_tool:!1,skill_search:!1,skill_mcp_dependency_install:!1,default_mode_request_user_input:!1,request_permissions_tool:!1,memories:!1}})))()}function M(e){if(!e||N.default.posix.isAbsolute(e)||N.default.win32.isAbsolute(e)||e.includes(`\\\\`)||e.includes(`\\0`)||e!==N.default.posix.normalize(e)||e.split(`/`).some(e=>e===`..`||e===`.git`))throw Error(`Workspace locations must be relative directories inside the isolated root.`);return e}async function ee(e,t,n){let r=await t.platformPath(),i=M(e."
+          }
+        ]
+      }
+    ]
+  }
+]

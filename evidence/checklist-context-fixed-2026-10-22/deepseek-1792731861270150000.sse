@@ -1,0 +1,8 @@
+data: {"id":"c5b73131-be22-4214-83dc-59a08145bc43","object":"chat.completion.chunk","created":1792731861,"model":"deepseek-flash","system_fingerprint":"e72d3c7f663d3e1383b00b3884cb4501","choices":[{"index":0,"delta":{"role":"assistant","content":null,"reasoning_content":""},"logprobs":null,"finish_reason":null}],"usage":null}
+
+data: {"id":"c5b73131-be22-4214-83dc-59a08145bc43","object":"chat.completion.chunk","created":1792731861,"model":"deepseek-flash","system_fingerprint":"e72d3c7f663d3e1383b00b3884cb4501","choices":[{"index":0,"delta":{"content":"Ready","reasoning_content":null},"logprobs":null,"finish_reason":null}],"usage":null}
+
+data: {"id":"c5b73131-be22-4214-83dc-59a08145bc43","object":"chat.completion.chunk","created":1792731861,"model":"deepseek-flash","system_fingerprint":"e72d3c7f663d3e1383b00b3884cb4501","choices":[{"index":0,"delta":{"content":"","reasoning_content":null},"logprobs":null,"finish_reason":"stop"}],"usage":{"prompt_tokens":2429,"completion_tokens":2,"total_tokens":2431,"prompt_tokens_details":{"cached_tokens":2176},"completion_tokens_details":{"reasoning_tokens":0},"prompt_cache_hit_tokens":2176,"prompt_cache_miss_tokens":253}}
+
+data: [DONE]
+

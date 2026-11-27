@@ -1,0 +1,15 @@
+# name,offset   Kling's cut lands this many frames after the source's (measured with
+# ffmpeg scene detection on both files; the faint cuts at 281 and 300 checked at a lower threshold).
+# Kling has 361 frames to the source's 367, so the drift is not constant: align per shot.
+s01_him,0
+s02_her,1
+s03_him,2
+s04_her,2
+s05_him,0
+s06_her,3
+s07_him,3
+s08_her,5
+s09_him,5
+s10_her,1
+s11_him,3
+s01_him_wide,0

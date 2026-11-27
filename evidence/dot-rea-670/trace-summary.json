@@ -1,0 +1,350 @@
+{
+  "evidence_id": "ev_1e359cfa99130b03c290205e73f980d03cb7827951d590d1720204c8bbf463c7",
+  "subject": null,
+  "provider": {
+    "id": "rea-javascript-application-workflows",
+    "name": "REA JavaScript application workflows",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.javascript-semantic-trace",
+  "operation": "trace_javascript_semantics",
+  "parameters": {
+    "application_evidence_id": "ev_af9e6968bb15c7186844cc4e2b4303e5cef8327309a212b26b356ef8012ce5f7",
+    "query": {
+      "seed": {
+        "kind": "semantic-node",
+        "node_id": "jsrg_node_1444e1c8a24d3ba154cabbf842418bd56d6d4fded80153e7ceaac7113f0b527b"
+      },
+      "direction": "callers"
+    }
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "query_id": "jsrq_b16bb674bd5e6d835d57e05b79a2fa21377c559c3b3abd47ec6d40e55fc36016",
+    "source_graph_id": "jsrg_48605a34e46b12c3fbfb278b76820343f184cff4390d233bc13357dfcb5db6ea",
+    "seed": {
+      "kind": "semantic-node",
+      "node_id": "jsrg_node_1444e1c8a24d3ba154cabbf842418bd56d6d4fded80153e7ceaac7113f0b527b"
+    },
+    "direction": "callers",
+    "status": "found",
+    "seed_node_ids": [
+      "jsrg_node_1444e1c8a24d3ba154cabbf842418bd56d6d4fded80153e7ceaac7113f0b527b"
+    ],
+    "evidence_contexts": [
+      {
+        "authority": "ast-static-analysis",
+        "state": "observed",
+        "confidence": "exact",
+        "artifact": {
+          "available": true,
+          "artifact_id": "art_8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a",
+          "sha256": "8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a"
+        },
+        "extractor": {
+          "name": "rea-javascript-semantic-analysis",
+          "version": "1",
+          "operation": "analyze_javascript_application",
+          "executable_sha256": null
+        },
+        "coverage": {
+          "status": "complete",
+          "truncated": false,
+          "omitted_count": 0,
+          "limits": []
+        },
+        "limitations": [],
+        "evidence_ids": [],
+        "context_id": "jsrg_evidence_3ead9e4e769e10ede335b8416455d2b220c39253461acdbf50ad6ec31b41fe9e"
+      },
+      {
+        "authority": "static-relationship-inference",
+        "state": "inferred",
+        "confidence": "high",
+        "artifact": {
+          "available": true,
+          "artifact_id": "art_8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a",
+          "sha256": "8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a"
+        },
+        "extractor": {
+          "name": "rea-javascript-semantic-analysis",
+          "version": "1",
+          "operation": "analyze_javascript_application",
+          "executable_sha256": null
+        },
+        "coverage": {
+          "status": "complete",
+          "truncated": false,
+          "omitted_count": 0,
+          "limits": []
+        },
+        "limitations": [
+          "This relationship is a conservative static candidate; it does not prove runtime execution or causal flow."
+        ],
+        "evidence_ids": [],
+        "context_id": "jsrg_evidence_4e7fb04c491dbabd1fe5882f2ce7a4a1c09983c09adfb7ed06296d778a21cfa5"
+      },
+      {
+        "authority": "unknown",
+        "state": "unknown",
+        "confidence": "unknown",
+        "artifact": {
+          "available": true,
+          "artifact_id": "art_8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a",
+          "sha256": "8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a"
+        },
+        "extractor": {
+          "name": "rea-javascript-semantic-analysis",
+          "version": "1",
+          "operation": "analyze_javascript_application",
+          "executable_sha256": null
+        },
+        "coverage": {
+          "status": "complete",
+          "truncated": false,
+          "omitted_count": 0,
+          "limits": []
+        },
+        "limitations": [
+          "Dynamic syntax prevents an exact static relationship."
+        ],
+        "evidence_ids": [],
+        "context_id": "jsrg_evidence_b49e396edf40fa6709f3897818b0064b9994e61c65450c75bbae279b22b60700"
+      }
+    ],
+    "nodes": [
+      {
+        "kind": "function",
+        "identity": {
+          "artifact_sha256": "8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a",
+          "module_path": "webview/assets/about-you-summary-4520551c2071.js",
+          "source_range": {
+            "start": {
+              "line": 2,
+              "column": 49337
+            },
+            "end": {
+              "line": 2,
+              "column": 49864
+            }
+          },
+          "role_key": "callable:callable:function:58194:58721"
+        },
+        "function_node_id": null,
+        "application_node_ids": [
+          "jag_node_205be49164cfe47ac28e1864061b3cb65d4b1347ed7493ceee88a95c31181cb9"
+        ],
+        "label": "Zn",
+        "properties": {
+          "name": "Zn"
+        },
+        "evidence": {
+          "context_id": "jsrg_evidence_3ead9e4e769e10ede335b8416455d2b220c39253461acdbf50ad6ec31b41fe9e",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/about-you-summary-4520551c2071.js",
+              "start": {
+                "line": 2,
+                "column": 49337
+              },
+              "end": {
+                "line": 2,
+                "column": 49864
+              }
+            }
+          }
+        },
+        "node_id": "jsrg_node_1444e1c8a24d3ba154cabbf842418bd56d6d4fded80153e7ceaac7113f0b527b"
+      },
+      {
+        "kind": "call-site",
+        "identity": {
+          "artifact_sha256": "8648f5bdd84813bb157c2eee1786b12ad91e3380b2892b32928112273ae4949a",
+          "module_path": "webview/assets/about-you-summary-4520551c2071.js",
+          "source_range": {
+            "start": {
+              "line": 2,
+              "column": 18836
+            },
+            "end": {
+              "line": 2,
+              "column": 18843
+            }
+          },
+          "role_key": "call:call:call:27693:27700"
+        },
+        "function_node_id": "jsrg_node_783204f77c39acfb0a38a2632c05340bd4276e99a48811ccf24ad8f597f6a1cc",
+        "application_node_ids": [],
+        "label": "call",
+        "properties": {},
+        "evidence": {
+          "context_id": "jsrg_evidence_3ead9e4e769e10ede335b8416455d2b220c39253461acdbf50ad6ec31b41fe9e",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/about-you-summary-4520551c2071.js",
+              "start": {
+                "line": 2,
+                "column": 18836
+              },
+              "end": {
+                "line": 2,
+                "column": 18843
+              }
+            }
+          }
+        },
+        "node_id": "jsrg_node_34d2284defe14895c6b5f9114ab0e5a965a33a33735e65784d6f8853034fb077"
+      }
+    ],
+    "relations": [
+      {
+        "source_node_id": "jsrg_node_34d2284defe14895c6b5f9114ab0e5a965a33a33735e65784d6f8853034fb077",
+        "target_node_id": "jsrg_node_1444e1c8a24d3ba154cabbf842418bd56d6d4fded80153e7ceaac7113f0b527b",
+        "relation": "calls",
+        "resolution": "resolved",
+        "properties": {},
+        "evidence": {
+          "context_id": "jsrg_evidence_4e7fb04c491dbabd1fe5882f2ce7a4a1c09983c09adfb7ed06296d778a21cfa5",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/about-you-summary-4520551c2071.js",
+              "start": {
+                "line": 2,
+                "column": 18836
+              },
+              "end": {
+                "line": 2,
+                "column": 18843
+              }
+            }
+          }
+        },
+        "relation_id": "jsrg_relation_a9bde84ba99d8433125d88086cb66885b39f9a03e5e57409c28040d22d0ac5e1"
+      }
+    ],
+    "unknowns": [
+      {
+        "node_id": "jsrg_node_1444e1c8a24d3ba154cabbf842418bd56d6d4fded80153e7ceaac7113f0b527b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_b49e396edf40fa6709f3897818b0064b9994e61c65450c75bbae279b22b60700",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/about-you-summary-4520551c2071.js",
+              "start": {
+                "line": 2,
+                "column": 49507
+              },
+              "end": {
+                "line": 2,
+                "column": 49518
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_85b82a257b038ab8cd27430fec14b385912339c45b422516de0b650734417400"
+      },
+      {
+        "node_id": "jsrg_node_1444e1c8a24d3ba154cabbf842418bd56d6d4fded80153e7ceaac7113f0b527b",
+        "family": "call-flow",
+        "relation_kinds": [
+          "calls"
+        ],
+        "reason": "dynamic-call",
+        "detail": "Unsupported MemberExpression call target.",
+        "candidate_node_ids": [],
+        "evidence": {
+          "context_id": "jsrg_evidence_b49e396edf40fa6709f3897818b0064b9994e61c65450c75bbae279b22b60700",
+          "location": {
+            "available": true,
+            "value": {
+              "kind": "source-range",
+              "source": "webview/assets/about-you-summary-4520551c2071.js",
+              "start": {
+                "line": 2,
+                "column": 49792
+              },
+              "end": {
+                "line": 2,
+                "column": 49800
+              }
+            }
+          }
+        },
+        "unknown_id": "jsrg_unknown_cd6a029caf180322e6c9583d81561740224e6de60c90f814f87135914d3d5ba5"
+      }
+    ],
+    "expected_match_node_ids": [],
+    "summary": {
+      "total_seed_matches": 1,
+      "traversed_nodes": 2,
+      "traversed_relations": 1,
+      "traversed_functions": 2,
+      "traversed_modules": 1,
+      "relevant_unknowns": 2
+    },
+    "coverage": {
+      "status": "partial"
+    },
+    "limitations": [
+      "Boundary extraction covers unshadowed JSON/global coercions plus parse and validation method candidates.",
+      "Child-process extraction covers asynchronous node:child_process creation, literal argv/env/stdio options, exit/error listeners, and kill signals.",
+      "Configuration extraction covers process.env, process.argv, node:fs reads, and direct logical defaults.",
+      "Event extraction covers EventEmitter-style literal registrations, removals, and dispatch candidates; dynamic names remain unknown.",
+      "Function fingerprints are static candidates; equal digests can remain ambiguous and do not prove behavioral equivalence.",
+      "Local data flow does not claim control-flow-sensitive reaching definitions or arbitrary dynamic property resolution.",
+      "Promise ownership covers explicit unshadowed Promise construction, static factories, aggregation, chaining, and await syntax only.",
+      "Relevant dynamic, unsupported, incomplete, or ambiguous semantics remain unknown.",
+      "Request extraction covers fetch, WebSocket, node:http/node:https construction, direct option fields, and exact local response consumers.",
+      "Resource extraction covers built-in filesystem/network acquisition and exact local close/destroy/end handles.",
+      "Semantic graph reachability is a static inference and does not prove runtime execution.",
+      "Semantic unknown retention reached an effective capacity. Omission coverage counts examined emission occurrences by family and reason, including repeats; it does not count unexamined source frontiers or distinct discarded identities.",
+      "The semantic graph contains static syntax observations and conservative relationship candidates; it does not claim runtime execution.",
+      "Timer extraction covers global or node:timers scheduling and exact local-handle cancellation."
+    ],
+    "source_evidence_id": "ev_af9e6968bb15c7186844cc4e2b4303e5cef8327309a212b26b356ef8012ce5f7",
+    "evidence_links": [
+      "ev_af9e6968bb15c7186844cc4e2b4303e5cef8327309a212b26b356ef8012ce5f7"
+    ]
+  },
+  "confidence": "inferred",
+  "authority": "analyst-inference",
+  "environment": null,
+  "limitations": [
+    "Artifact identity is unavailable for this observation.",
+    "Boundary extraction covers unshadowed JSON/global coercions plus parse and validation method candidates.",
+    "Child-process extraction covers asynchronous node:child_process creation, literal argv/env/stdio options, exit/error listeners, and kill signals.",
+    "Configuration extraction covers process.env, process.argv, node:fs reads, and direct logical defaults.",
+    "Event extraction covers EventEmitter-style literal registrations, removals, and dispatch candidates; dynamic names remain unknown.",
+    "Function fingerprints are static candidates; equal digests can remain ambiguous and do not prove behavioral equivalence.",
+    "Local data flow does not claim control-flow-sensitive reaching definitions or arbitrary dynamic property resolution.",
+    "Promise ownership covers explicit unshadowed Promise construction, static factories, aggregation, chaining, and await syntax only.",
+    "Relevant dynamic, unsupported, incomplete, or ambiguous semantics remain unknown.",
+    "Request extraction covers fetch, WebSocket, node:http/node:https construction, direct option fields, and exact local response consumers.",
+    "Resource extraction covers built-in filesystem/network acquisition and exact local close/destroy/end handles.",
+    "Semantic graph reachability is a static inference and does not prove runtime execution.",
+    "Semantic unknown retention reached an effective capacity. Omission coverage counts examined emission occurrences by family and reason, including repeats; it does not count unexamined source frontiers or distinct discarded identities.",
+    "The semantic graph contains static syntax observations and conservative relationship candidates; it does not claim runtime execution.",
+    "Timer extraction covers global or node:timers scheduling and exact local-handle cancellation."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": [
+    "ev_af9e6968bb15c7186844cc4e2b4303e5cef8327309a212b26b356ef8012ce5f7"
+  ]
+}

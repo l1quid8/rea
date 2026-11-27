@@ -1,0 +1,23 @@
+metadata-only-helper
+/.vite/build/src-CsH31EEu.js
+byteOffset=1210213; byteLength=271
+sourceSHA256=6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db
+function jz(e){return`method`in e&&`id`in e?{kind:rR(e)?`server-request`:`client-request`,id:e.id,method:e.method}:`method`in e?{kind:`notification`,method:e.method}:`result`in e||`error`in e?{kind:`response`,id:e.id,hasError:`error`in e&&e.error!=null}:{kind:`unknown`}}
+
+serialize-log-send
+/.vite/build/src-CsH31EEu.js
+byteOffset=1210774; byteLength=2105
+sourceSHA256=6a266611954c6f0c72aca09bb13c0c793959a69e8d6330778a7cdef21835a1db
+sendMessage(e,t,r){let i=this.options.getConnection();if(i==null)throw new o.M(`Codex app-server is not available`);let a=t?.savedEnvironmentConfig,s=t?.environmentDraftReplacement;if(s!=null&&(this.options.hostId!==`durable`||!(`method`in e)||e.method!==`turn/start`||i.authenticatedPrincipal?.accountId!==s.accountId||i.authenticatedPrincipal.userId!==s.userId))throw new o.M(`The environment recovery account or connection changed`);if(a!=null&&(this.options.hostId!==`durable`||!(`method`in e)||e.method!==`thread/start`||i.authenticatedPrincipal?.accountId!==a.accountId||i.authenticatedPrincipal.userId!==a.userId))throw new o.M(`The saved environment account changed. Select an environment again.`);let c=jz(e),l=tz(this.options.transformOutgoingMessage==null||nz(e)?e:this.options.transformOutgoingMessage(e)),u=this.options.hostId===`durable`&&r!=null&&(this.options.sharedThreadIds.has(r)||this.options.getThreadAccess(r)===`shared`)?{...l,threadId:r,threadAccess:`shared`}:l,d=this.options.hostId===`durable`?n.la(u,t?.prewarmThread,a,t?.threadAccess,s,t?.persistentSideConversation):JSON.stringify(u),f=Buffer.byteLength(d,`utf8`);if(t!=null&&(t.requestBytes=f,this.options.hostKind!==`remote-control`&&xz(t.method,t.scheduling)!==`background`&&(this.options.transportKind===`stdio`||this.options.getIncomingQueueDepth()===0))){let e=i.getInboundMessageProgress?.()??null;t.transportObservation={startedAtMs:t.startedAtMs??Date.now(),largeMessageCounts:[...this.largeInboundMessages.counts],largeMessageBytes:this.largeInboundMessages.bytes,largeMessageReceiveDurationMs:this.largeInboundMessages.receiveDurationMs,activeMessage:e,activeMessageBytes:e?.bytesReceived??0}}for(let e of this.outgoingMessageSizeTracker.track(f))this.options.logger.debug(`outgoing_message_size_threshold`,{safe:{threshold:e.threshold,messageBytes:e.sizeBytes,messageBytesHighWaterMark:e.sizeBytesHighWaterMark,...c},sensitive:{}});this.options.logger.trace(`Sending message to transport`,{safe:{transportKind:this.options.transportKind,messageBytes:f},sensitive:{},...c}),this.rememberSharedThread(e,t),i.send(d)}
+
+websocket-connect
+/.vite/build/application-network-startup-BG13czUt.js
+byteOffset=224723; byteLength=845
+sourceSHA256=90db83017c05bf247b53a09bb04a3312e0003259c56144535b09805085b16a6c
+var qo=15e3,Jo=class{options;kind=`websocket`;constructor(e){this.options=e}supportsReconnect(){return!0}async connect(){let e=await this.options.getWebsocketHandshake?.(),t=this.options.handshakeTimeoutMs??qo,n={ca:this.options.ca,createConnection:this.options.createConnection,handshakeTimeout:t,headers:e?.headers??{},...this.options.socksProxyUrl==null?{}:{agent:new Bo.SocksProxyAgent(this.options.socksProxyUrl)},perMessageDeflate:!1},r=e?.protocols==null?new Ho(this.options.websocketUrl,n):new Ho(this.options.websocketUrl,e.protocols,n),i=new Uo(r,e?.authenticatedPrincipal),a=setTimeout(()=>{i.terminationReason=`open_timeout`,r.terminate()},t);a.unref();let o=()=>{clearTimeout(a),r.off(`open`,o),r.off(`close`,o)};return r.on(`open`,o),r.on(`close`,o),Ko(r,{onPongTimeout:()=>{i.terminationReason=`pong_timeout`,r.terminate()}}),i}};
+
+performance-trace-settings
+/.vite/build/main-JI9qDiXp.js
+byteOffset=2112292; byteLength=745
+sourceSHA256=b8c5d07cc3c30fbf0abe729b05434e7d1ffa19ee6c4daa818ae8f855be66d1e1
+Mq=`toggle-trace-recording`,KPe=process.env.CODEX_TRACE_SHORTCUT!=null,qPe=[`*`,`disabled-by-default-v8.cpu_profiler`,`disabled-by-default-v8.cpu_profiler.hires`],JPe=[`IndexedDB`,`toplevel.flow`],Nq=`idle`,Pq=null,Fq=null,Iq=null;function YPe({allowDevtools:e,accelerator:t,windowManager:n,traceRecordingUploadOptions:r}){let i=async(e,t=!1)=>{if(!(_.b()||Nq===`awaiting-start-confirmation`||Nq===`saving`||Nq===`awaiting-upload-details`||Nq===`uploading`))try{let a=null;if(Nq===`idle`){if(Rq(n,e,`awaiting-start-confirmation`),!await zPe()){Rq(n,e,`idle`);return}{let e={excluded_categories:JPe,included_categories:qPe,recording_mode:`record-until-full`,excludeExtensionRenderers:!0,useJsonOutput:!1};await O.contentTracing.startRecording(e)}

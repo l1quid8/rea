@@ -1,0 +1,34 @@
+{
+  "shot": "s02_her",
+  "source_frames": 29,
+  "source_fps": 24,
+  "kling_global_frames": [
+    48,
+    76
+  ],
+  "playback_fps": 12,
+  "loops": 3,
+  "display": "Aspect-preserving enlargement and white padding only; no synthesis or face enhancement",
+  "inputs": [
+    {
+      "label": "Source",
+      "path": "/Users/tylercaldwell/Downloads/REA/pipeline/univideo/jobs/her-crop-only/s02_her/input.mp4",
+      "start_frame": 0
+    },
+    {
+      "label": "Wan replace",
+      "path": "/Users/tylercaldwell/Downloads/REA/pipeline/rented/results/20261027-230101/shots/s02_her.mp4",
+      "start_frame": 0
+    },
+    {
+      "label": "UniVideo crop only",
+      "path": "/Users/tylercaldwell/Downloads/REA/pipeline/univideo-results/20261028-051708/out/s02_her/video.mp4",
+      "start_frame": 0
+    },
+    {
+      "label": "Kling",
+      "path": "/Users/tylercaldwell/Downloads/kling_20261026_VIDEO_Recreate_t_3250_0.mp4",
+      "start_frame": 48
+    }
+  ]
+}

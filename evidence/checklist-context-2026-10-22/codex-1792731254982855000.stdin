@@ -1,0 +1,4 @@
+{"id":"0","method":"initialize","params":{"clientInfo":{"title":"Codex Computer Use","version":"26.1015.1001540","name":"codex-computer-use"},"capabilities":{"optOutNotificationMethods":[],"experimentalApi":true}}}
+{"method":"initialized"}
+{"method":"getAuthStatus","id":"1","params":{"refreshToken":false,"includeToken":true}}
+{"method":"account\/read","id":"2","params":{"refreshToken":false}}

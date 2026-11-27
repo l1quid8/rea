@@ -1,0 +1,21 @@
+# Direct dependencies pinned. Transitive resolution is intentionally unlocked.
+# bootstrap installs the CUDA 12.1 wheels of these two versions first.
+torch==2.4.1
+torchvision==0.19.1
+numpy==1.26.4
+pillow==11.0.0
+packaging==24.2
+typing_extensions==4.12.2
+tqdm==4.67.1
+einops==0.8.1
+diffusers==0.34.0
+transformers==4.51.3
+tokenizers==0.21.1
+huggingface_hub==0.36.0
+accelerate==1.5.1
+safetensors==0.5.3
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+opencv-python-headless==4.11.0.86
+decord==0.6.0
+PyYAML==6.0.2
